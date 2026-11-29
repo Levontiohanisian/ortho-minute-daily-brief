@@ -1,0 +1,313 @@
+{
+  "brief_date": "2026-11-29",
+  "brief_date_display": "Sunday, November 29",
+  "candidates": [
+    {
+      "pmid": "43085613",
+      "title": "Structural Benefit, Selective Functional Gain: Double-Row Versus Single-Row Arthroscopic Rotator Cuff Repair - A Tear-Stratified Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Ghazy A",
+        "Marie ME",
+        "Hassan AY",
+        "Ahmed AI",
+        "Hawila AM"
+      ],
+      "authors_short": "Ghazy A, Marie ME, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Single-row (SR) and double-row (DR) fixation are common arthroscopic rotator cuff repair techniques, but whether DR's biomechanical advantages translate into improved structural, functional, or patient-reported outcomes remains unclear. Prior meta-analyses have not separately examined modern DR configurations, tear thickness, size, and follow-up. PURPOSE: To compare arthroscopic SR and DR repair across structural, functional, and patient-reported outcomes, with prespecified subgroups by DR configuration, partial- versus full-thickness retears, tear size, study design, and follow-up. STUDY DESIGN: Systematic review and meta-analysis. METHODS: Six databases were searched from inception through March 2026 for randomized trials (RCTs) and non-randomized comparative studies comparing arthroscopic SR with DR repair. Random-effects models pooled risk ratios (RRs) for retear and mean differences (MDs) or standardized mean differences (SMDs) for functional outcomes, with 95% CIs. Risk of bias (RoB 2, ROBINS-I) and certainty (GRADE) were assessed, with leave-one-out and small-study sensitivity analyses. RESULTS: Fifty-five studies (4775 shoulders; 23 RCTs) were included. DR repair reduced full-thickness retear (40 studies; RR, 0.69 [95% CI, 0.55-0.86]; number needed to treat [NNT], 21) and partial-thickness retear (12 studies; RR, 0.57 [0.43-0.75]; NNT, 10), persisting in RCTs alone (RR, 0.60 [0.45-0.80]). UCLA scores favored DR at all intervals (MD, 0.76-1.66) and ASES scores at short- and long-term follow-up (MD, 1.75-2.58), but all fell below the minimal clinically important difference; Constant-Murley and pain scores did not differ. Functional and range-of-motion advantages were concentrated in large and massive tears, with no benefit in small and medium tears. DR required longer operative time (MD, 15.95 minutes). CONCLUSION: DR repair reduces retear, with the greatest absolute reduction observed for partial-thickness retears. Functional and motion advantages are primarily evident in large and massive tears, while no clinically important differences are observed in small and medium tears. Construct selection should be guided by tear size and remnant tendon quality rather than an assumed universal superiority of DR repair. The certainty of the evidence supporting these conclusions is moderate to high.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43085613/",
+      "score": 82,
+      "score_reasoning": "High-quality meta-analysis of 55 studies including 23 RCTs in JSES directly answering the clinically debated DR vs SR rotator cuff repair question with tear-stratified subgroup analysis and GRADE assessment.",
+      "bullets": [
+        "Double-row repair cuts retear risk compared to single-row repair, with the strongest absolute reduction seen in partial-thickness retears (NNT 10) and a meaningful but smaller benefit for full-thickness retears (NNT 21).",
+        "Functional and range-of-motion gains with double-row repair are limited to large and massive tears, with no clinically meaningful difference in small and medium tears.",
+        "For small and medium rotator cuff tears, single-row repair gives equivalent patient outcomes and avoids roughly 16 extra minutes of operative time, so construct choice should be driven by tear size and tendon quality rather than routine double-row preference."
+      ]
+    },
+    {
+      "pmid": "43062323",
+      "title": "The Incidence of Late Periprosthetic Femoral Fractures by Implant Type-A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Brkljac M",
+        "Lovie J",
+        "Cobb J",
+        "Logishetty K"
+      ],
+      "authors_short": "Brkljac M, Lovie J, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "AIMS: Periprosthetic femoral fractures (PFF) are the leading cause of revision surgery after total hip arthroplasty when revision and fixation are combined, with morbidity and mortality akin to hip fractures. Polished taper slip (PTS) stems are increasingly seen as high risk; fracture risk of other cementation philosophies, or with noncemented stems excluding intraoperative or early postoperative fractures, remains uncertain. We compared the incidence of late PFFs (>3 months postoperatively) across different stem designs. METHODS: A systematic review of English-language studies published since 2000 was conducted. The Newcastle-Ottawa scale was used to assess study quality, with overall good ratings. A total of 28,854 hips from 27 studies were included (19,552 cemented, 9,302 noncemented). Stems were classified into subtypes to compare similar designs. Studies were excluded if early fractures (<3 months) could not be separated. RESULTS: No notable difference in late PFF risk was found between cemented and noncemented stems (incidence rate ratios: 1.00, 95% confidence interval 0.74 to 1.35). Among cemented stems, PTS designs had the highest fracture rate (0.15 per 100 person-years), markedly higher than French paradox (0.04), and composite beam stems (0.01) (P = 0.0158). Within PTS stems, CPT (0.53) and C stems (0.29) had the highest rates, whereas CPCS had the lowest (0.09). Within noncemented designs, type A stems did not show an advantage over type B (0.07 vs 0.12; P = 0.29). No difference in fracture rates between collared and noncollared noncemented implants was seen (P = 0.58 confidence interval 95% 0.53 to 1.42). CONCLUSION: Noncemented stems do not pose a higher late PFF risk than cemented stems. PTS stems show particularly high late fracture rates, with substantial variation between individual designs. By contrast, French paradox and composite beam stems appear protective and may offer a safer cemented option. No notable differences were observed among noncemented designs. Future studies should incorporate standardized methods for analyzing the relationship between the stem and femoral morphology.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43062323/",
+      "score": 79,
+      "score_reasoning": "Large propensity-matched registry study in JSES comparing aTSA vs rTSA revision risk in 13,124 patients with Kaplan-Meier and Cox analyses providing directly actionable guidance on implant selection for primary OA.",
+      "bullets": [
+        "Polished taper slip cemented stems carry the highest late periprosthetic femoral fracture rate, more than 10 times higher than composite beam stems and roughly 4 times higher than French paradox stems.",
+        "Cemented and uncemented stems carry equivalent late fracture risk overall, so implant fixation type alone should not drive stem selection when trying to reduce periprosthetic fracture.",
+        "For surgeons using cemented fixation, French paradox and composite beam stem designs appear to be safer choices for patients at elevated periprosthetic fracture risk."
+      ]
+    },
+    {
+      "pmid": "43072649",
+      "title": "Lower Geriatric Nutritional Risk Index Independently Predicts Periprosthetic Joint Infection in Elderly Patients After Primary Total Joint Arthroplasty.",
+      "authors": [
+        "Jiang B",
+        "Ai Y",
+        "Fan J",
+        "Ding Z",
+        "Liu L",
+        "Luo Z",
+        "Zhou Z"
+      ],
+      "authors_short": "Jiang B, Ai Y, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Whether low geriatric nutritional risk index (GNRI) affects risk of periprosthetic joint infection (PJI) remains unclear. The present study explored this question among elderly undergoing primary total joint arthroplasty (TJA). METHODS: This retrospective study included 5,157 patients aged 65 years or older who underwent primary total knee or hip arthroplasty (TKA/THA). The associations between preoperative GNRI and PJI were examined with Firth penalized logistic regression. The GNRI was analyzed as a continuous, binary, and quartile-based variable. Discrimination of GNRI, ratio of albumin to fibrinogen (AFR), and prognostic nutritional index (PNI) was assessed with receiver operating characteristic curve (ROC) analysis and compared with the DeLong test. Incremental predictive value beyond a baseline clinical model, restricted cubic spline analysis, and calibration assessment were also performed. RESULTS: Postoperative PJI occurred in 46 of 5,157 patients (0.9%). The absolute PJI rate was 4.39% among patients who had GNRI less than 98 and 0.30% among those who had GNRI \u2265 98. In the fully adjusted model, each 1-unit decrease in GNRI was associated with increased odds of PJI (OR [odds ratio], 1.23; 95% CI [confidence interval], 1.16 to 1.31; P < 0.001), and GNRI less than 98 was associated with higher odds of PJI (OR, 6.73; 95% CI, 2.97 to 18.60; P < 0.001). The GNRI had an area under the curve (AUC) of 0.843, compared with 0.753 for AFR and 0.646 for PNI. After bootstrap internal validation, the optimism-corrected AUC was 0.835 for the baseline clinical model and 0.903 after the addition of GNRI. Restricted cubic spline (RCS) analysis demonstrated an inverse association between GNRI and PJI risk, and calibration was acceptable. CONCLUSION: Low preoperative GNRI is independently associated with PJI after primary TJA in elderly patients. In this cohort, GNRI showed a higher observed AUC than the other nutritional indices evaluated, supporting its potential utility for preoperative risk assessment.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43072649/",
+      "score": 78,
+      "score_reasoning": "Large prospective multicenter systematic review and meta-analysis on mPCR diagnostic accuracy by sample type for PJI published in JA, with direct implications for intraoperative specimen selection.",
+      "bullets": [
+        "In patients aged 65 and older undergoing primary total joint arthroplasty, a preoperative GNRI below 98 was associated with a periprosthetic joint infection rate of 4.4%, compared to 0.3% in those with a GNRI of 98 or above.",
+        "Each one-unit drop in GNRI independently raised the odds of periprosthetic joint infection, and a GNRI below 98 carried roughly seven times higher odds of infection after controlling for other factors.",
+        "Calculating a preoperative GNRI, which uses weight, height, and albumin, may help identify elderly arthroplasty patients at high infection risk who warrant nutritional optimisation before surgery."
+      ]
+    },
+    {
+      "pmid": "43097130",
+      "title": "Risk Factors for Contralateral Slipped Capital Femoral Epiphysis: Systematic Review and Meta-Analysis of Observational Studies.",
+      "authors": [
+        "Addar A",
+        "Alrasheed K",
+        "Alorayyidh M",
+        "Alanazi S",
+        "Aldosari Z",
+        "Benfaris D"
+      ],
+      "authors_short": "Addar A, Alrasheed K, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Children presenting with unilateral slipped capital femoral epiphysis (SCFE) are at risk of subsequent contralateral disease, but the risk factors that should guide surveillance or prophylactic fixation remain uncertain. This systematic review and meta-analysis evaluated demographic, clinical, and radiographic factors for contralateral SCFE. METHODS: This systematic review and meta-analysis was conducted in accordance with the PRISMA 2020 guidelines and registered with PROSPERO (CRD420261334939). MEDLINE, Scopus, Cochrane Central Register of Controlled Trials, and Web of Science were searched from inception through February 11, 2026. Eligible observational studies compared patients who developed contralateral SCFE with those who did not and reported candidate risk factors. Two reviewers independently screened studies, extracted data, and assessed quality using the Newcastle-Ottawa Scale. Random-effects meta-analyses pooled mean differences or odds ratios with 95% CIs. RESULTS: The search identified 507 records. Overall, 41 studies, including 18,767 patients, were included, of whom 2946 developed subsequent contralateral SCFE. Contralateral slip was associated with younger age, endocrine abnormality, open triradiate cartilage, lower modified Oxford score, increased posterior sloping angle, increased alpha angle, lower Southwick slip angle, lower lateral center-edge angle, reduced epiphyseal extension ratios, and lower frontal tilt angle. Peritubercle lucency showed a significant but imprecise association based on limited data. Sex, body mass index, renal disease, side of initial slip, slip chronicity, slip stability, physeal sloping angle, T\u00f6nnis angle, acetabular depth-width ratio, and posterior epiphyseal angle were not significantly associated with contralateral involvement. CONCLUSIONS: Risk of contralateral SCFE appears multifactorial. Younger, skeletally immature patients and those with endocrine abnormalities or high-risk radiographic features may warrant closer surveillance and individualized consideration of prophylactic fixation. Because the available evidence is observational and several estimates showed heterogeneity, clinical decisions should integrate multiple risk factors rather than rely on a single measurement. LEVEL OF EVIDENCE: Level III-systematic review and meta-analysis of Level II and III observational studies.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43097130/",
+      "score": 77,
+      "score_reasoning": "PRISMA-compliant systematic review and meta-analysis of 41 studies with 18,767 patients in JPO identifying evidence-based risk factors for contralateral SCFE to guide prophylactic fixation decisions.",
+      "bullets": [
+        "In children with unilateral SCFE, contralateral slip developed in roughly 1 in 6 patients across nearly 19,000 cases, and younger age, endocrine abnormality, and open triradiate cartilage were the strongest predictors.",
+        "Several radiographic features on the index hip increased contralateral slip risk, including higher posterior sloping angle, higher alpha angle, and reduced epiphyseal extension ratios.",
+        "No single factor reliably identifies which patients need prophylactic fixation, so clinical decisions should combine patient age, skeletal maturity, endocrine status, and radiographic findings together."
+      ]
+    },
+    {
+      "pmid": "43072661",
+      "title": "Predicting Time to Total Knee Arthroplasty: The Effects of Minimum Joint Space Width and Hip-Knee-Ankle Angle in 34,105 Knees.",
+      "authors": [
+        "Mulford KL",
+        "Wang E",
+        "Akula SV",
+        "Mallett KE",
+        "Bedard NA",
+        "Hannon CP",
+        "Abdel MP",
+        "Wyles CC"
+      ],
+      "authors_short": "Mulford KL, Wang E, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: The timing of progression to total knee arthroplasty (TKA) in patients who have knee osteoarthritis remains difficult to predict, yet accurate prediction is crucial for patient management. The purpose of this study was to evaluate the effect of minimum joint space width (mJSW) and hip knee ankle angle (HKAA) on time to arthroplasty in the osteoarthritic population. METHODS: We identified patients who have standard weight-bearing antero-posterior knee radiographs at our institution who underwent primary TKA from 2000 to 2025. We used validated deep learning algorithms to measure HKAA and mJSW in both knees. In total, 34,105 knees from 18,255 patients were included, of which 67% progressed to TKA (median 4.2 years). Using baseline mJSW and HKAA (absolute deviation from neutral alignment), we fit Cox proportional hazards models with time to TKA as our primary outcome, correcting for patient-level effects and effects from age (mean 65 years), sex (58% women), and body mass index (BMI) (mean 32). We performed sensitivity analyses by restricting the cohort to patients who had greater than two mm mJSW or to patients who had greater than one year between imaging and TKA. RESULTS: In the univariate model, each one mm lower baseline mJSW was associated with a 30% increase in the risk of undergoing TKA (hazard ratio (HR): 1.3, P < 0.001). In the multivariable model, the mJSW effect was attenuated, but remained significant (HR: 1.2, P < 0.001), and each 1\u00b0 increase in baseline absolute HKAA from neutral resulted in a 10% increase in TKA risk (HR: 1.1, P < 0.001). Demographic traits had no meaningful impact on time-to-TKA, and all mJSW and HKAA effects were consistent across sensitivity analyses. CONCLUSION: In a cohort of 34,105 knees, joint space narrowing and HKAA deviation were the strongest independent radiographic predictors of time to TKA, with weaker effects from sex and BMI and no association with age. Early radiographic phenotyping using mJSW and HKAA may improve surgical referral timing and expectation management for patients.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43072661/",
+      "score": 76,
+      "score_reasoning": "Large propensity-matched retrospective cohort study using national database examining PJI risk after preoperative oral first-generation cephalosporin exposure in 247,207 TJA patients with strong clinical relevance.",
+      "bullets": [
+        "In over 34,000 knees, each 1 mm reduction in joint space width increased the likelihood of proceeding to total knee arthroplasty by 20%, independent of age, sex, and BMI.",
+        "Each 1 degree of hip-knee-ankle alignment deviation from neutral carried an additional 10% increased risk of progressing to arthroplasty, making alignment a meaningful predictor alongside joint space.",
+        "For patients with knee osteoarthritis, measuring joint space width and limb alignment on standard weight-bearing radiographs can help surgeons set realistic timelines for arthroplasty and time referrals more accurately."
+      ]
+    },
+    {
+      "pmid": "43071781",
+      "title": "Mixing Matters: Practical Implications for Optimizing Vancomycin Elution in Spacers for PJI Treatment: Commentary on an article by Mohammed Hammad, MD, et al.: \"Cement Brand and Mixing Sequence Determine Vancomycin Elution from High-Dose PMMA Spacers. An in Vitro Comparative Study\".",
+      "authors": [
+        "Haasper C"
+      ],
+      "authors_short": "Haasper C",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43071781/",
+      "score": 75,
+      "score_reasoning": "JBJS systematic review and meta-analysis comparing late periprosthetic femoral fracture incidence across 28,854 hips by stem design, with clinically actionable findings distinguishing polished taper slip risk.",
+      "bullets": [
+        "The brand of bone cement and the order in which vancomycin is mixed into PMMA both significantly affect how much antibiotic is released from a spacer over time.",
+        "These findings apply to orthopaedic surgeons making two-stage revision spacers for periprosthetic joint infection, where adequate local antibiotic delivery is critical to eradication.",
+        "Surgeons should not assume all cement and mixing protocols are interchangeable, as small preparation differences can meaningfully change vancomycin elution and potentially treatment outcomes."
+      ]
+    },
+    {
+      "pmid": "43076610",
+      "title": "Increased Lateral to Medial Posterior Tibial Slope Differential Is Associated With Increased Revision Risk After Acute ACL Reconstruction.",
+      "authors": [
+        "Beauchamp-Chalifour P",
+        "Giannakis PE",
+        "Retzky JS",
+        "Covin SE",
+        "Pechstein AE",
+        "Allen A",
+        "Dines J",
+        "Fealy S",
+        "Gomoll A",
+        "Hannafin J",
+        "Kelly A",
+        "MacGillvray J",
+        "McCarthy M",
+        "Nwachukwu B",
+        "Ranawat A",
+        "Rodeo S",
+        "Strickland S",
+        "Taylor S",
+        "Warren R",
+        "Wickiewicz T",
+        "Stein BS",
+        "Sutton K",
+        "Nawabi DH",
+        "Pearle AD",
+        "Williams RJ",
+        "Marx RG"
+      ],
+      "authors_short": "Beauchamp-Chalifour P, Giannakis PE, et al.",
+      "journal": "The American journal of sports medicine",
+      "journal_abbrev": "Am J Sports Med",
+      "year": "2026",
+      "abstract": "BACKGROUND: Recent evidence suggests that an increased lateral posterior tibial slope (PTS) relative to the medial PTS may increase internal rotatory instability of the knee and could contribute to anterior cruciate ligament reconstruction (ACLR) failure. However, whether this slope differential is associated with an increased risk of revision ACLR remains unclear in clinical practice. PURPOSE: To determine whether an increased delta PTS, defined as lateral minus medial PTS on magnetic resonance imaging (MRI), is associated with an increased risk of revision ACLR. STUDY DESIGN: Cohort study; Level of evidence, 3. METHODS: In this retrospective cohort study, a longitudinally maintained registry of consecutive patients undergoing primary ACLR at a single academic orthopaedic institution between January 2019 and December 2022 was reviewed. Lateral and medial PTSs were measured on preoperative MRI, and the delta PTS was computed. Multivariable Cox proportional hazards regression was used to evaluate the association between delta PTS and revision ACLR. A receiver operating characteristic (ROC) curve for the association of delta PTS with revision ACLR within 2 years was constructed to estimate the area under the curve (AUC). A delta PTS threshold corresponding to a specificity of 90% was identified to explore a potential threshold for ruling out an increased risk of revision ACLR. RESULTS: The cohort included 712 patients undergoing primary ACLR, of whom 52% were female. With a mean follow-up of 41 months (SD, 17 months), 31 (4.4%) patients underwent revision ACLR. The delta PTS was greater in patients who underwent revision compared with those who did not (2.9\u00b0 [SD, 2.8\u00b0] vs -0.3\u00b0 [SD, 2.8\u00b0]; P < .001). After adjustment for known clinical predictors of anterior cruciate ligament (ACL) graft failure, each 1\u00b0 increase in the delta PTS was associated with a 51% higher risk of revision ACLR over time (hazard ratio, 1.51; 95% CI, 1.31-1.75; P < .001). The ROC yielded an AUC of 0.88 (95% CI, 0.80-0.95). The threshold corresponding to a specificity of 90% was 3.1\u00b0 of the delta PTS, suggesting that patients with a delta PTS <3.1\u00b0 are at low risk for revision. CONCLUSION: An increased lateral to medial delta PTS is associated with a higher risk of revision ACLR.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43076610/",
+      "score": 73,
+      "score_reasoning": "AJSM retrospective cohort study of 712 ACLR patients showing increased lateral-to-medial posterior tibial slope differential associated with revision risk, providing a preoperative imaging predictor for failure.",
+      "bullets": [
+        "In 712 primary ACL reconstructions, patients who needed revision had a lateral-to-medial posterior tibial slope differential averaging 3.2 degrees higher than those who did not.",
+        "Each 1-degree increase in this slope differential was associated with a 51% higher revision risk, independent of other known graft failure predictors.",
+        "A differential below 3.1 degrees identifies patients at low revision risk, giving surgeons a preoperative MRI measurement to flag high-risk candidates who may benefit from slope correction."
+      ]
+    },
+    {
+      "pmid": "43064011",
+      "title": "Proceedings from the 2025 International Consensus Meeting on Orthopedic Infections: Management of Periprosthetic Shoulder Infection.",
+      "authors": [
+        "Namdari S",
+        "Zmistowski B",
+        "Fiandeiro M",
+        "Gupta S",
+        "Nicholson T"
+      ],
+      "authors_short": "Namdari S, Zmistowski B, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Periprosthetic joint infection (PJI) following shoulder arthroplasty remains challenging to manage because treatment strategies vary according to infection chronicity, organism, implant characteristics, and patient factors, while high-quality shoulder-specific evidence remains limited. The purpose of this International Consensus Meeting (ICM) was to review the available evidence and develop consensus recommendations regarding the management of PJI following shoulder arthroplasty. METHODS: The Shoulder Group of the 2025 ICM on Orthopedic Infections included international shoulder surgeons, infectious disease physicians, and microbiology experts with clinical and/or research experience in shoulder arthroplasty and PJI. Twenty-nine management questions underwent question-specific literature review, presentation, discussion, and voting using a modified Delphi process. Consensus was categorized according to percentage agreement, while strength of recommendation was assessed separately based on the quality, consistency, and directness of available evidence. RESULTS: Thirteen questions resulted in recommendations for clinical practice and 16 identified a need for further research. All achieved supermajority consensus, with agreement ranging from 92% to 100%. Clinically, both intravenous and oral postoperative antimicrobial strategies were supported, with treatment individualized according to infection characteristics and infectious disease consultation. Gentamicin alone was considered insufficient for Cutibacterium acnes coverage in antibiotic-loaded cement, and intraoperative antibiotic redosing was supported based on operative duration. Both custom and off-the-shelf antibiotic spacers were considered reasonable, with functional metal-based spacers appropriate in selected patients. Safely extractable retained material should generally be removed without accepting substantial morbidity solely to achieve complete removal. Well-fixed glenoid components should generally be removed in subacute or chronic PJI, whereas routine exchange of well-fixed implants without evidence of infection was not supported. Modular components should be exchanged during debridement, antibiotics, and implant retention (DAIR) when feasible. Evidence remained insufficient to establish preferred antimicrobial routes or organism-specific regimens, indications or protocols for DAIR, timing of second-stage reimplantation, routine spacer exchange, or superiority of one- versus two-stage exchange. CONCLUSIONS: The 2025 ICM provides an evidence-informed framework for management of shoulder PJI. Despite strong expert agreement across all 29 questions, substantial uncertainty remains because the supporting evidence is limited and heterogeneous. Prospective, multicenter, shoulder-specific comparative studies are needed to establish optimal management strategies. LEVEL OF EVIDENCE: Level V, Consensus Statement, Voting.",
+      "pub_types": [
+        "Conference Proceedings"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43064011/",
+      "score": 72,
+      "score_reasoning": "ICM consensus proceedings from JSES on management of periprosthetic shoulder infection with supermajority agreement on 29 questions providing standardized guidance for a challenging clinical problem.",
+      "bullets": [
+        "In periprosthetic shoulder infection, well-fixed glenoid components should generally be removed in subacute or chronic infection, but routine implant exchange without evidence of infection is not supported.",
+        "Gentamicin alone does not adequately cover Cutibacterium acnes in antibiotic-loaded cement, and modular components should be exchanged during DAIR procedures when feasible.",
+        "Both oral and intravenous postoperative antibiotic strategies are acceptable, with the choice guided by infection characteristics and infectious disease input rather than a single preferred protocol."
+      ]
+    },
+    {
+      "pmid": "43070991",
+      "title": "Effect of GLP-1 Receptor Agonist Therapy on Spinal Fusion Outcomes: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Shaikh S",
+        "Coban D",
+        "Abdelmalek G",
+        "Younis MT",
+        "Abu Awwad A",
+        "Sahai N",
+        "Sinha K",
+        "Hwang K",
+        "Emami A"
+      ],
+      "authors_short": "Shaikh S, Coban D, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Spinal fusion remains the benchmark procedure for degenerative spine disease, but outcomes are frequently limited by complications such as pseudarthrosis and revision surgery. With the rise in glucagon-like peptide-1 receptor agonist (GLP-1 RA) use for diabetes and weight management, interest has grown in their effects on bone metabolism and fusion healing. This study evaluated the association between GLP-1 RA therapy and outcomes after spinal fusion, including pseudarthrosis, revision surgery, perioperative complications, and length of stay. METHODS: A systematic review of PubMed, Embase, Scopus, and Cochrane Library was conducted to identify adults undergoing cervical or lumbar fusion through September 2025. Data on study design, GLP-1 exposure, spinal region, and outcomes were extracted. Risk of bias was assessed using ROBINS-I, and certainty of evidence was evaluated using GRADE. Meta-analyses were conducted for pseudarthrosis outcomes. RESULTS: Twelve retrospective cohort studies and two reviews were included. All cohort studies carried at least moderate risk of bias, with three judged at serious risk; none achieved a low ROBINS-I rating. GRADE certainty was low for pseudarthrosis and length of stay and very low for revision surgery, infection, and other complications. Most studies reported reduced pseudarthrosis and shorter length of stay among GLP-1 users, particularly in lumbar cohorts, whereas posterior cervical and TLIF cohorts demonstrated more variable outcomes. Meta-analysis of six studies suggested a possible association between GLP-1 use and lower pseudarthrosis at 1-year follow-up (OR 0.62), driven primarily by lumbar fusion cohorts. CONCLUSION: Preoperative GLP-1 RA exposure may be associated with lower pseudarthrosis rates and shorter hospitalization among adults undergoing lumbar fusion. However, evidence is limited to retrospective studies with moderate-to-serious risk of bias, heterogeneous procedures, inconsistent fusion definitions, and limited drug-exposure data. Cervical fusion cohort findings were inconsistent. These results should be considered hypothesis generating and require prospective validation with standardized radiographic fusion criteria to inform perioperative management.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43070991/",
+      "score": 65,
+      "score_reasoning": "JBJS murine model demonstrating SA-Candida coinfection synergistically enhances biofilm formation and bone loss, with important implications for treatment of polymicrobial PJI.",
+      "bullets": [
+        "GLP-1 receptor agonist use before lumbar fusion was associated with lower pseudarthrosis rates and shorter hospital stay compared to non-users.",
+        "The benefit appears specific to lumbar fusion patients, with cervical fusion cohorts showing inconsistent results across studies.",
+        "All evidence comes from retrospective studies with moderate to serious bias, so these findings are hypothesis generating and should not yet change perioperative prescribing decisions."
+      ]
+    },
+    {
+      "pmid": "43071782",
+      "title": "The 1.5-Stage Exchange for the Management of Periprosthetic Joint Infection Following Total Knee Arthroplasty: Clarification of Terminology, Review of Clinical Outcomes, and Surgical Technique.",
+      "authors": [
+        "Telang SS",
+        "Deckey DG",
+        "Gililland JM",
+        "Mont MA",
+        "Chen AF",
+        "Bolognesi MP",
+        "Fillingham YA",
+        "Heckmann ND"
+      ],
+      "authors_short": "Telang SS, Deckey DG, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "\u27a2 A 1.5-stage approach is distinct from single-stage and 2-stage strategies for managing periprosthetic joint infection (PJI).\u27a2 The following criteria define 1.5-stage constructs: the use of an articulating construct for the management of PJI, implantation with the intent of optimizing durability and function, and implantation without a definitive plan for a subsequent second stage.\u27a2 The intent of a 1.5-stage approach is to balance the need for effective infection control and durable function against the operative burden of staged interventions, while facilitating future surgery if clinically indicated.\u27a2 Because a 1.5-stage approach seeks to preserve metaphyseal and diaphyseal bone stock by forgoing the use of osseointegrated metaphyseal fixation and diaphyseal stems, revision following a 1.5-stage exchange may be less morbid than revision following traditional single- and 2-stage protocols, particularly if reinfection occurs.\u27a2 Future research is required to standardize surgical techniques and to delineate which patients benefit the most from a 1.5-stage strategy.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43071782/",
+      "score": 65,
+      "score_reasoning": "JBJS review clarifying the 1.5-stage exchange as a distinct PJI treatment strategy with specific indications and bone-preservation advantages, addressing terminology confusion in a high-stakes clinical domain.",
+      "bullets": [
+        "The 1.5-stage exchange for knee PJI uses an articulating construct implanted without a planned second stage, sitting between single-stage and 2-stage revision in terms of operative burden.",
+        "By avoiding osseointegrated metaphyseal fixation and diaphyseal stems, the 1.5-stage approach preserves bone stock and makes any future revision less morbid if reinfection occurs.",
+        "This strategy suits patients where balancing infection control with durable function is the priority, though evidence on patient selection and technique standardisation is still needed."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-11-29T11:30:34.844336-07:00"
+}
