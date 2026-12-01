@@ -1,0 +1,302 @@
+{
+  "brief_date": "2026-11-30",
+  "brief_date_display": "Monday, November 30",
+  "candidates": [
+    {
+      "pmid": "43085613",
+      "title": "Structural Benefit, Selective Functional Gain: Double-Row Versus Single-Row Arthroscopic Rotator Cuff Repair - A Tear-Stratified Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Ghazy A",
+        "Marie ME",
+        "Hassan AY",
+        "Ahmed AI",
+        "Hawila AM"
+      ],
+      "authors_short": "Ghazy A, Marie ME, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Single-row (SR) and double-row (DR) fixation are common arthroscopic rotator cuff repair techniques, but whether DR's biomechanical advantages translate into improved structural, functional, or patient-reported outcomes remains unclear. Prior meta-analyses have not separately examined modern DR configurations, tear thickness, size, and follow-up. PURPOSE: To compare arthroscopic SR and DR repair across structural, functional, and patient-reported outcomes, with prespecified subgroups by DR configuration, partial- versus full-thickness retears, tear size, study design, and follow-up. STUDY DESIGN: Systematic review and meta-analysis. METHODS: Six databases were searched from inception through March 2026 for randomized trials (RCTs) and non-randomized comparative studies comparing arthroscopic SR with DR repair. Random-effects models pooled risk ratios (RRs) for retear and mean differences (MDs) or standardized mean differences (SMDs) for functional outcomes, with 95% CIs. Risk of bias (RoB 2, ROBINS-I) and certainty (GRADE) were assessed, with leave-one-out and small-study sensitivity analyses. RESULTS: Fifty-five studies (4775 shoulders; 23 RCTs) were included. DR repair reduced full-thickness retear (40 studies; RR, 0.69 [95% CI, 0.55-0.86]; number needed to treat [NNT], 21) and partial-thickness retear (12 studies; RR, 0.57 [0.43-0.75]; NNT, 10), persisting in RCTs alone (RR, 0.60 [0.45-0.80]). UCLA scores favored DR at all intervals (MD, 0.76-1.66) and ASES scores at short- and long-term follow-up (MD, 1.75-2.58), but all fell below the minimal clinically important difference; Constant-Murley and pain scores did not differ. Functional and range-of-motion advantages were concentrated in large and massive tears, with no benefit in small and medium tears. DR required longer operative time (MD, 15.95 minutes). CONCLUSION: DR repair reduces retear, with the greatest absolute reduction observed for partial-thickness retears. Functional and motion advantages are primarily evident in large and massive tears, while no clinically important differences are observed in small and medium tears. Construct selection should be guided by tear size and remnant tendon quality rather than an assumed universal superiority of DR repair. The certainty of the evidence supporting these conclusions is moderate to high.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43085613/",
+      "score": 82,
+      "score_reasoning": "Large 55-study meta-analysis of 4775 shoulders with 23 RCTs comparing single-row vs double-row rotator cuff repair with tear-stratified subgroups, providing high-level evidence directly applicable to one of the most common shoulder procedures.",
+      "bullets": [
+        "Double-row repair reduces rotator cuff retear rates compared to single-row, with the greatest absolute reduction seen in partial-thickness retears (NNT 10) and a meaningful but smaller reduction in full-thickness retears (NNT 21).",
+        "Functional and range-of-motion gains with double-row repair are real but limited to large and massive tears, with no clinically meaningful difference in outcomes for small and medium tears.",
+        "Construct choice should be driven by tear size and tendon quality rather than a default preference for double-row, which also adds about 16 minutes of operative time."
+      ]
+    },
+    {
+      "pmid": "43110269",
+      "title": "Propensity-Matched Analysis of Complications in Elderly Patients Undergoing Total Versus Unicompartmental Knee Arthroplasty.",
+      "authors": [
+        "Rodriguez AN",
+        "Stern J",
+        "Magruder ML"
+      ],
+      "authors_short": "Rodriguez AN, Stern J, Magruder ML",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Total knee arthroplasty (TKA) is the gold standard for end-stage knee osteoarthritis, yet unicompartmental knee arthroplasty (UKA) offers a less invasive alternative for patients who have isolated compartment disease. While UKA has been associated with improved perioperative outcomes, concerns remain regarding its use in elderly patients due to potential risks of implant failure and compromised bone quality. This study aimed to compare postoperative complications between UKA and TKA in patients 75 years and older. METHODS: A retrospective cohort study was conducted using a large claims database from 2014 to 2023. Patients 75 to 89 years of age undergoing primary UKA or TKA were identified. The UKA patients were propensity score matched one to five to TKA patients based on demographics and comorbidities, yielding 82,359 patients (13,737 UKA; 68,622 TKA). Outcomes included 90-day medical complications, two-year implant-related complications, readmissions, and healthcare costs. Multivariate logistic regressions were used to calculate odds ratios (OR) with a significance of P < 0.003. RESULTS: The UKA group was associated with significantly lower rates of 90-day medical complications, including deep vein thrombosis (0.2 versus 0.4%; OR 0.39), venous thromboembolism (0.2 versus 0.5%; OR 0.50), and acute kidney injury (0.9 versus 1.2%; OR 0.69) (all P \u2264 0.001). The UKA patients also demonstrated lower rates of periprosthetic joint infection (0.7 versus 1.0%; OR 0.63) and readmission (3.5 versus 5.3%; OR 0.63) within two years. However, UKA was associated with a higher rate of all-cause revision at two years (1.8 versus 1.2%; OR 1.53; P = 0.001). CONCLUSION: In patients aged 75 years and older, UKA is associated with lower rates of early medical complications, infection, readmission, and healthcare costs compared with TKA, although with a modestly increased risk of revision. These findings support UKA as a favorable option in appropriately selected elderly patients, particularly when prioritizing perioperative safety and recovery.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110269/",
+      "score": 79,
+      "score_reasoning": "Large propensity-matched claims database study (82,359 patients) comparing UKA vs TKA in elderly patients with clinically important perioperative and implant complication outcomes directly applicable to arthroplasty decision-making in a growing demographic.",
+      "bullets": [
+        "In patients aged 75 to 89 with isolated compartment knee arthritis, UKA produced lower rates of blood clots, kidney injury, periprosthetic infection, and 90-day readmission compared to TKA.",
+        "UKA carried a higher two-year revision rate than TKA in this age group (1.8% vs 1.2%), so implant longevity remains a real trade-off.",
+        "For older patients where perioperative safety is the priority, UKA is a reasonable choice when disease is confined to one compartment."
+      ]
+    },
+    {
+      "pmid": "43078259",
+      "title": "Early- to Mid-Term Revision Risk Following Anatomic vs. Reverse Total Shoulder Arthroplasty for Primary Osteoarthritis: A Propensity-Matched Analysis of 13,124 Patients.",
+      "authors": [
+        "Johri M",
+        "Yazdanpanah S",
+        "Bouzid NM",
+        "Reiter CR",
+        "Mun J",
+        "Satalich JR"
+      ],
+      "authors_short": "Johri M, Yazdanpanah S, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Registry studies report mixed findings on revision risk differences between reverse total shoulder arthroplasty (rTSA) and anatomic total shoulder arthroplasty (aTSA) in patients with primary osteoarthritis (OA). This study compared revision risk over early- to mid-term follow-up between aTSA and rTSA in US patients with primary OA. METHODS: A retrospective cohort study was conducted using the multicenter TriNetX US Collaborative Network database. ICD-10 coding identified patients undergoing primary aTSA or rTSA for primary OA from October 2015-October 2026. Patients with prior hemiarthroplasty/surface replacement, rotator cuff tear, proximal humerus fracture, rheumatoid arthritis, avascular necrosis, prior revision arthroplasty, or the competing arthroplasty type were excluded. Cohorts were matched using 1:1 nearest-neighbor propensity scoring. Kaplan-Meier survival analysis and Cox proportional hazards models were used. Time-partitioned, broad-cohort, sex-stratified, age-stratified, and outcome-restricted analyses of both-component revisions were conducted. RESULTS: Propensity score matching yielded 6,562 matched patients per cohort. Median follow-up was 6.0 years (aTSA) and 4.0 years (rTSA). Revision occurred in 253 aTSA patients (3.9%) versus 251 rTSA (3.8%; HR 0.79, 95%CI 0.66-0.94, P=.008) with violation of proportional hazards (P<.001). After Benjamini-Hochberg correction, aTSA was associated with a significantly lower revision hazard during the first postoperative year (HR 0.50, 95%CI 0.37-0.68), concentrated in days 1-90 (HR 0.21, 95%CI 0.13-0.35). No significant association was observed during days 91-365 (HR 1.15, 95%CI 0.75-1.78) or years 1-5 (HR 0.86, 95%CI 0.66-1.13). Beyond 5 years, the HR favored rTSA, but this association did not remain significant after multiple-comparison correction. Significant associations favoring aTSA were observed in the broad cohort (HR 0.88, 95%CI 0.79-0.98), males (HR 0.55, 95%CI 0.42-0.71), patients <65 years (HR 0.67, 95%CI 0.49-0.91), and revisions of both humeral and glenoid components in the first postoperative year (HR 0.56, 95%CI 0.39-0.81). Associations were nonsignificant in females, patients \u226565 years, and for both-component revisions across full follow-up. CONCLUSION: In this retrospective propensity score-matched analysis of patients in the US, the association between arthroplasty type and revision hazard varied over time. The lower revision hazard associated with aTSA during the first postoperative year was concentrated within the first 90 days, with no significant association detected during subsequent postoperative intervals. These findings differ from those of the most recent comparable study and highlight the importance of considering postoperative timing when evaluating revision risk by arthroplasty type. Better understanding of differential revision risk by arthroplasty type may help surgeons with decision-making and patient counseling at the time of primary arthroplasty. LEVEL OF EVIDENCE: Level III, Retrospective Cohort Comparison Using Large Database, Treatment Study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43078259/",
+      "score": 78,
+      "score_reasoning": "High-level evidence from JBJS on a clinically important and common problem (PJI management after TKA), clarifying terminology and outcomes of the 1.5-stage exchange with direct surgical decision-making implications.",
+      "bullets": [
+        "In propensity-matched patients with primary shoulder osteoarthritis, anatomic total shoulder arthroplasty carried a lower revision risk than reverse total shoulder arthroplasty only within the first 90 days after surgery, with no significant difference detected from 91 days onward.",
+        "The early revision advantage of anatomic total shoulder arthroplasty was most pronounced in males and patients under 65, while women and patients 65 or older showed no significant difference in revision risk between implant types at any time point.",
+        "Overall revision rates were nearly identical at roughly 3.8 to 3.9 percent for both implant types at median follow-up, so implant choice for primary osteoarthritis should focus on patient-specific factors rather than long-term revision risk differences."
+      ]
+    },
+    {
+      "pmid": "43062323",
+      "title": "The Incidence of Late Periprosthetic Femoral Fractures by Implant Type-A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Brkljac M",
+        "Lovie J",
+        "Cobb J",
+        "Logishetty K"
+      ],
+      "authors_short": "Brkljac M, Lovie J, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "AIMS: Periprosthetic femoral fractures (PFF) are the leading cause of revision surgery after total hip arthroplasty when revision and fixation are combined, with morbidity and mortality akin to hip fractures. Polished taper slip (PTS) stems are increasingly seen as high risk; fracture risk of other cementation philosophies, or with noncemented stems excluding intraoperative or early postoperative fractures, remains uncertain. We compared the incidence of late PFFs (>3 months postoperatively) across different stem designs. METHODS: A systematic review of English-language studies published since 2000 was conducted. The Newcastle-Ottawa scale was used to assess study quality, with overall good ratings. A total of 28,854 hips from 27 studies were included (19,552 cemented, 9,302 noncemented). Stems were classified into subtypes to compare similar designs. Studies were excluded if early fractures (<3 months) could not be separated. RESULTS: No notable difference in late PFF risk was found between cemented and noncemented stems (incidence rate ratios: 1.00, 95% confidence interval 0.74 to 1.35). Among cemented stems, PTS designs had the highest fracture rate (0.15 per 100 person-years), markedly higher than French paradox (0.04), and composite beam stems (0.01) (P = 0.0158). Within PTS stems, CPT (0.53) and C stems (0.29) had the highest rates, whereas CPCS had the lowest (0.09). Within noncemented designs, type A stems did not show an advantage over type B (0.07 vs 0.12; P = 0.29). No difference in fracture rates between collared and noncollared noncemented implants was seen (P = 0.58 confidence interval 95% 0.53 to 1.42). CONCLUSION: Noncemented stems do not pose a higher late PFF risk than cemented stems. PTS stems show particularly high late fracture rates, with substantial variation between individual designs. By contrast, French paradox and composite beam stems appear protective and may offer a safer cemented option. No notable differences were observed among noncemented designs. Future studies should incorporate standardized methods for analyzing the relationship between the stem and femoral morphology.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43062323/",
+      "score": 77,
+      "score_reasoning": "Multicenter study of 581 open distal radius fractures across 24 centers identifying infection risk factors including antibiotic and debridement timing, providing strong evidence for a clinically important and common injury.",
+      "bullets": [
+        "Polished taper slip cemented stems have the highest late periprosthetic femoral fracture rate, far exceeding composite beam and French paradox designs, which appear protective.",
+        "Cemented and uncemented stems carry equivalent late fracture risk, so implant fixation method alone should not drive implant selection for fracture prevention.",
+        "Among cemented options, composite beam and French paradox stems may be safer choices for patients at higher fracture risk, while CPT and C stems carry the greatest concern within the polished taper slip group."
+      ]
+    },
+    {
+      "pmid": "43097130",
+      "title": "Risk Factors for Contralateral Slipped Capital Femoral Epiphysis: Systematic Review and Meta-Analysis of Observational Studies.",
+      "authors": [
+        "Addar A",
+        "Alrasheed K",
+        "Alorayyidh M",
+        "Alanazi S",
+        "Aldosari Z",
+        "Benfaris D"
+      ],
+      "authors_short": "Addar A, Alrasheed K, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Children presenting with unilateral slipped capital femoral epiphysis (SCFE) are at risk of subsequent contralateral disease, but the risk factors that should guide surveillance or prophylactic fixation remain uncertain. This systematic review and meta-analysis evaluated demographic, clinical, and radiographic factors for contralateral SCFE. METHODS: This systematic review and meta-analysis was conducted in accordance with the PRISMA 2020 guidelines and registered with PROSPERO (CRD420261334939). MEDLINE, Scopus, Cochrane Central Register of Controlled Trials, and Web of Science were searched from inception through February 11, 2026. Eligible observational studies compared patients who developed contralateral SCFE with those who did not and reported candidate risk factors. Two reviewers independently screened studies, extracted data, and assessed quality using the Newcastle-Ottawa Scale. Random-effects meta-analyses pooled mean differences or odds ratios with 95% CIs. RESULTS: The search identified 507 records. Overall, 41 studies, including 18,767 patients, were included, of whom 2946 developed subsequent contralateral SCFE. Contralateral slip was associated with younger age, endocrine abnormality, open triradiate cartilage, lower modified Oxford score, increased posterior sloping angle, increased alpha angle, lower Southwick slip angle, lower lateral center-edge angle, reduced epiphyseal extension ratios, and lower frontal tilt angle. Peritubercle lucency showed a significant but imprecise association based on limited data. Sex, body mass index, renal disease, side of initial slip, slip chronicity, slip stability, physeal sloping angle, T\u00f6nnis angle, acetabular depth-width ratio, and posterior epiphyseal angle were not significantly associated with contralateral involvement. CONCLUSIONS: Risk of contralateral SCFE appears multifactorial. Younger, skeletally immature patients and those with endocrine abnormalities or high-risk radiographic features may warrant closer surveillance and individualized consideration of prophylactic fixation. Because the available evidence is observational and several estimates showed heterogeneity, clinical decisions should integrate multiple risk factors rather than rely on a single measurement. LEVEL OF EVIDENCE: Level III-systematic review and meta-analysis of Level II and III observational studies.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43097130/",
+      "score": 76,
+      "score_reasoning": "Systematic review and meta-analysis of 41 studies including 18,767 patients identifying risk factors for contralateral SCFE, providing high-level evidence to guide surveillance and prophylactic fixation decisions in a clinically significant pediatric condition.",
+      "bullets": [
+        "In children with unilateral SCFE, younger age, open triradiate cartilage, endocrine abnormality, and several radiographic features (increased posterior sloping angle, increased alpha angle, reduced epiphyseal extension) are associated with higher risk of contralateral slip.",
+        "Sex, BMI, renal disease, slip stability, and slip chronicity were not associated with contralateral SCFE in this analysis of nearly 19,000 patients.",
+        "No single measurement reliably predicts contralateral slip, so decisions about prophylactic fixation should be based on the combination of skeletal immaturity, endocrine status, and high-risk radiographic findings."
+      ]
+    },
+    {
+      "pmid": "43072654",
+      "title": "Comparative Diagnostic Accuracy of Multiplex PCR by Sample Type for Periprosthetic Joint Infection: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Wang L",
+        "Zhang H",
+        "Cao L",
+        "Zhao Z",
+        "Wan C",
+        "Song K"
+      ],
+      "authors_short": "Wang L, Zhang H, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: This systematic review and meta-analysis compared the diagnostic performance of multiplex polymerase chain reaction (mPCR) for periprosthetic joint infection (PJI) across three sample types: synovial fluid, periprosthetic tissue, and prosthetic sonicate fluid. METHODS: Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, we searched PubMed, EMBASE, and the Cochrane Library up to November 10, 2025. A total of 20 studies were included. We assessed study quality using the Quality Assessment of Diagnostic Accuracy Studies-2 (QUADAS-2) tool. For each sample type, we calculated pooled sensitivity and specificity and generated summary receiver operating characteristic (SROC) curves with their area under the curve (AUC). RESULTS: Diagnostic accuracy varied substantially by sample type. Sonicate fluid performed best, with pooled sensitivity of 0.72 (95% confidence interval [CI], 0.56 to 0.84), specificity of 0.98 (95% CI, 0.95 to 0.99), and an AUC of 0.95 (95% CI, 0.83 to 0.97). Synovial fluid showed moderate sensitivity of 0.62 (95% CI, 0.54 to 0.70), high specificity of 0.95 (95% CI, 0.91 to 0.97), and an AUC of 0.89 (95% CI, 0.76 to 0.94). Periprosthetic tissue had the lowest sensitivity of 0.23 (95% CI, 0.13 to 0.38), high specificity of 0.94 (95% CI, 0.85 to 0.98), and an AUC of 0.75 (95% CI, 0.16 to 0.83). CONCLUSIONS: Sonicate fluid showed the highest diagnostic accuracy for pathogen identification after prosthesis removal, but its clinical utility is limited to the intraoperative setting. Synovial fluid remains the primary preoperative sample, though its limited sensitivity precludes its use as a standalone rule-out test. Given the limited evidence base for tissue samples, the choice of sample should be guided by clinical context. Future studies should focus on standardized protocols and further validation in larger cohorts.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43072654/",
+      "score": 75,
+      "score_reasoning": "Meta-analysis of multiplex PCR diagnostic performance across three sample types for PJI in 20 studies demonstrating sonicate fluid superiority, directly informing intraoperative sampling decisions in revision arthroplasty.",
+      "bullets": [
+        "Sonicate fluid from removed prostheses had the highest accuracy for detecting PJI pathogens by multiplex PCR, but is only available intraoperatively after implant removal.",
+        "Synovial fluid multiplex PCR misses roughly 4 in 10 true infections, so a negative result cannot rule out PJI before surgery.",
+        "Periprosthetic tissue samples performed poorly with multiplex PCR, missing over three quarters of infections, and should not be relied on as the primary diagnostic sample."
+      ]
+    },
+    {
+      "pmid": "43076395",
+      "title": "Effect of Concomitant Meniscectomy versus Meniscus Repair on 2-year Revision Risk After Anterior Cruciate Ligament Reconstruction: A Matched Cohort Study.",
+      "authors": [
+        "Auerbach E",
+        "Mastrokostas LE",
+        "Budin JS",
+        "Johnson M",
+        "Yusupov D",
+        "Singh R",
+        "Rajan R",
+        "Kopilak E",
+        "Tyagi A",
+        "Monas A",
+        "Rodriguez AN",
+        "Sheth B",
+        "Magruder M",
+        "Mastrokostas PG",
+        "Gilat R",
+        "Razi AE",
+        "Ng MK"
+      ],
+      "authors_short": "Auerbach E, Mastrokostas LE, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Meniscal tears frequently accompany anterior cruciate ligament (ACL) injuries, but the short-term effect of concomitant meniscal treatment on ACLR failure remains unclear. The goal of this study was to determine whether meniscectomy or meniscus repair performed during ACLR affects 2-year ACL revision risk compared with isolated ACLR and to evaluate revision surgery patterns for meniscus tears by tear location and morphology. METHODS: Adult patients undergoing ACLR in the PearlDiver Mariner database from 2015 to 2023 were included. Cohorts were isolated ACLR, ACLR with meniscectomy, or ACLR with meniscus repair. Groups were 1:1 matched on demographics/comorbidities. The primary outcome was ACL revision within 2 years. Secondary outcomes were subsequent meniscectomy or repeat meniscus repair. Results are reported as odds ratios (ORs) with 95% CIs. RESULTS: Among 105,238 ACLR patients, concomitant meniscectomy was not associated with higher 2-year ACL revision compared with isolated ACLR (4.0% vs 3.9%; OR 0.97, 95% CI, 0.90 to 1.06; P = 0.466). Similarly, meniscus repair was not associated with higher revision versus isolated ACLR (5.0% vs 4.6%; OR 0.91, 95% CI, 0.82 to 1.01; P = 0.076). When comparing meniscectomy versus repair within tear location strata, meniscectomy was associated with fewer subsequent meniscal procedures for both medial and lateral tears (all P \u2264 0.004), while ACL revision rates were similar between treatments (medial: OR 1.00, P = 0.999; lateral: OR 0.94, P = 0.603). Within tear morphology strata, meniscectomy was associated with fewer subsequent meniscectomies versus repair across bucket-handle, complex, and peripheral tears (all P \u2264 0.012) and fewer repeat repairs for complex tears (OR 0.52; P < 0.001), while ACL revision rates were similar across morphologies. CONCLUSION: Concomitant meniscal surgery at the time of ACLR did not increase 2-year ACL revision risk compared with isolated ACLR. Meniscectomy was associated with fewer subsequent meniscal procedures than repair, while tear morphology influenced revision surgery patterns.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43076395/",
+      "score": 74,
+      "score_reasoning": "Retrospective cohort of 712 ACLR patients demonstrating that increased lateral-to-medial posterior tibial slope differential is associated with revision risk, providing actionable preoperative imaging data relevant to ACLR planning.",
+      "bullets": [
+        "In over 100,000 ACL reconstruction patients, neither concomitant meniscectomy nor meniscus repair increased the rate of ACL revision surgery at 2 years compared to isolated ACL reconstruction.",
+        "For patients undergoing ACL reconstruction with a meniscal tear, meniscectomy led to fewer subsequent meniscal procedures than repair, regardless of tear location or morphology.",
+        "Surgeons can counsel patients that the choice of meniscal treatment at the time of ACL reconstruction does not appear to compromise graft survival in the short term, though meniscus repair carries a higher rate of return to the operating room for the meniscus itself."
+      ]
+    },
+    {
+      "pmid": "43076035",
+      "title": "Failure after bucket-handle meniscal repair: Increased risk with medial tears and decreased risk with concomitant anterior cruciate ligament reconstruction.",
+      "authors": [
+        "Park YL",
+        "Konstantinou E",
+        "Jiang C",
+        "Giusto JD",
+        "Dadoo S",
+        "Hughes JD",
+        "Irrgang JJ",
+        "Musahl V"
+      ],
+      "authors_short": "Park YL, Konstantinou E, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To evaluate clinical outcomes following arthroscopic repair of bucket-handle meniscal tears (BHMTs) and identify risk factors for failure. METHODS: A retrospective cohort study included patients who underwent arthroscopic repair of BHMTs between 2014 and 2022 with a minimum follow-up of 2 years. Clinical and surgical variables, including meniscus laterality, repair technique, number of sutures used and concomitant anterior cruciate ligament reconstruction (ACLR), were collected. Failure was defined as any reoperation on the index meniscus or total knee arthroplasty. Kaplan-Meier survival analysis and Cox regression were performed to identify risk factors for failure. All patients were contacted to obtain final follow-up patient-reported outcomes (PROs), including International Knee Documentation Committee Subjective Knee Form (IKDC-SKF) and Visual Analogue Scale (VAS) scores. Significance was set to p\u2009<\u20090.05. RESULTS: A total of 137 patients (median age: 26 years; 32% females) were included with a median follow-up of 7 years (interquartile range [IQR]: 4-9 years). The overall failure rate was 25% (n\u2009=\u200934). Medial meniscus repair (hazard ratio [HR] 3.02, p\u2009=\u20090.04) was associated with increased risk of failure, while concomitant ACLR was protective (HR 0.49, p\u2009=\u20090.04) when adjusted for age and fibrin clot augmentation at the time of index surgery. Additionally, failure-free survival was lower among medial versus lateral repairs (p\u2009=\u20090.03) and among isolated repairs compared to concomitant ACLR (p\u2009=\u20090.04). At final follow-up, median (IQR) of IKDC-SKF and VAS scores were 90.8 (75.6-96.6) and 0 (0-2), respectively, among the total included population. CONCLUSIONS: Medial (as compared to lateral) bucket-handle meniscus tears were associated with failure (overall failure rate: 25%), while concomitant ACLR was protective. Based on the findings of this study, surgeons may want to carefully consider tear location and biologic healing to optimize meniscal preservation. LEVEL OF EVIDENCE: Level III, retrospective cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43076035/",
+      "score": 73,
+      "score_reasoning": "Nationwide claims-based study of 61,077 shoulder dislocation patients with 6-13 year follow-up providing population-level recurrence and treatment pathway data that challenges selective cohort-derived estimates.",
+      "bullets": [
+        "Bucket-handle meniscal repairs fail in 1 in 4 patients over a median 7-year follow-up, with medial tears carrying three times the failure risk of lateral tears.",
+        "Performing ACL reconstruction at the same time as meniscal repair cuts the failure risk in half, making combined surgery the preferred approach when ACL deficiency is present.",
+        "Surgeons should factor in tear location and healing biology when counseling patients, as isolated medial repairs carry meaningfully higher reoperation rates than lateral or combined ACL procedures."
+      ]
+    },
+    {
+      "pmid": "43076015",
+      "title": "Bilateral monopedal knee radiographs demonstrate greater static anterior tibial translation in unilateral anterior cruciate ligament deficiency: Generalized joint hypermobility is associated with greater medial-compartment translation asymmetry.",
+      "authors": [
+        "Kahraman HC",
+        "Erden T",
+        "Kayaalp ME"
+      ],
+      "authors_short": "Kahraman HC, Erden T, Kayaalp ME",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To compare medial and lateral static anterior tibial translation percentages (sATT%) between unilateral anterior cruciate ligament (ACL)- or graft-deficient knees and contralateral intact knees and assess whether posterior tibial slope (PTS) and Beighton score modify asymmetry. METHODS: This prospective multicenter cross-sectional study (January-June 2026) included 81 patients with unilateral ACL or ACL-graft deficiency. Bilateral monopedal lateral radiographs obtained at least 1 month after injury measured medial and lateral sATT, normalized to medial tibial plateau width. The contralateral ACL-intact knee served as an internal control. Paired comparisons and generalized estimating equations assessed ligament status, PTS, Beighton score and their interactions, adjusting for age and sex. RESULTS: ACL-deficient knees demonstrated 7.4 percentage points greater medial and 6.1 percentage points greater lateral sATT% than contralateral knees (both p\u2009<\u20090.001). Adjusted ACL-deficiency effects were 6.2 percentage points medially and 5.1 percentage points laterally (both p\u2009<\u20090.001). In ACL-intact knees, each 1\u00b0 increase in PTS was associated with 0.8 and 1.6 percentage points greater medial and lateral sATT%, respectively (p\u2009=\u20090.001 and p\u2009<\u20090.001). PTS additionally amplified the medial ACL-deficiency effect by 1.0 percentage points per degree (95% confidence interval [CI], 0.2-1.7; p\u2009=\u20090.009); the lateral interaction was nonsignificant. Beighton score was not detectably associated with baseline sATT% but modified the deficient-versus-intact difference medially, with each 1-point increase corresponding to an additional 1.0-percentage-point difference (95% CI, 0.1-2.0; p\u2009=\u20090.033). The binary generalized joint hypermobility (GJH) sensitivity analysis, defining GJH as a Beighton score \u22655, was concordant (+6.9 percentage points; 95% CI, 0.8-13.0; p\u2009=\u20090.026). CONCLUSIONS: Unilateral ACL or graft deficiency was associated with greater medial and lateral weight-bearing translation. Greater PTS and Beighton scores were associated with greater medial deficient-versus-intact asymmetry; corresponding lateral interactions were not statistically significant. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43076015/",
+      "score": 69,
+      "score_reasoning": "137-patient retrospective cohort with median 7-year follow-up of bucket-handle meniscal repairs identifying medial tears as high-risk and concomitant ACLR as protective, with clinically actionable findings for arthroscopic surgeons.",
+      "bullets": [
+        "ACL-deficient knees show roughly 6 to 7 percentage points more anterior tibial translation on weight-bearing radiographs than the contralateral intact knee, in both the medial and lateral compartments.",
+        "In patients with ACL deficiency, steeper posterior tibial slope amplifies medial-compartment translation asymmetry by about 1 percentage point per degree, so high-slope knees translate substantially more than low-slope knees.",
+        "Generalized joint hypermobility further increases medial translation asymmetry in ACL-deficient knees, meaning hypermobile patients may warrant closer monitoring or more conservative return-to-sport criteria after ACL injury or graft failure."
+      ]
+    },
+    {
+      "pmid": "43111201",
+      "title": "Patient and Fracture Characteristics Associated with Non-Union After Nonoperative Humeral Shaft Management.",
+      "authors": [
+        "Vise HS",
+        "Patel R",
+        "van Weezenbeek MA",
+        "Lehle CH",
+        "Muhammad M",
+        "Musick AN",
+        "Wong AW",
+        "Shah ID",
+        "Wagner RK",
+        "Aneja A"
+      ],
+      "authors_short": "Vise HS, Patel R, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To determine the rate of nonunion and identify fracture- and patient-related factors associated with nonunion following nonoperative management of humeral shaft fractures with functional bracing. METHODS: Design: Retrospective cohort study. SETTING: Two academic Level 1 trauma centers. PATIENT SELECTION CRITERIA: Adult patients (\u226518 years) with closed humeral shaft fractures (OTA/AO 12) treated nonoperatively with functional bracing between January 2016 and December 2024 were included. OUTCOME MEASURES AND COMPARISONS: The primary outcome was nonunion, defined as conversion to surgery to promote union, including conversion as early as 6 weeks for excessive fracture-site motion and pain, or absence of radiographic union at 9 months. Multivariable logistic regression was performed to evaluate associations of fracture characteristics, patient demographics, and comorbidities with nonunion. RESULTS: 142 patients with humeral shaft fractures (median age 55.5 years [IQR: 34.0-73.5], 58.5% female, median BMI 28.2 kg/m2 [IQR 24.0-32.4]) underwent nonoperative management with functional bracing. Thirty-seven patients (26%) developed nonunion. By fracture location, nonunion rates were 31% for proximal third, 27% for middle third, and 17% for distal third fractures. By fracture pattern, nonunion rates were 33% for transverse, 30% for spiral, 30% for oblique, 19% for wedge, and 15% for multifragmentary fractures. In multivariable logistic regression analysis, wedge fractures demonstrated lower adjusted odds of nonunion compared with transverse fractures, approaching statistical significance (aOR: 0.30; 95% CI: 0.09-1.01; p=0.052). Multifragmentary fractures also demonstrated lower adjusted odds of nonunion compared with transverse fractures, although this did not reach statistical significance (aOR: 0.31; 95% CI: 0.06-1.45; p=0.135). Smoking was independently associated with nonunion (aOR: 6.64; 95% CI: 1.82-24.27; p=0.004). Female sex demonstrated higher adjusted odds of nonunion, although this did not reach statistical significance (aOR: 2.27; 95% CI: 0.94-5.47; p=0.068). CONCLUSIONS: The nonunion rate of humeral shaft fractures following nonoperative management with functional bracing was 26%. Smoking was the only factor independently associated with nonunion. Wedge and multifragmentary fractures demonstrated lower adjusted odds of nonunion, while female sex demonstrated higher adjusted odds; however, these associations did not reach statistical significance and should be interpreted cautiously given the limited number of nonunions. LEVEL OF EVIDENCE: Prognostic Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43111201/",
+      "score": 68,
+      "score_reasoning": "Retrospective cohort of 142 humeral shaft fractures identifying a 26% nonunion rate with fracture pattern predictors, providing useful clinical risk stratification data for the ongoing operative vs nonoperative management debate.",
+      "bullets": [
+        "One in four humeral shaft fractures treated with functional bracing developed nonunion, with transverse fractures carrying the highest rate at 33%.",
+        "Smoking was the only factor independently associated with nonunion, increasing the odds more than sixfold compared to nonsmokers.",
+        "For adult patients with humeral shaft fractures managed nonoperatively, smoking status should be a key consideration when counseling patients on their risk of failing brace treatment."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-11-30T16:07:03.646014-07:00"
+}
