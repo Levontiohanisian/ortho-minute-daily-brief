@@ -1,0 +1,373 @@
+{
+  "brief_date": "2026-12-03",
+  "brief_date_display": "Thursday, December 03",
+  "candidates": [
+    {
+      "pmid": "43118248",
+      "title": "Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial.",
+      "authors": [
+        "Eelsing R",
+        "Penning D",
+        "Hoogendoorn JM",
+        "Saltzherr TP",
+        "Ritchie ED",
+        "van den Bremer J",
+        "van Veen RN",
+        "Goslings JC",
+        "Sosef NL",
+        "Woltz S",
+        "Joosse P",
+        "Heijnen LA",
+        "Winkelhagen J",
+        "Mollen RMHG",
+        "van der Veen AH",
+        "Schepers T"
+      ],
+      "authors_short": "Eelsing R, Penning D, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Surgical site infections (SSIs) are common after implant removal surgery, particularly in the lower extremities, where infection rates of 8% to 20% have been reported. The aim of this study was to determine the effectiveness of a single dose of 2,000 mg of cefazolin on SSIs after implant removal following fixation of fractures below the knee or in the patella. METHODS: This was a multicenter, double-blinded, randomized clinical trial conducted between January 2020 and April 2024 (final follow-up, October 2024) in 18 hospitals (16 teaching and 2 academic) in The Netherlands. A total of 734 participants aged 18 to 75 years undergoing removal of orthopaedic implants used to treat fractures of the patella or fractures located below the knee were eligible for randomization. Participants were randomized 1:1 between a single preoperative intravenous dose of 2,000 mg of cefazolin or a bolus of 0.9% sodium chloride alone. The primary outcome, SSI within 90 days, was compared using a chi-square test in an intention-to-treat analysis. RESULTS: A total of 711 participants (median age of 47 years [interquartile range, 32 to 58 years], 291 [40.9%] male) were available for analysis; 352 were in the cefazolin group and 359 were in the saline solution group. Seventy-five (10.5%) developed an SSI. Forty participants (11.4%) in the cefazolin group developed an SSI versus 35 (9.7%) in the saline solution group (p = 0.484; absolute risk difference, 1.6% [95% confidence interval, -2.9% to 6.1%]). CONCLUSIONS: A single preoperative dose of 2,000 mg of cefazolin was not associated with a significant reduction in the risk of SSI within 90 days following implant removal surgery below the knee. LEVEL OF EVIDENCE: Therapeutic Level I. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43118248/",
+      "score": 88,
+      "score_reasoning": "Large propensity-matched RWE study (2.4M patients) in JBJS examining GLP-1 RA association with tendon injury across multiple sites\u2014highly novel, immediately clinically relevant given widespread GLP-1 RA prescribing, and published in a top-tier journal.",
+      "bullets": [
+        "A single preoperative dose of 2000 mg cefazolin did not reduce surgical site infections compared to placebo after below-knee or patellar implant removal.",
+        "Overall infection rates were high at 10.5%, affecting adults of median age 47 undergoing routine implant removal in a large randomized trial.",
+        "Routine antibiotic prophylaxis for below-knee implant removal is not supported by this evidence, and surgeons should not rely on it to lower infection risk."
+      ]
+    },
+    {
+      "pmid": "43085613",
+      "title": "Structural Benefit, Selective Functional Gain: Double-Row Versus Single-Row Arthroscopic Rotator Cuff Repair - A Tear-Stratified Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Ghazy A",
+        "Marie ME",
+        "Hassan AY",
+        "Ahmed AI",
+        "Hawila AM"
+      ],
+      "authors_short": "Ghazy A, Marie ME, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Single-row (SR) and double-row (DR) fixation are common arthroscopic rotator cuff repair techniques, but whether DR's biomechanical advantages translate into improved structural, functional, or patient-reported outcomes remains unclear. Prior meta-analyses have not separately examined modern DR configurations, tear thickness, size, and follow-up. PURPOSE: To compare arthroscopic SR and DR repair across structural, functional, and patient-reported outcomes, with prespecified subgroups by DR configuration, partial- versus full-thickness retears, tear size, study design, and follow-up. STUDY DESIGN: Systematic review and meta-analysis. METHODS: Six databases were searched from inception through March 2026 for randomized trials (RCTs) and non-randomized comparative studies comparing arthroscopic SR with DR repair. Random-effects models pooled risk ratios (RRs) for retear and mean differences (MDs) or standardized mean differences (SMDs) for functional outcomes, with 95% CIs. Risk of bias (RoB 2, ROBINS-I) and certainty (GRADE) were assessed, with leave-one-out and small-study sensitivity analyses. RESULTS: Fifty-five studies (4775 shoulders; 23 RCTs) were included. DR repair reduced full-thickness retear (40 studies; RR, 0.69 [95% CI, 0.55-0.86]; number needed to treat [NNT], 21) and partial-thickness retear (12 studies; RR, 0.57 [0.43-0.75]; NNT, 10), persisting in RCTs alone (RR, 0.60 [0.45-0.80]). UCLA scores favored DR at all intervals (MD, 0.76-1.66) and ASES scores at short- and long-term follow-up (MD, 1.75-2.58), but all fell below the minimal clinically important difference; Constant-Murley and pain scores did not differ. Functional and range-of-motion advantages were concentrated in large and massive tears, with no benefit in small and medium tears. DR required longer operative time (MD, 15.95 minutes). CONCLUSION: DR repair reduces retear, with the greatest absolute reduction observed for partial-thickness retears. Functional and motion advantages are primarily evident in large and massive tears, while no clinically important differences are observed in small and medium tears. Construct selection should be guided by tear size and remnant tendon quality rather than an assumed universal superiority of DR repair. The certainty of the evidence supporting these conclusions is moderate to high.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43085613/",
+      "score": 85,
+      "score_reasoning": "High-quality meta-analysis of 55 studies (4775 shoulders, 23 RCTs) in a strong shoulder journal providing definitive tear-stratified evidence on single- vs double-row rotator cuff repair with GRADE assessment, directly guiding surgical technique selection.",
+      "bullets": [
+        "Double-row repair reduces retear rates compared to single-row repair across all tear sizes, with the greatest benefit seen in partial-thickness retears (NNT 10).",
+        "Functional and range-of-motion gains with double-row repair are limited to large and massive tears, with no clinically meaningful difference in small and medium tears.",
+        "For small and medium tears, single-row repair is a reasonable choice, as double-row adds operative time without improving patient-reported outcomes."
+      ]
+    },
+    {
+      "pmid": "43078259",
+      "title": "Early- to Mid-Term Revision Risk Following Anatomic vs. Reverse Total Shoulder Arthroplasty for Primary Osteoarthritis: A Propensity-Matched Analysis of 13,124 Patients.",
+      "authors": [
+        "Johri M",
+        "Yazdanpanah S",
+        "Bouzid NM",
+        "Reiter CR",
+        "Mun J",
+        "Satalich JR"
+      ],
+      "authors_short": "Johri M, Yazdanpanah S, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Registry studies report mixed findings on revision risk differences between reverse total shoulder arthroplasty (rTSA) and anatomic total shoulder arthroplasty (aTSA) in patients with primary osteoarthritis (OA). This study compared revision risk over early- to mid-term follow-up between aTSA and rTSA in US patients with primary OA. METHODS: A retrospective cohort study was conducted using the multicenter TriNetX US Collaborative Network database. ICD-10 coding identified patients undergoing primary aTSA or rTSA for primary OA from October 2015-October 2026. Patients with prior hemiarthroplasty/surface replacement, rotator cuff tear, proximal humerus fracture, rheumatoid arthritis, avascular necrosis, prior revision arthroplasty, or the competing arthroplasty type were excluded. Cohorts were matched using 1:1 nearest-neighbor propensity scoring. Kaplan-Meier survival analysis and Cox proportional hazards models were used. Time-partitioned, broad-cohort, sex-stratified, age-stratified, and outcome-restricted analyses of both-component revisions were conducted. RESULTS: Propensity score matching yielded 6,562 matched patients per cohort. Median follow-up was 6.0 years (aTSA) and 4.0 years (rTSA). Revision occurred in 253 aTSA patients (3.9%) versus 251 rTSA (3.8%; HR 0.79, 95%CI 0.66-0.94, P=.008) with violation of proportional hazards (P<.001). After Benjamini-Hochberg correction, aTSA was associated with a significantly lower revision hazard during the first postoperative year (HR 0.50, 95%CI 0.37-0.68), concentrated in days 1-90 (HR 0.21, 95%CI 0.13-0.35). No significant association was observed during days 91-365 (HR 1.15, 95%CI 0.75-1.78) or years 1-5 (HR 0.86, 95%CI 0.66-1.13). Beyond 5 years, the HR favored rTSA, but this association did not remain significant after multiple-comparison correction. Significant associations favoring aTSA were observed in the broad cohort (HR 0.88, 95%CI 0.79-0.98), males (HR 0.55, 95%CI 0.42-0.71), patients <65 years (HR 0.67, 95%CI 0.49-0.91), and revisions of both humeral and glenoid components in the first postoperative year (HR 0.56, 95%CI 0.39-0.81). Associations were nonsignificant in females, patients \u226565 years, and for both-component revisions across full follow-up. CONCLUSION: In this retrospective propensity score-matched analysis of patients in the US, the association between arthroplasty type and revision hazard varied over time. The lower revision hazard associated with aTSA during the first postoperative year was concentrated within the first 90 days, with no significant association detected during subsequent postoperative intervals. These findings differ from those of the most recent comparable study and highlight the importance of considering postoperative timing when evaluating revision risk by arthroplasty type. Better understanding of differential revision risk by arthroplasty type may help surgeons with decision-making and patient counseling at the time of primary arthroplasty. LEVEL OF EVIDENCE: Level III, Retrospective Cohort Comparison Using Large Database, Treatment Study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43078259/",
+      "score": 84,
+      "score_reasoning": "Multicenter RCT in JBJS (734 patients, 18 hospitals) definitively showing prophylactic cefazolin does not reduce SSI after below-knee implant removal\u2014high clinical relevance, strong study design, and practice-changing negative result.",
+      "bullets": [
+        "In propensity-matched patients with primary osteoarthritis, anatomic total shoulder arthroplasty had a lower revision risk than reverse total shoulder arthroplasty only within the first 90 days after surgery, with no significant difference detected from 90 days onward.",
+        "The early revision advantage with anatomic total shoulder arthroplasty was most pronounced in males and patients under 65, while women and patients 65 and older showed no significant difference in revision risk between implant types.",
+        "Beyond 5 years, overall revision rates were similar between both implant types, so arthroplasty type alone should not drive decision-making for primary osteoarthritis outside of patient-specific factors."
+      ]
+    },
+    {
+      "pmid": "43110269",
+      "title": "Propensity-Matched Analysis of Complications in Elderly Patients Undergoing Total Versus Unicompartmental Knee Arthroplasty.",
+      "authors": [
+        "Rodriguez AN",
+        "Stern J",
+        "Magruder ML"
+      ],
+      "authors_short": "Rodriguez AN, Stern J, Magruder ML",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Total knee arthroplasty (TKA) is the gold standard for end-stage knee osteoarthritis, yet unicompartmental knee arthroplasty (UKA) offers a less invasive alternative for patients who have isolated compartment disease. While UKA has been associated with improved perioperative outcomes, concerns remain regarding its use in elderly patients due to potential risks of implant failure and compromised bone quality. This study aimed to compare postoperative complications between UKA and TKA in patients 75 years and older. METHODS: A retrospective cohort study was conducted using a large claims database from 2014 to 2023. Patients 75 to 89 years of age undergoing primary UKA or TKA were identified. The UKA patients were propensity score matched one to five to TKA patients based on demographics and comorbidities, yielding 82,359 patients (13,737 UKA; 68,622 TKA). Outcomes included 90-day medical complications, two-year implant-related complications, readmissions, and healthcare costs. Multivariate logistic regressions were used to calculate odds ratios (OR) with a significance of P < 0.003. RESULTS: The UKA group was associated with significantly lower rates of 90-day medical complications, including deep vein thrombosis (0.2 versus 0.4%; OR 0.39), venous thromboembolism (0.2 versus 0.5%; OR 0.50), and acute kidney injury (0.9 versus 1.2%; OR 0.69) (all P \u2264 0.001). The UKA patients also demonstrated lower rates of periprosthetic joint infection (0.7 versus 1.0%; OR 0.63) and readmission (3.5 versus 5.3%; OR 0.63) within two years. However, UKA was associated with a higher rate of all-cause revision at two years (1.8 versus 1.2%; OR 1.53; P = 0.001). CONCLUSION: In patients aged 75 years and older, UKA is associated with lower rates of early medical complications, infection, readmission, and healthcare costs compared with TKA, although with a modestly increased risk of revision. These findings support UKA as a favorable option in appropriately selected elderly patients, particularly when prioritizing perioperative safety and recovery.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110269/",
+      "score": 80,
+      "score_reasoning": "Large propensity-matched analysis (82,359 patients) comparing UKA vs TKA in elderly patients showing significantly lower perioperative complications with UKA\u2014directly practice-relevant for a debated clinical decision in a large population.",
+      "bullets": [
+        "In patients aged 75 to 89 with isolated compartment knee arthritis, UKA produced lower rates of blood clots, acute kidney injury, periprosthetic infection, and 90-day readmission compared to TKA.",
+        "UKA carried a higher two-year revision rate than TKA in this age group (1.8% vs 1.2%), so implant longevity remains a real trade-off when choosing between procedures.",
+        "For elderly patients where perioperative safety is the priority, UKA is a reasonable choice, provided compartmental disease is truly isolated and the patient understands the modestly higher revision risk."
+      ]
+    },
+    {
+      "pmid": "43078222",
+      "title": "Outcomes of Staged Sham Incisions Prior to Total Knee Arthroplasty in High-Risk Patients.",
+      "authors": [
+        "Kreul T",
+        "Carcione T",
+        "Xie SZ",
+        "Payne C",
+        "Tausinga T",
+        "Christopher Z",
+        "Spangehl M",
+        "Rebecca A",
+        "Clarke H",
+        "Casey W"
+      ],
+      "authors_short": "Kreul T, Carcione T, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Patients undergoing total knee arthroplasty (TKA) with prior knee surgery often present with multiple or intersecting scars, compromising the soft tissue envelope and increasing the risk of wound complications. Staged sham incisions have been proposed to evaluate and optimize soft tissue viability and facilitate subsequent TKA though outcome data remain limited. This study evaluated wound healing after staged sham incisions and subsequent progression to TKA in high-risk patients. METHODS: A retrospective cohort study was conducted of patients undergoing staged sham knee incisions prior to TKA at a single academic institution between 2017 and 2025. Inclusion criteria included a planned staged sham incision before TKA and adequate follow-up. Patient demographics, comorbidities, scar characteristics, and postoperative outcomes were collected. The primary outcomes included wound healing complications following the sham incision and successful progression to TKA. The secondary outcomes included complications following definitive arthroplasty. There were 18 patients who met inclusion criteria. RESULTS: Patients demonstrated significant preexisting scar burden (mean 1.83 prior scars), with 14 of 18 requiring a new incision. Following the sham procedure, seven patients experienced delayed wound healing or dehiscence, and one patient developed a superficial infection. All were managed nonoperatively. Despite these complications, all patients achieved complete healing. All patients subsequently underwent TKA at a mean of ten months after sham incision. No patients developed postoperative wound complications, periprosthetic joint infection, reoperation, or limb-threatening events following TKA at a mean follow-up of 13.6 months. CONCLUSIONS: In this selected cohort of high-risk patients, all sham incisions ultimately healed and all patients subsequently underwent TKA without postoperative wound complications. Delayed wound healing following sham incision did not preclude successful progression to arthroplasty once complete healing was achieved. Although these findings demonstrate the feasibility of a staged sham incision approach, its utility relative to proceeding directly to TKA cannot be determined without a comparison group.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43078222/",
+      "score": 79,
+      "score_reasoning": "Large propensity-matched analysis (13,124 patients) in a leading shoulder journal comparing aTSA vs rTSA revision risk for primary OA with time-stratified Kaplan-Meier analysis\u2014directly informs one of the most common decision points in shoulder arthroplasty.",
+      "bullets": [
+        "In 18 high-risk TKA patients with scarred soft tissue envelopes, a staged sham incision was performed first, with 7 of 18 developing delayed healing or dehiscence, all managed nonoperatively.",
+        "Despite wound healing problems after the sham procedure, every patient went on to complete TKA at a mean of 10 months later with no wound complications, infection, or reoperation.",
+        "For patients with heavy scar burden around the knee, a staged sham incision appears feasible as a soft tissue test run before TKA, though no comparison group exists to confirm it outperforms proceeding directly to arthroplasty."
+      ]
+    },
+    {
+      "pmid": "43076610",
+      "title": "Increased Lateral to Medial Posterior Tibial Slope Differential Is Associated With Increased Revision Risk After Acute ACL Reconstruction.",
+      "authors": [
+        "Beauchamp-Chalifour P",
+        "Giannakis PE",
+        "Retzky JS",
+        "Covin SE",
+        "Pechstein AE",
+        "Allen A",
+        "Dines J",
+        "Fealy S",
+        "Gomoll A",
+        "Hannafin J",
+        "Kelly A",
+        "MacGillvray J",
+        "McCarthy M",
+        "Nwachukwu B",
+        "Ranawat A",
+        "Rodeo S",
+        "Strickland S",
+        "Taylor S",
+        "Warren R",
+        "Wickiewicz T",
+        "Stein BS",
+        "Sutton K",
+        "Nawabi DH",
+        "Pearle AD",
+        "Williams RJ",
+        "Marx RG"
+      ],
+      "authors_short": "Beauchamp-Chalifour P, Giannakis PE, et al.",
+      "journal": "The American journal of sports medicine",
+      "journal_abbrev": "Am J Sports Med",
+      "year": "2026",
+      "abstract": "BACKGROUND: Recent evidence suggests that an increased lateral posterior tibial slope (PTS) relative to the medial PTS may increase internal rotatory instability of the knee and could contribute to anterior cruciate ligament reconstruction (ACLR) failure. However, whether this slope differential is associated with an increased risk of revision ACLR remains unclear in clinical practice. PURPOSE: To determine whether an increased delta PTS, defined as lateral minus medial PTS on magnetic resonance imaging (MRI), is associated with an increased risk of revision ACLR. STUDY DESIGN: Cohort study; Level of evidence, 3. METHODS: In this retrospective cohort study, a longitudinally maintained registry of consecutive patients undergoing primary ACLR at a single academic orthopaedic institution between January 2019 and December 2022 was reviewed. Lateral and medial PTSs were measured on preoperative MRI, and the delta PTS was computed. Multivariable Cox proportional hazards regression was used to evaluate the association between delta PTS and revision ACLR. A receiver operating characteristic (ROC) curve for the association of delta PTS with revision ACLR within 2 years was constructed to estimate the area under the curve (AUC). A delta PTS threshold corresponding to a specificity of 90% was identified to explore a potential threshold for ruling out an increased risk of revision ACLR. RESULTS: The cohort included 712 patients undergoing primary ACLR, of whom 52% were female. With a mean follow-up of 41 months (SD, 17 months), 31 (4.4%) patients underwent revision ACLR. The delta PTS was greater in patients who underwent revision compared with those who did not (2.9\u00b0 [SD, 2.8\u00b0] vs -0.3\u00b0 [SD, 2.8\u00b0]; P < .001). After adjustment for known clinical predictors of anterior cruciate ligament (ACL) graft failure, each 1\u00b0 increase in the delta PTS was associated with a 51% higher risk of revision ACLR over time (hazard ratio, 1.51; 95% CI, 1.31-1.75; P < .001). The ROC yielded an AUC of 0.88 (95% CI, 0.80-0.95). The threshold corresponding to a specificity of 90% was 3.1\u00b0 of the delta PTS, suggesting that patients with a delta PTS <3.1\u00b0 are at low risk for revision. CONCLUSION: An increased lateral to medial delta PTS is associated with a higher risk of revision ACLR.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43076610/",
+      "score": 76,
+      "score_reasoning": "Novel large-scale JBJS study evaluating GLP-1 RA and bariatric surgery effects on TKA outcomes in obese patients with propensity matching\u2014timely and directly applicable given rising GLP-1 RA use in arthroplasty candidates.",
+      "bullets": [
+        "In 712 primary ACL reconstructions, patients who needed revision had a lateral-to-medial posterior tibial slope difference averaging 3.2 degrees greater than those who did not.",
+        "Each 1-degree increase in this slope differential was associated with a 51% higher revision risk, independent of other known failure predictors.",
+        "A slope differential below 3.1 degrees identifies patients at low revision risk, making this MRI measurement a practical preoperative screening tool for orthopaedic surgeons planning ACL reconstruction."
+      ]
+    },
+    {
+      "pmid": "43076395",
+      "title": "Effect of Concomitant Meniscectomy versus Meniscus Repair on 2-year Revision Risk After Anterior Cruciate Ligament Reconstruction: A Matched Cohort Study.",
+      "authors": [
+        "Auerbach E",
+        "Mastrokostas LE",
+        "Budin JS",
+        "Johnson M",
+        "Yusupov D",
+        "Singh R",
+        "Rajan R",
+        "Kopilak E",
+        "Tyagi A",
+        "Monas A",
+        "Rodriguez AN",
+        "Sheth B",
+        "Magruder M",
+        "Mastrokostas PG",
+        "Gilat R",
+        "Razi AE",
+        "Ng MK"
+      ],
+      "authors_short": "Auerbach E, Mastrokostas LE, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Meniscal tears frequently accompany anterior cruciate ligament (ACL) injuries, but the short-term effect of concomitant meniscal treatment on ACLR failure remains unclear. The goal of this study was to determine whether meniscectomy or meniscus repair performed during ACLR affects 2-year ACL revision risk compared with isolated ACLR and to evaluate revision surgery patterns for meniscus tears by tear location and morphology. METHODS: Adult patients undergoing ACLR in the PearlDiver Mariner database from 2015 to 2023 were included. Cohorts were isolated ACLR, ACLR with meniscectomy, or ACLR with meniscus repair. Groups were 1:1 matched on demographics/comorbidities. The primary outcome was ACL revision within 2 years. Secondary outcomes were subsequent meniscectomy or repeat meniscus repair. Results are reported as odds ratios (ORs) with 95% CIs. RESULTS: Among 105,238 ACLR patients, concomitant meniscectomy was not associated with higher 2-year ACL revision compared with isolated ACLR (4.0% vs 3.9%; OR 0.97, 95% CI, 0.90 to 1.06; P = 0.466). Similarly, meniscus repair was not associated with higher revision versus isolated ACLR (5.0% vs 4.6%; OR 0.91, 95% CI, 0.82 to 1.01; P = 0.076). When comparing meniscectomy versus repair within tear location strata, meniscectomy was associated with fewer subsequent meniscal procedures for both medial and lateral tears (all P \u2264 0.004), while ACL revision rates were similar between treatments (medial: OR 1.00, P = 0.999; lateral: OR 0.94, P = 0.603). Within tear morphology strata, meniscectomy was associated with fewer subsequent meniscectomies versus repair across bucket-handle, complex, and peripheral tears (all P \u2264 0.012) and fewer repeat repairs for complex tears (OR 0.52; P < 0.001), while ACL revision rates were similar across morphologies. CONCLUSION: Concomitant meniscal surgery at the time of ACLR did not increase 2-year ACL revision risk compared with isolated ACLR. Meniscectomy was associated with fewer subsequent meniscal procedures than repair, while tear morphology influenced revision surgery patterns.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43076395/",
+      "score": 75,
+      "score_reasoning": "AJSM retrospective cohort (712 patients) demonstrating increased lateral-to-medial posterior tibial slope differential is associated with higher revision ACLR risk\u2014clinically actionable anatomic risk factor with clear threshold identified.",
+      "bullets": [
+        "In over 100,000 ACL reconstruction patients, neither concomitant meniscectomy nor meniscus repair increased the risk of ACL revision at 2 years compared to isolated ACL reconstruction.",
+        "For patients with medial or lateral meniscus tears treated at the time of ACL reconstruction, meniscectomy led to fewer subsequent meniscal procedures than repair, regardless of tear location or morphology.",
+        "Surgeons can counsel patients that the choice between meniscectomy and repair at the time of ACL reconstruction does not affect short-term graft survival, though repair carries a higher rate of return to the operating room for the meniscus."
+      ]
+    },
+    {
+      "pmid": "43097130",
+      "title": "Risk Factors for Contralateral Slipped Capital Femoral Epiphysis: Systematic Review and Meta-Analysis of Observational Studies.",
+      "authors": [
+        "Addar A",
+        "Alrasheed K",
+        "Alorayyidh M",
+        "Alanazi S",
+        "Aldosari Z",
+        "Benfaris D"
+      ],
+      "authors_short": "Addar A, Alrasheed K, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Children presenting with unilateral slipped capital femoral epiphysis (SCFE) are at risk of subsequent contralateral disease, but the risk factors that should guide surveillance or prophylactic fixation remain uncertain. This systematic review and meta-analysis evaluated demographic, clinical, and radiographic factors for contralateral SCFE. METHODS: This systematic review and meta-analysis was conducted in accordance with the PRISMA 2020 guidelines and registered with PROSPERO (CRD420261334939). MEDLINE, Scopus, Cochrane Central Register of Controlled Trials, and Web of Science were searched from inception through February 11, 2026. Eligible observational studies compared patients who developed contralateral SCFE with those who did not and reported candidate risk factors. Two reviewers independently screened studies, extracted data, and assessed quality using the Newcastle-Ottawa Scale. Random-effects meta-analyses pooled mean differences or odds ratios with 95% CIs. RESULTS: The search identified 507 records. Overall, 41 studies, including 18,767 patients, were included, of whom 2946 developed subsequent contralateral SCFE. Contralateral slip was associated with younger age, endocrine abnormality, open triradiate cartilage, lower modified Oxford score, increased posterior sloping angle, increased alpha angle, lower Southwick slip angle, lower lateral center-edge angle, reduced epiphyseal extension ratios, and lower frontal tilt angle. Peritubercle lucency showed a significant but imprecise association based on limited data. Sex, body mass index, renal disease, side of initial slip, slip chronicity, slip stability, physeal sloping angle, T\u00f6nnis angle, acetabular depth-width ratio, and posterior epiphyseal angle were not significantly associated with contralateral involvement. CONCLUSIONS: Risk of contralateral SCFE appears multifactorial. Younger, skeletally immature patients and those with endocrine abnormalities or high-risk radiographic features may warrant closer surveillance and individualized consideration of prophylactic fixation. Because the available evidence is observational and several estimates showed heterogeneity, clinical decisions should integrate multiple risk factors rather than rely on a single measurement. LEVEL OF EVIDENCE: Level III-systematic review and meta-analysis of Level II and III observational studies.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43097130/",
+      "score": 74,
+      "score_reasoning": "Systematic review and meta-analysis in a top pediatric orthopaedics journal evaluating risk factors for contralateral SCFE across 18,767 patients\u2014directly guides surveillance and prophylactic fixation decisions in a high-stakes pediatric condition.",
+      "bullets": [
+        "In children with unilateral SCFE, contralateral slip is more likely in younger, skeletally immature patients and those with an endocrine disorder.",
+        "High-risk radiographic features on the contralateral hip, including increased posterior sloping angle, increased alpha angle, and open triradiate cartilage, are associated with subsequent slip.",
+        "No single factor reliably predicts contralateral SCFE, so decisions about prophylactic fixation should be based on the overall combination of age, endocrine status, and radiographic findings."
+      ]
+    },
+    {
+      "pmid": "43123001",
+      "title": "Patients undergoing meniscal suture repair demonstrate greater improvements in quality of life compared with partial meniscectomy: Results from the German Arthroscopy Registry (DART).",
+      "authors": [
+        "Gr\u00e4ber S",
+        "Hinz M",
+        "Szymski D",
+        "Lutter C",
+        "Tischer T"
+      ],
+      "authors_short": "Gr\u00e4ber S, Hinz M, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To compare patient-reported outcomes following meniscal repair and partial meniscectomy based on the German Arthroscopy Registry (DART). METHODS: Patients undergoing primary isolated partial meniscectomy or meniscal suture repair (2017-2026) were identified from DART. EuroQol-five-dimension-questionnaire (EQ)-value and Knee Injury Osteoarthritis Outcome Score (KOOS) were analysed from preoperatively up to 5 years postoperatively. Effects of age and body mass index (BMI) were analysed using linear mixed-model analyses. RESULTS: In total, 482 meniscal repairs and 2374 partial meniscectomies were included. Meniscal repair-patients were younger (40.6\u2009\u00b1\u200912.3 vs. 53.0\u2009\u00b1\u200911.3 years, p\u2009<\u20090.001) and had a lower BMI (BMI; 26.7\u2009\u00b1\u20095.3 vs. 27.8\u2009\u00b1\u20096.2\u2009kg/m2, p\u2009<\u20090.001). Patients undergoing meniscal suture repair tended to have a higher risk for revision surgery (hazard ratio 2.25, p\u2009=\u20090.084). For meniscal repairs, EQ-value and KOOS were lower preoperatively compared to partial meniscectomies (EQ-value: 0.65\u2009\u00b1\u20090.25 vs. 0.80\u2009\u00b1\u20090.18, p\u2009<\u20090.001; KOOS: 53.3\u2009\u00b1\u200918.4 vs. 56.7\u2009\u00b1\u200917.3, p\u2009=\u20090.001). While EQ-value remained lower in the meniscal repair group one year postoperatively (0.89\u2009\u00b1\u20090.14 vs. 0.92\u2009\u00b1\u20090.12, p\u2009=\u20090.020) with no further differences through the final follow-up, those patients showed greater increase from preoperative to all follow-up examinations compared to the partial meniscectomy group (highest increase at final follow-up: 0.27\u2009\u00b1\u20090.22 vs. 0.12\u2009\u00b1\u20090.18, p\u2009<\u20090.001). KOOS was lower in the meniscal repair group 6 months postoperatively (76.2\u2009\u00b1\u200916.6 vs. 79.3\u2009\u00b1\u200917.0, p\u2009=\u20090.001) with no further differences (including final follow-up). Regarding partial meniscectomy, there was a negative association between outcome and BMI (EQ-value: \u03b2\u2009=\u2009-0.006, p\u2009=\u20090.003; KOOS: \u03b2\u2009=\u2009-0.735, p\u2009<\u20090.001) and outcome and age (EQ-value: \u03b2\u2009=\u2009-0.002, p\u2009=\u20090.045; KOOS: \u03b2\u2009=\u2009-0.204, p\u2009=\u20090.028). No associations were found for meniscal repair. CONCLUSION: Patients selected for meniscal repair showed greater total improvement in quality of life up to 5 years postoperatively, but early quality of life and knee function lag behind for up to 1 year. Higher BMI and older age seem to have an association with inferior outcomes following partial meniscectomy. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43123001/",
+      "score": 73,
+      "score_reasoning": "Large registry study (2856 patients) from DART comparing meniscal repair vs partial meniscectomy outcomes up to 5 years showing greater QOL improvement with repair\u2014supports the growing emphasis on meniscal preservation with meaningful long-term data.",
+      "bullets": [
+        "Meniscal repair patients had lower knee scores at baseline but achieved greater quality of life gains than partial meniscectomy patients, with outcomes converging by one year and remaining equivalent through five years.",
+        "Patients undergoing partial meniscectomy with higher BMI or older age had worse functional outcomes, while these factors did not affect results after meniscal repair.",
+        "Meniscal repair carries a higher revision risk than partial meniscectomy, so patient selection and counselling on the slower recovery should be part of the preoperative discussion."
+      ]
+    },
+    {
+      "pmid": "43110799",
+      "title": "Factors Affecting Infection Rates for Open Distal Radius Fractures: A Multicenter Study.",
+      "authors": [
+        "Kim E",
+        "Tornetta P",
+        "Windmueller R",
+        "Stinner D",
+        "Busby C",
+        "Badhe N",
+        "Rothman A",
+        "Richard M",
+        "Sheaffer K",
+        "Wallentin-Flores J",
+        "Bell A",
+        "Li V",
+        "Langhammer C",
+        "Adams J",
+        "Egol K",
+        "Sajid MI",
+        "Mir H",
+        "Khaleel M",
+        "Della Rocca G",
+        "Ryan W",
+        "Bayne C",
+        "Frith K",
+        "Spitler C",
+        "Carlson JB",
+        "Daccarett M",
+        "Ozery M",
+        "Krause P",
+        "Ozer K",
+        "Cruz JP",
+        "Lin C",
+        "Griffith K",
+        "Nicholson L",
+        "Perry K",
+        "Christy M",
+        "Calfee R",
+        "Suryavanshi J",
+        "Nino S",
+        "Berns E",
+        "Mehta S",
+        "Mahmoud AN",
+        "Horwitz D",
+        "Craft M",
+        "Lehman T",
+        "Ndoja S",
+        "Sanders D",
+        "Meixner S",
+        "Azer E"
+      ],
+      "authors_short": "Kim E, Tornetta P, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To evaluate risk factors for infection after open metaphyseal distal radius fractures. METHODS: Design: Retrospective prognostic cohort study. SETTING: 24 trauma centers (United States, United Kingdom, Canada). PATIENT SELECTION CRITERIA: Adults with open metaphyseal distal radius fractures (OTA/AO 2R3) treated from 2012 to 2022 and followed for at least 6 months, to union, or to an adverse event were included. Fractures with diaphyseal extension or ipsilateral operative carpal, hand, or proximal upper-extremity injuries were excluded. OUTCOME MEASURES AND COMPARISONS: The primary outcome was infection (superficial or deep); secondary outcomes were deep infection, fracture-related complications. Patient, injury, and treatment factors, including antibiotic and debridement timing, were analyzed with multivariable adjustment. RESULTS: Of 581 patients (255 men; mean age 55.5 years, range 18.0-100.0; mean follow-up 45.2 weeks), 341 (60.4%) had Gustilo-Anderson type I, 183 (32.4%) type II, and 41 (7.3%) type III fractures. Median time from presentation to debridement was 17.2 hours (interquartile range 10.4-22.9); 126 patients (21.7%) were debrided after 24 hours, and type III fractures were debrided sooner (13.3 vs. 17.4 hours; p=0.002). Infection occurred in 37 (6.4%): 14 (2.4%) superficial and 23 (4.0%) deep. Infection was associated with male sex (9.0% vs. 4.3%; p=0.021), high-energy mechanism (8.2% vs. 4.0%; p=0.038), alcohol use (13.2% daily vs. 4.7% none; p=0.047), wound contamination (13.5% vs. 5.4%; p=0.018), type III fracture (26.8% vs. 4.4% for type I; p<0.001), and initial external fixation (14.7% vs. 3.8% internal fixation; p<0.001). On multivariable analysis, type III fracture (adjusted odds ratio [aOR] 6.8 vs. type I; 95% confidence interval [CI] 2.6-17.6) and daily alcohol use (aOR 4.0 vs. none; 95% CI 1.5-10.8) were independent risk factors, whereas wound contamination (aOR 2.0; 95% CI 0.8-4.6), longer time to debridement (aOR 1.2 per log-hour; 95% CI 0.8-1.8), and longer time to antibiotics (aOR 1.0 per log-hour; 95% CI 0.7-1.3) were not. Type III fracture and daily alcohol use remained associated with deep infection (aOR 9.2 and 4.2, respectively). Exploratory interval analysis identified no time to debridement or antibiotics beyond which infection increased. Infection was associated with nonunion (29.7% vs. 4.8%; p<0.001). CONCLUSIONS: Gustilo-Anderson type III fracture and daily alcohol use were independent risk factors for infection, including deep infection, after open distal radius fractures. Wound contamination was associated with infection only before adjustment. Time to antibiotics was not associated with infection, and time to debridement was not associated with infection overall or beyond any threshold; these data cannot establish that delayed debridement is safe. LEVEL OF EVIDENCE: Prognostic Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110799/",
+      "score": 72,
+      "score_reasoning": "Multicenter retrospective cohort (581 patients, 24 centers) in JOT identifying infection risk factors for open distal radius fractures including antibiotic timing\u2014directly applicable to trauma practice with strong multicenter design.",
+      "bullets": [
+        "In open distal radius fractures, Gustilo type III injury and daily alcohol use were the only independent predictors of infection, including deep infection.",
+        "Time to debridement and time to antibiotics were not associated with infection at any threshold, though the study cannot confirm that delayed debridement is safe.",
+        "Infection was strongly linked to nonunion, making early identification of high-risk patients, type III fractures and daily drinkers, clinically important for counseling and follow-up planning."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-03T05:17:06.870450-07:00"
+}
