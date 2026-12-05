@@ -1,0 +1,337 @@
+{
+  "brief_date": "2026-12-05",
+  "brief_date_display": "Saturday, December 05",
+  "candidates": [
+    {
+      "pmid": "43118249",
+      "title": "Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist Use Is Associated with Increased Odds of Tendon Injury Across Multiple Tendon Groups: A Propensity-Matched Analysis of Over 2.4 Million Patients.",
+      "authors": [
+        "Eischeid A",
+        "Mian M",
+        "Parmar R",
+        "Paradis J",
+        "McDaniel L",
+        "Carter T",
+        "Lederman E",
+        "Patel M"
+      ],
+      "authors_short": "Eischeid A, Mian M, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are widely prescribed for type-2 diabetes mellitus (T2DM) and are increasingly prescribed for obesity, yet their musculoskeletal effects remain poorly characterized. This study evaluated the risk of GLP-1 RA-associated tendon injury across anatomically distinct sites in both T2DM and obese populations. METHODS: Two independent retrospective cohort analyses were performed using the TriNetX federated research network, which was stratified by GLP-1 RA indication (TD2M or obesity without diabetes). Patients who were prescribed a GLP-1 RA were 1:1 propensity-matched to controls on the basis of demographic characteristics, body mass index (BMI) category, and relevant comorbidities. After matching, 776,649 GLP-1 RA users remained in the T2DM cohort and 437,075 remained in the obesity cohort. The first-instance injury to the hamstring, quadriceps, triceps, biceps, Achilles, pectoralis major, and rotator cuff tendons was identified using International Classification of Diseases, 10th Revision (ICD-10) codes at 1 and 2 years of follow-up. Odds ratios (ORs) with 95% confidence intervals were calculated. RESULTS: Matched GLP-1 RA users in the T2DM and obesity cohorts had mean ages of 57.3 and 47.1 years, respectively; 55.9% and 73.6% were female, 70.2% and 76.8% were White, and 7.7% and 5.6% were Hispanic or Latino. Patients with T2DM who were prescribed a GLP-1 RA had increased odds of tendon injury relative to controls across all 7 tendon groups at both 1 and 2 years (p \u2264 0.034 for all). The hamstring showed the largest increase in the odds of injury (1-year OR, 1.76; 2-year OR, 1.61; p < 0.001 for both) and the rotator cuff demonstrated the highest incidence of injury (1.53% among GLP-1 RA users and 1.14% among controls at 2 years; OR, 1.35; p < 0.001) in the T2DM cohort. In the obesity cohort, only the hamstring, biceps, and rotator cuff demonstrated a significant association at 1 year (OR, 1.34, 1.26, and 1.09, respectively; p \u2264 0.006 for all), and only the hamstring and biceps continued to have a significant association at 2 years; the remaining tendons had nonsignificant associations at both time points. CONCLUSIONS: GLP-1 RA use was associated with increased odds of tendon injury at multiple anatomic sites. The association was stronger and more consistent in the T2DM cohort, in which significance was reached in all 7 tendon groups at both time points, than in the obesity cohort, in which significance was reached in only 3 of 7 groups at 1 year and 2 of 7 groups at 2 years. The effect observed in the T2DM group may therefore reflect a contribution from diabetes-related tendinopathy rather than a GLP-1 RA effect in isolation. LEVEL OF EVIDENCE: Therapeutic Level III. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43118249/",
+      "score": 82,
+      "score_reasoning": "Large-scale propensity-matched analysis (2.4M patients) in JBJS examining GLP-1 RA association with tendon injury across multiple sites is highly novel, clinically timely given widespread GLP-1 prescribing, and published in the field's top journal.",
+      "bullets": [
+        "GLP-1 receptor agonist use was associated with higher odds of tendon injury across all seven tendon groups studied in diabetic patients, with hamstring injuries showing the largest increase and rotator cuff injuries being the most common.",
+        "In obese patients without diabetes, the association was weaker and limited to hamstring, biceps, and rotator cuff tendons, suggesting that diabetes itself contributes meaningfully to the tendon injury risk seen in diabetic GLP-1 users.",
+        "Orthopaedic surgeons should be aware that patients on GLP-1 agonists, particularly those with diabetes, may carry elevated tendon injury risk across multiple anatomic sites."
+      ]
+    },
+    {
+      "pmid": "43085613",
+      "title": "Structural Benefit, Selective Functional Gain: Double-Row Versus Single-Row Arthroscopic Rotator Cuff Repair - A Tear-Stratified Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Ghazy A",
+        "Marie ME",
+        "Hassan AY",
+        "Ahmed AI",
+        "Hawila AM"
+      ],
+      "authors_short": "Ghazy A, Marie ME, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Single-row (SR) and double-row (DR) fixation are common arthroscopic rotator cuff repair techniques, but whether DR's biomechanical advantages translate into improved structural, functional, or patient-reported outcomes remains unclear. Prior meta-analyses have not separately examined modern DR configurations, tear thickness, size, and follow-up. PURPOSE: To compare arthroscopic SR and DR repair across structural, functional, and patient-reported outcomes, with prespecified subgroups by DR configuration, partial- versus full-thickness retears, tear size, study design, and follow-up. STUDY DESIGN: Systematic review and meta-analysis. METHODS: Six databases were searched from inception through March 2026 for randomized trials (RCTs) and non-randomized comparative studies comparing arthroscopic SR with DR repair. Random-effects models pooled risk ratios (RRs) for retear and mean differences (MDs) or standardized mean differences (SMDs) for functional outcomes, with 95% CIs. Risk of bias (RoB 2, ROBINS-I) and certainty (GRADE) were assessed, with leave-one-out and small-study sensitivity analyses. RESULTS: Fifty-five studies (4775 shoulders; 23 RCTs) were included. DR repair reduced full-thickness retear (40 studies; RR, 0.69 [95% CI, 0.55-0.86]; number needed to treat [NNT], 21) and partial-thickness retear (12 studies; RR, 0.57 [0.43-0.75]; NNT, 10), persisting in RCTs alone (RR, 0.60 [0.45-0.80]). UCLA scores favored DR at all intervals (MD, 0.76-1.66) and ASES scores at short- and long-term follow-up (MD, 1.75-2.58), but all fell below the minimal clinically important difference; Constant-Murley and pain scores did not differ. Functional and range-of-motion advantages were concentrated in large and massive tears, with no benefit in small and medium tears. DR required longer operative time (MD, 15.95 minutes). CONCLUSION: DR repair reduces retear, with the greatest absolute reduction observed for partial-thickness retears. Functional and motion advantages are primarily evident in large and massive tears, while no clinically important differences are observed in small and medium tears. Construct selection should be guided by tear size and remnant tendon quality rather than an assumed universal superiority of DR repair. The certainty of the evidence supporting these conclusions is moderate to high.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43085613/",
+      "score": 80,
+      "score_reasoning": "RCT in JBJS examining antibiotic prophylaxis for implant removal (734 patients, multicenter, double-blinded) addresses a common clinical question with high-quality evidence, though the null result limits immediate practice change.",
+      "bullets": [
+        "Double-row repair reduces rotator cuff retear rates compared to single-row, with the greatest benefit seen in partial-thickness retears (NNT 10) and large or massive full-thickness tears.",
+        "Functional score improvements with double-row repair do not reach the minimal clinically important difference in small and medium tears, meaning patients are unlikely to notice a clinical difference.",
+        "For small and medium rotator cuff tears, single-row repair is a reasonable choice, reserving double-row constructs for large and massive tears where functional gains are more likely."
+      ]
+    },
+    {
+      "pmid": "43123133",
+      "title": "Lower 1-year scores on the Knee injury and Osteoarthritis Outcome Score for Joint Replacement are observed in the Coronal Plane Alignment of the Knee type II subgroup with initial flexion-gap asymmetry after robotic total knee arthroplasty.",
+      "authors": [
+        "Morita Y",
+        "Shin J",
+        "El-Hassan M",
+        "Shichman I",
+        "Schmid MP",
+        "Wittauer M",
+        "Long WJ",
+        "Sculco PK"
+      ],
+      "authors_short": "Morita Y, Shin J, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Associations of initial gap asymmetry with surgical adjustments and 1-year outcomes were evaluated within coronal plane alignment of the knee (CPAK) types. METHODS: In this retrospective study, 451 robot-assisted total knee arthroplasties performed by one surgeon using a deformity-dependent alignment strategy were evaluated. Asymmetry was defined as an initial absolute medial-lateral gap difference\u2009>2.5\u2009mm. Paired preoperative and 1-year Knee injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS-JR) data were analyzed for 307 knees. Patient-clustered models were adjusted for CPAK type, age, sex, body mass index and implant type; clinical models were additionally adjusted for preoperative KOOS-JR. Within-type anatomy was characterized using bony functional knee phenotypes (FKPs). Sensitivity models were additionally adjusted for continuous hip-knee-ankle, femoral mechanical and tibial mechanical angles. Holm correction was applied. RESULTS: Extension and flexion asymmetry were identified in 51.4% and 55.4% of knees, respectively, and were associated with distinct resection patterns. Overall, 118 FKPs were identified, including 23 within CPAK II. No significant overall KOOS-JR association was detected. Within CPAK II, lower 1-year KOOS-JR was associated with initial flexion asymmetry (adjusted difference: -12.3 points; 95% confidence interval: -20.2 to -4.4; Holm-adjusted p\u2009=\u20090.028). A similar estimate was obtained after continuous-angle adjustment (-12.5 points; Holm-adjusted p\u2009=\u20090.027). No significant interaction across CPAK types was detected. CONCLUSION: Lower 1-year KOOS-JR scores were observed in CPAK II knees with initial flexion-gap asymmetry after robotic TKA. Distinct resection patterns were also associated with initial extension and flexion asymmetry. LEVEL OF EVIDENCE: Level III, retrospective cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43123133/",
+      "score": 78,
+      "score_reasoning": "RCT comparing PRP versus corticosteroid injection for frozen shoulder (80 patients, 24-week follow-up) in JSES provides direct actionable evidence favoring corticosteroids for functional recovery, addressing a very common clinical scenario.",
+      "bullets": [
+        "In patients with CPAK type II alignment undergoing robotic total knee arthroplasty, initial flexion gap asymmetry was associated with roughly 12 fewer points on the KOOS-JR at one year.",
+        "This finding applies specifically to CPAK type II knees, the broader TKA population showed no significant link between gap asymmetry and one-year patient-reported outcomes.",
+        "Surgeons performing robotic TKA in CPAK type II patients should pay close attention to flexion gap balance, as early asymmetry may predict worse functional recovery at one year."
+      ]
+    },
+    {
+      "pmid": "43083504",
+      "title": "Functional Elbow Range of Motion During Activities of Daily Living: A Contemporary Assessment Using Wearable Inertial Motion Units.",
+      "authors": [
+        "Griffin D",
+        "Lee ND",
+        "Yin R",
+        "Martelli D",
+        "Giladi AM",
+        "Kessler MW"
+      ],
+      "authors_short": "Griffin D, Lee ND, et al.",
+      "journal": "The Journal of hand surgery",
+      "journal_abbrev": "J Hand Surg Am",
+      "year": "2026",
+      "abstract": "PURPOSE: In 1981, Morrey et al used a triaxial electrogoniometer affixed to the arm and forearm to demonstrate that 30\u00b0 to 130\u00b0 elbow flexion and rotation from 50\u00b0 supination to 50\u00b0 pronation are needed to perform most activities of daily living (ADLs). The present study seeks to address whether use of an inertial motion capture system to measure elbow joint angles during ADLs will result in different elbow range of motion than these historic measurements and to determine whether the elbow motion required for certain office tasks requires a different functional range of motion compared with previously tested ADLs. METHODS: Healthy volunteers enrolled at a single institution were fitted and calibrated with Xsens MVN motion capture system sensors so that real-time motion arcs could be captured. A series of movements related to hygiene, ADLs, and workplace tasks were performed. Joint angle data were aggregated to determine mean elbow flexion and pronosupination angles needed to complete each task. RESULTS: When assessed by inertial motion capture, most hygiene tasks could be achieved within the previously described flexion-extension arc; however, tasks performed at the center of the body (neck, chest, and sacrum) tended to be performed with greater supination than previously described. Most office tasks required more pronation than hygiene-related tasks. Using a computer mouse and reaching for a desk phone both required more elbow extension than what has previously been described as an acceptable range of motion. CONCLUSIONS: Analysis of elbow kinematics with inertial motion capture yields similar flexion-extension arcs needed for hygiene tasks but a greater rotation arc than previously described with triaxial goniometer. Performing office tasks on a desk requires approximately 15\u00b0 to 45\u00b0 pronation. TYPE OF STUDY/LEVEL OF EVIDENCE: Diagnostic V.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43083504/",
+      "score": 76,
+      "score_reasoning": "Comprehensive systematic review and meta-analysis (55 studies, 4775 shoulders, 23 RCTs) in JSES definitively showing double-row repair reduces retear risk with selective functional gains is highly relevant to practicing shoulder surgeons.",
+      "bullets": [
+        "Modern motion capture confirms the classic 30 to 130 degree flexion arc for most hygiene tasks, but rotation requirements are wider than the original 1981 Morrey data.",
+        "Office tasks such as using a computer mouse or reaching for a desk phone require more pronation and elbow extension than the traditionally accepted functional arc.",
+        "Surgeons counselling patients on expected elbow function after surgery or arthroplasty should account for a broader rotation arc, especially for patients who work at a desk."
+      ]
+    },
+    {
+      "pmid": "43110269",
+      "title": "Propensity-Matched Analysis of Complications in Elderly Patients Undergoing Total Versus Unicompartmental Knee Arthroplasty.",
+      "authors": [
+        "Rodriguez AN",
+        "Stern J",
+        "Magruder ML"
+      ],
+      "authors_short": "Rodriguez AN, Stern J, Magruder ML",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Total knee arthroplasty (TKA) is the gold standard for end-stage knee osteoarthritis, yet unicompartmental knee arthroplasty (UKA) offers a less invasive alternative for patients who have isolated compartment disease. While UKA has been associated with improved perioperative outcomes, concerns remain regarding its use in elderly patients due to potential risks of implant failure and compromised bone quality. This study aimed to compare postoperative complications between UKA and TKA in patients 75 years and older. METHODS: A retrospective cohort study was conducted using a large claims database from 2014 to 2023. Patients 75 to 89 years of age undergoing primary UKA or TKA were identified. The UKA patients were propensity score matched one to five to TKA patients based on demographics and comorbidities, yielding 82,359 patients (13,737 UKA; 68,622 TKA). Outcomes included 90-day medical complications, two-year implant-related complications, readmissions, and healthcare costs. Multivariate logistic regressions were used to calculate odds ratios (OR) with a significance of P < 0.003. RESULTS: The UKA group was associated with significantly lower rates of 90-day medical complications, including deep vein thrombosis (0.2 versus 0.4%; OR 0.39), venous thromboembolism (0.2 versus 0.5%; OR 0.50), and acute kidney injury (0.9 versus 1.2%; OR 0.69) (all P \u2264 0.001). The UKA patients also demonstrated lower rates of periprosthetic joint infection (0.7 versus 1.0%; OR 0.63) and readmission (3.5 versus 5.3%; OR 0.63) within two years. However, UKA was associated with a higher rate of all-cause revision at two years (1.8 versus 1.2%; OR 1.53; P = 0.001). CONCLUSION: In patients aged 75 years and older, UKA is associated with lower rates of early medical complications, infection, readmission, and healthcare costs compared with TKA, although with a modestly increased risk of revision. These findings support UKA as a favorable option in appropriately selected elderly patients, particularly when prioritizing perioperative safety and recovery.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110269/",
+      "score": 74,
+      "score_reasoning": "Multicenter RCT-level analysis of nerve injuries in ballistic humerus fractures (654 patients, 12 centers) in Journal of Orthopaedic Trauma provides important prevalence data and risk factors directly applicable to trauma surgeons.",
+      "bullets": [
+        "In patients aged 75 to 89 with isolated compartment knee arthritis, UKA produced lower 90-day rates of blood clots, kidney injury, periprosthetic infection, and readmission compared to TKA.",
+        "UKA carried a higher two-year revision rate than TKA in this age group (1.8% vs 1.2%), so the trade-off between perioperative safety and implant durability must be discussed with patients.",
+        "For elderly patients where minimizing early medical risk is the priority, UKA is a reasonable choice when compartmental disease is confirmed and patient selection is careful."
+      ]
+    },
+    {
+      "pmid": "43110799",
+      "title": "Factors Affecting Infection Rates for Open Distal Radius Fractures: A Multicenter Study.",
+      "authors": [
+        "Kim E",
+        "Tornetta P",
+        "Windmueller R",
+        "Stinner D",
+        "Busby C",
+        "Badhe N",
+        "Rothman A",
+        "Richard M",
+        "Sheaffer K",
+        "Wallentin-Flores J",
+        "Bell A",
+        "Li V",
+        "Langhammer C",
+        "Adams J",
+        "Egol K",
+        "Sajid MI",
+        "Mir H",
+        "Khaleel M",
+        "Della Rocca G",
+        "Ryan W",
+        "Bayne C",
+        "Frith K",
+        "Spitler C",
+        "Carlson JB",
+        "Daccarett M",
+        "Ozery M",
+        "Krause P",
+        "Ozer K",
+        "Cruz JP",
+        "Lin C",
+        "Griffith K",
+        "Nicholson L",
+        "Perry K",
+        "Christy M",
+        "Calfee R",
+        "Suryavanshi J",
+        "Nino S",
+        "Berns E",
+        "Mehta S",
+        "Mahmoud AN",
+        "Horwitz D",
+        "Craft M",
+        "Lehman T",
+        "Ndoja S",
+        "Sanders D",
+        "Meixner S",
+        "Azer E"
+      ],
+      "authors_short": "Kim E, Tornetta P, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To evaluate risk factors for infection after open metaphyseal distal radius fractures. METHODS: Design: Retrospective prognostic cohort study. SETTING: 24 trauma centers (United States, United Kingdom, Canada). PATIENT SELECTION CRITERIA: Adults with open metaphyseal distal radius fractures (OTA/AO 2R3) treated from 2012 to 2022 and followed for at least 6 months, to union, or to an adverse event were included. Fractures with diaphyseal extension or ipsilateral operative carpal, hand, or proximal upper-extremity injuries were excluded. OUTCOME MEASURES AND COMPARISONS: The primary outcome was infection (superficial or deep); secondary outcomes were deep infection, fracture-related complications. Patient, injury, and treatment factors, including antibiotic and debridement timing, were analyzed with multivariable adjustment. RESULTS: Of 581 patients (255 men; mean age 55.5 years, range 18.0-100.0; mean follow-up 45.2 weeks), 341 (60.4%) had Gustilo-Anderson type I, 183 (32.4%) type II, and 41 (7.3%) type III fractures. Median time from presentation to debridement was 17.2 hours (interquartile range 10.4-22.9); 126 patients (21.7%) were debrided after 24 hours, and type III fractures were debrided sooner (13.3 vs. 17.4 hours; p=0.002). Infection occurred in 37 (6.4%): 14 (2.4%) superficial and 23 (4.0%) deep. Infection was associated with male sex (9.0% vs. 4.3%; p=0.021), high-energy mechanism (8.2% vs. 4.0%; p=0.038), alcohol use (13.2% daily vs. 4.7% none; p=0.047), wound contamination (13.5% vs. 5.4%; p=0.018), type III fracture (26.8% vs. 4.4% for type I; p<0.001), and initial external fixation (14.7% vs. 3.8% internal fixation; p<0.001). On multivariable analysis, type III fracture (adjusted odds ratio [aOR] 6.8 vs. type I; 95% confidence interval [CI] 2.6-17.6) and daily alcohol use (aOR 4.0 vs. none; 95% CI 1.5-10.8) were independent risk factors, whereas wound contamination (aOR 2.0; 95% CI 0.8-4.6), longer time to debridement (aOR 1.2 per log-hour; 95% CI 0.8-1.8), and longer time to antibiotics (aOR 1.0 per log-hour; 95% CI 0.7-1.3) were not. Type III fracture and daily alcohol use remained associated with deep infection (aOR 9.2 and 4.2, respectively). Exploratory interval analysis identified no time to debridement or antibiotics beyond which infection increased. Infection was associated with nonunion (29.7% vs. 4.8%; p<0.001). CONCLUSIONS: Gustilo-Anderson type III fracture and daily alcohol use were independent risk factors for infection, including deep infection, after open distal radius fractures. Wound contamination was associated with infection only before adjustment. Time to antibiotics was not associated with infection, and time to debridement was not associated with infection overall or beyond any threshold; these data cannot establish that delayed debridement is safe. LEVEL OF EVIDENCE: Prognostic Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110799/",
+      "score": 73,
+      "score_reasoning": "Multicenter retrospective cohort (581 patients, 24 centers) in Journal of Orthopaedic Trauma examining infection risk factors for open distal radius fractures provides actionable risk stratification data for a very common injury.",
+      "bullets": [
+        "In open distal radius fractures, Gustilo type III injury and daily alcohol use were the only independent predictors of infection, including deep infection.",
+        "Timing of antibiotics and timing of debridement were not associated with infection risk at any threshold identified in this dataset.",
+        "Infection carried a clinically important consequence, with infected patients developing nonunion at six times the rate of uninfected patients."
+      ]
+    },
+    {
+      "pmid": "43132366",
+      "title": "Cost-Effectiveness of Debridement, Antibiotics, and Implant Retention, DAIR Plus, and Two-Stage Exchange for Periprosthetic Joint Infection of Oncologic Megaprostheses: A Markov Model.",
+      "authors": [
+        "Ubong SE",
+        "Malhotra S",
+        "Gonzalez MR",
+        "Jaishankar J",
+        "Wu A",
+        "Lozano-Calderon SA"
+      ],
+      "authors_short": "Ubong SE, Malhotra S, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Periprosthetic joint infection (PJI) is a serious complication of oncologic megaprosthesis reconstruction. It occurs in up to 28% of patients and often leads to amputation. Debridement, antibiotics, and implant retention (DAIR); DAIR with modular component exchange (DAIR Plus); and two-stage exchange differ in how well they control infection, and each carries a different cost. METHODS: We built a Markov model using 88 PJI episodes in 87 patients from our institution: 17 DAIR, 48 DAIR Plus, and 23 two-stage exchange. The model compared the cost-effectiveness of the three strategies from a United States payer perspective over 15 years. Failure probabilities were adjusted for case mix with a Cox model, and costs and outcomes after failure came directly from the cohort. We ran a 20,000-iteration probabilistic sensitivity analysis, along with a value-of-information analysis, to find which parameters drove the decision. RESULTS: The DAIR Plus strategy was cost-effective at $100,000 per quality-adjusted life year (QALY). It dominated DAIR, producing more QALYs (6.13 versus 5.84) at lower cost ($80,554 versus $96,126). A two-stage exchange gained slightly more QALYs than DAIR Plus (6.15 versus 6.13), but at a cost of $690,253 per QALY. Predicted, risk-adjusted 5-year failure was 78.1, 51.7, and 40.2% for DAIR, DAIR Plus, and two-stage exchange, respectively. Once amputation costs were included, DAIR became the most expensive strategy despite its lowest starting cost. A DAIR Plus strategy was optimal in 62.3 to 72.1% of simulations across willingness-to-pay thresholds of $50,000 to $150,000 per QALY; DAIR was optimal in 6.7% or fewer. Comparative failure rates accounted for 86.0% of the remaining decision uncertainty. CONCLUSION: A DAIR Plus strategy is the cost-effective treatment for PJI of an oncologic megaprosthesis, with effectiveness that approached, though did not exceed, two-stage exchange, at a lower cost. While DAIR alone is the most economical option initially, it becomes the most expensive in the long run, making DAIR Plus the most reasonable first-line choice. A two-stage exchange remains appropriate in select clinical circumstances, independent of cost.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43132366/",
+      "score": 72,
+      "score_reasoning": "Markov model cost-effectiveness analysis of DAIR, DAIR Plus, and two-stage exchange for PJI in oncologic megaprostheses in Journal of Arthroplasty provides novel decision-making framework for a high-stakes, high-cost complication.",
+      "bullets": [
+        "For periprosthetic joint infection in oncologic megaprostheses, DAIR Plus (debridement with modular component exchange) was cost-effective at standard thresholds and outperformed DAIR alone on both cost and outcomes over 15 years.",
+        "DAIR alone appears cheap upfront but becomes the most expensive strategy once downstream amputation costs are factored in, with a 5-year failure rate of 78%.",
+        "Two-stage exchange achieved slightly better infection control but at nearly $700,000 per additional quality-adjusted life year, making DAIR Plus the preferred first-line approach for most patients with megaprosthesis PJI."
+      ]
+    },
+    {
+      "pmid": "43110198",
+      "title": "Revision Total Elbow Arthroplasty: Rate and Predictors of Re-operation at a Single Institution.",
+      "authors": [
+        "Kale N",
+        "Kahan L",
+        "Yamaguchi K",
+        "Keener JD",
+        "Aleem A",
+        "Zmistowski B"
+      ],
+      "authors_short": "Kale N, Kahan L, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Total elbow arthroplasty (TEA) has demonstrated improved pain and function for multiple diagnoses. However, it is associated with high failure and complication rates, often requiring revision TEA. The long-term outcomes of revision TEA remain ill-defined. This study reports the survival of revision TEA from a high-volume single institution. METHODS: A retrospective review of all revision TEA performed at a tertiary referral center from September 1999 to September 2022 was performed. Elbows undergoing a first-revision (defined as revision of a humeral and/or ulnar component) at this institution were included. We collected patient demographics, comorbidities, and surgical history; revision implant parameters; surgical details including bone loss and allograft use, radiographic analysis, and cement quality; and indication for primary and revision TEA. Post-operatively, patients were followed for re-operation. A historical primary TEA cohort at this institution was utilized for comparison. RESULTS: The study identified 49 elbows in 47 patients with a mean age of 58.4 years (range: 32-82 years), 14 (28.6%) males, and mean time from surgery of 12.8 years (range: 3.4- 25 years). The indications for revision TEA were aseptic loosening (81.6%; 40/49) and sequalae of infection (18.6%; 9/49). 60% of elbows (29/49; 59.2%) required a total of 80 subsequent re-operations. The most common indications for non-revision re-operation were wound-related (33.3%; 15/45) or infection (28.9%; 13/45). 42.9% of elbows (21/49) required re-revision and 18.3% (9/49) were definitively explanted. The indications for re-revision or explant were persistent infection (19 cases in 13 elbows; 54.2%) and aseptic loosening (18 cases in 11 elbows; 45.8%). Of available cases, 63.8% (30/47) and 56.7% (17/30) remained free of fixed-implant re-revision at 5 and 10 years, respectively. Factors associated with both re-operation and re-revision were younger age (63.5 versus 54.9 years; p=0.01), smoking (85% versus 50%; p<0.001), and use of structural allograft (82% versus 47%; p=0.001). Compared to primary TEA, revision TEA had lower 5-year and 10-year revision-free survival (63.8% vs. 86.1%, p<0.001; 56.7% vs. 79.7%, p < 0.001). CONCLUSION: Patients that require a revision TEA suffer a disheartening re-operation rate and re-revision rate greater than that of primary TEA. Continued efforts to improve long-term outcomes of revision TEA remains an important clinical opportunity.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110198/",
+      "score": 71,
+      "score_reasoning": "Large propensity-matched database study (82,359 patients) in Journal of Arthroplasty comparing UKA vs TKA complications in elderly patients provides high-powered evidence relevant to daily arthroplasty decision-making.",
+      "bullets": [
+        "Revision total elbow arthroplasty carries a high failure burden, with 60% of elbows requiring further surgery and over 40% needing re-revision or explantation.",
+        "Younger patients, smokers, and those requiring structural allograft at revision are at greatest risk for re-operation and re-revision.",
+        "Revision TEA has meaningfully worse survival than primary TEA at both 5 and 10 years, which should inform patient counseling before proceeding with revision surgery."
+      ]
+    },
+    {
+      "pmid": "43122548",
+      "title": "From primary to two-stage revision: Radiographic patellar tendon shortening increases stepwise across knee arthroplasty procedures.",
+      "authors": [
+        "Kirschbaum S",
+        "Kienzle A",
+        "Makowsky A",
+        "Perka C",
+        "Qiao R",
+        "Gwinner C",
+        "Donner S"
+      ],
+      "authors_short": "Kirschbaum S, Kienzle A, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Changes in patellar height have been described after primary and two-stage septic revision total knee arthroplasty (TKA), but not after aseptic revision, and no study has compared these procedures using a uniform methodology. This study therefore compared changes in the modified Insall-Salvati ratio (mISR) after primary TKA, aseptic revision TKA and one-stage and two-stage septic revision TKA. METHODS: This retrospective cohort study included 298 revision TKAs (aseptic, n\u2009=\u2009145; one-stage septic, n\u2009=\u200929; two-stage septic with a static spacer, n\u2009=\u2009124) performed between 2015 and 2024, each matched 1:1 by age (\u00b13 years) to a primary TKA (total n\u2009=\u2009596). The mISR was measured preoperatively (T0; before explantation in two-stage revision), 6-8 days postoperatively (T1; after reimplantation) and at final follow-up (T2). The primary outcome was the change in mISR over time; the secondary outcome was a decrease in mISR of \u226510%. RESULTS: After adjustment for sex, body mass index, American Society of Anesthesiologists class and follow-up duration, the course of mISR differed significantly between groups (p\u2009<\u20090.001). The adjusted decrease from T0 to T2 was 0.015 (95% CI: -0.009 to 0.040) after primary TKA, 0.088 (0.053-0.124) after aseptic, 0.149 (0.071-0.228) after one-stage and 0.241 (0.203-0.279) after two-stage revision, exceeding that after one-stage revision by 0.092 (0.020-0.163). A decrease of \u226510% at T2 occurred in 16.4%, 32.4%, 48.3% and 68.5% of patients, respectively (adjusted odds ratio vs. primary TKA: 1.99 [1.22-3.26], 4.77 [2.11-10.77] and 10.74 [6.40-18.03]). CONCLUSION: Radiographic patellar tendon shortening was most frequent and most pronounced after septic revision TKA, particularly after two-stage revision with a static spacer, and frequently progressed after reimplantation. These findings identify treatment groups at increased risk but do not establish the independent effects of infection, surgical exposure or immobilisation. Revision surgeons should be aware of this risk, particularly when restoring the joint line. LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43122548/",
+      "score": 69,
+      "score_reasoning": "Large registry-based study (2856 patients, up to 5-year follow-up) in KSSTA comparing meniscal repair versus partial meniscectomy outcomes provides strong evidence supporting meniscal preservation with important nuances on revision risk.",
+      "bullets": [
+        "Patellar tendon shortening increases stepwise from primary TKA to aseptic revision to one-stage septic revision to two-stage septic revision with a static spacer, with two-stage revision carrying over ten times the odds of clinically significant shortening compared to primary TKA.",
+        "Nearly 70% of patients undergoing two-stage septic revision TKA developed a 10% or greater reduction in patellar tendon length, and shortening frequently continued to progress after reimplantation.",
+        "Surgeons performing revision TKA, especially two-stage septic cases, should anticipate patella baja and account for it when restoring joint line height."
+      ]
+    },
+    {
+      "pmid": "43106912",
+      "title": "Preoperative Glucagon-Like Peptide-1 Receptor Agonist Therapy and Prior Bariatric Surgery in Obese Patients Undergoing Total Knee Arthroplasty: Two Parallel National Propensity-Matched Analyses.",
+      "authors": [
+        "Wu KA",
+        "Warburton CS",
+        "Shatkin M",
+        "Dhanjani S",
+        "Mai E",
+        "Choudhury A",
+        "Song J",
+        "Moucha CS",
+        "Hayden BL"
+      ],
+      "authors_short": "Wu KA, Warburton CS, et al.",
+      "journal": "Arthroplasty today",
+      "journal_abbrev": "Arthroplast Today",
+      "year": "2026",
+      "abstract": "BACKGROUND: Obesity is a risk factor for complications following total knee arthroplasty (TKA). With increasing use of glucagon-like peptide-1 receptor agonists (GLP-1RAs) and bariatric surgery, their comparative impact on TKA outcomes remains incompletely defined. METHODS: We conducted a retrospective cohort study using the TriNetX Research Network, identifying obese adults undergoing primary TKA between 2005 and 2023. Two independent propensity score-matched analyses were performed: (1) GLP-1RA users versus non-GLP-1RA/non-bariatric controls and (2) patients with prior bariatric surgery versus separate non-GLP-1 RA/non-bariatric controls. Medical complications within 90 days, surgical complications within two years, and healthcare utilization were evaluated. RESULTS: After matching, GLP-1RA use was associated with lower all-cause mortality and reduced periprosthetic joint infection (PJI) risk, and decreased 90-day readmissions, along with higher odds of revision surgery. Prior bariatric surgery was associated with reduced wound dehiscence and higher odds of revision surgery, without significant reductions in overall medical or surgical complication composites. Each exposure was compared with its own separately matched control cohort, and the two sets of estimates were not compared directly. CONCLUSIONS: Among obese patients undergoing TKA, preoperative GLP-1RA therapy was associated with reduced infection and lower early healthcare utilization relative to matched controls, while prior bariatric surgery was associated with reduced wound dehiscence. Increased odds of revision surgery were observed in both exposures. These findings support a nuanced approach to preoperative risk assessment that extends beyond BMI reduction alone, and they should be interpreted as two parallel comparisons rather than as evidence favoring one strategy.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43106912/",
+      "score": 67,
+      "score_reasoning": "Novel propensity-matched database study in Arthroplasty Today identifying preoperative cephalosporin exposure as a PJI risk marker after TJA highlights an underrecognized preoperative risk factor with direct clinical implications.",
+      "bullets": [
+        "In obese patients undergoing TKA, preoperative GLP-1 receptor agonist use was associated with lower rates of periprosthetic joint infection, reduced mortality, and fewer 90-day readmissions compared to matched controls.",
+        "Prior bariatric surgery was associated with reduced wound dehiscence after TKA but did not significantly lower overall medical or surgical complication rates.",
+        "Both GLP-1 receptor agonist use and prior bariatric surgery were associated with higher odds of revision surgery, so orthopaedic surgeons should factor this into preoperative counselling for obese TKA candidates."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-05T11:38:10.802085-07:00"
+}
