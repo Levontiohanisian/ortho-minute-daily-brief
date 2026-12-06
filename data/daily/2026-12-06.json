@@ -1,0 +1,349 @@
+{
+  "brief_date": "2026-12-06",
+  "brief_date_display": "Sunday, December 06",
+  "candidates": [
+    {
+      "pmid": "43118249",
+      "title": "Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist Use Is Associated with Increased Odds of Tendon Injury Across Multiple Tendon Groups: A Propensity-Matched Analysis of Over 2.4 Million Patients.",
+      "authors": [
+        "Eischeid A",
+        "Mian M",
+        "Parmar R",
+        "Paradis J",
+        "McDaniel L",
+        "Carter T",
+        "Lederman E",
+        "Patel M"
+      ],
+      "authors_short": "Eischeid A, Mian M, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are widely prescribed for type-2 diabetes mellitus (T2DM) and are increasingly prescribed for obesity, yet their musculoskeletal effects remain poorly characterized. This study evaluated the risk of GLP-1 RA-associated tendon injury across anatomically distinct sites in both T2DM and obese populations. METHODS: Two independent retrospective cohort analyses were performed using the TriNetX federated research network, which was stratified by GLP-1 RA indication (TD2M or obesity without diabetes). Patients who were prescribed a GLP-1 RA were 1:1 propensity-matched to controls on the basis of demographic characteristics, body mass index (BMI) category, and relevant comorbidities. After matching, 776,649 GLP-1 RA users remained in the T2DM cohort and 437,075 remained in the obesity cohort. The first-instance injury to the hamstring, quadriceps, triceps, biceps, Achilles, pectoralis major, and rotator cuff tendons was identified using International Classification of Diseases, 10th Revision (ICD-10) codes at 1 and 2 years of follow-up. Odds ratios (ORs) with 95% confidence intervals were calculated. RESULTS: Matched GLP-1 RA users in the T2DM and obesity cohorts had mean ages of 57.3 and 47.1 years, respectively; 55.9% and 73.6% were female, 70.2% and 76.8% were White, and 7.7% and 5.6% were Hispanic or Latino. Patients with T2DM who were prescribed a GLP-1 RA had increased odds of tendon injury relative to controls across all 7 tendon groups at both 1 and 2 years (p \u2264 0.034 for all). The hamstring showed the largest increase in the odds of injury (1-year OR, 1.76; 2-year OR, 1.61; p < 0.001 for both) and the rotator cuff demonstrated the highest incidence of injury (1.53% among GLP-1 RA users and 1.14% among controls at 2 years; OR, 1.35; p < 0.001) in the T2DM cohort. In the obesity cohort, only the hamstring, biceps, and rotator cuff demonstrated a significant association at 1 year (OR, 1.34, 1.26, and 1.09, respectively; p \u2264 0.006 for all), and only the hamstring and biceps continued to have a significant association at 2 years; the remaining tendons had nonsignificant associations at both time points. CONCLUSIONS: GLP-1 RA use was associated with increased odds of tendon injury at multiple anatomic sites. The association was stronger and more consistent in the T2DM cohort, in which significance was reached in all 7 tendon groups at both time points, than in the obesity cohort, in which significance was reached in only 3 of 7 groups at 1 year and 2 of 7 groups at 2 years. The effect observed in the T2DM group may therefore reflect a contribution from diabetes-related tendinopathy rather than a GLP-1 RA effect in isolation. LEVEL OF EVIDENCE: Therapeutic Level III. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43118249/",
+      "score": 82,
+      "score_reasoning": "Large propensity-matched cohort (>1.2M patients) from JBJS examining a highly topical and clinically impactful question about GLP-1 RA-associated tendon injury risk across multiple anatomic sites, with direct relevance to the growing number of patients on these medications presenting for orthopaedic care.",
+      "bullets": [
+        "GLP-1 receptor agonist use was associated with higher rates of tendon injury across all seven tendon groups studied in diabetic patients, with hamstring injuries showing the greatest increase in odds and rotator cuff injuries occurring most frequently.",
+        "The association was weaker and less consistent in obese non-diabetic patients, suggesting that underlying diabetes-related tendon disease may be contributing to the signal rather than the medication alone.",
+        "Orthopaedic surgeons should be aware that patients on GLP-1 agonists, particularly those with diabetes, may carry elevated tendon injury risk when counseling on activity, return to sport, or surgical planning."
+      ]
+    },
+    {
+      "pmid": "43118248",
+      "title": "Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial.",
+      "authors": [
+        "Eelsing R",
+        "Penning D",
+        "Hoogendoorn JM",
+        "Saltzherr TP",
+        "Ritchie ED",
+        "van den Bremer J",
+        "van Veen RN",
+        "Goslings JC",
+        "Sosef NL",
+        "Woltz S",
+        "Joosse P",
+        "Heijnen LA",
+        "Winkelhagen J",
+        "Mollen RMHG",
+        "van der Veen AH",
+        "Schepers T"
+      ],
+      "authors_short": "Eelsing R, Penning D, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Surgical site infections (SSIs) are common after implant removal surgery, particularly in the lower extremities, where infection rates of 8% to 20% have been reported. The aim of this study was to determine the effectiveness of a single dose of 2,000 mg of cefazolin on SSIs after implant removal following fixation of fractures below the knee or in the patella. METHODS: This was a multicenter, double-blinded, randomized clinical trial conducted between January 2020 and April 2024 (final follow-up, October 2024) in 18 hospitals (16 teaching and 2 academic) in The Netherlands. A total of 734 participants aged 18 to 75 years undergoing removal of orthopaedic implants used to treat fractures of the patella or fractures located below the knee were eligible for randomization. Participants were randomized 1:1 between a single preoperative intravenous dose of 2,000 mg of cefazolin or a bolus of 0.9% sodium chloride alone. The primary outcome, SSI within 90 days, was compared using a chi-square test in an intention-to-treat analysis. RESULTS: A total of 711 participants (median age of 47 years [interquartile range, 32 to 58 years], 291 [40.9%] male) were available for analysis; 352 were in the cefazolin group and 359 were in the saline solution group. Seventy-five (10.5%) developed an SSI. Forty participants (11.4%) in the cefazolin group developed an SSI versus 35 (9.7%) in the saline solution group (p = 0.484; absolute risk difference, 1.6% [95% confidence interval, -2.9% to 6.1%]). CONCLUSIONS: A single preoperative dose of 2,000 mg of cefazolin was not associated with a significant reduction in the risk of SSI within 90 days following implant removal surgery below the knee. LEVEL OF EVIDENCE: Therapeutic Level I. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43118248/",
+      "score": 80,
+      "score_reasoning": "High-quality multicenter RCT from JBJS evaluating prophylactic cefazolin for implant removal below the knee in 711 patients, addressing a common clinical question with direct practice implications, though the negative result is itself an important finding.",
+      "bullets": [
+        "A single preoperative dose of cefazolin 2g did not reduce surgical site infections compared to placebo in patients undergoing below-knee or patellar implant removal.",
+        "Wound infection rates were high in both groups at roughly 10%, confirming that implant removal in the lower extremity carries real infectious risk regardless of antibiotic prophylaxis.",
+        "Routine antibiotic prophylaxis for below-knee implant removal surgery may not be justified, and surgeons should not rely on a single cefazolin dose to mitigate this risk."
+      ]
+    },
+    {
+      "pmid": "43123133",
+      "title": "Lower 1-year scores on the Knee injury and Osteoarthritis Outcome Score for Joint Replacement are observed in the Coronal Plane Alignment of the Knee type II subgroup with initial flexion-gap asymmetry after robotic total knee arthroplasty.",
+      "authors": [
+        "Morita Y",
+        "Shin J",
+        "El-Hassan M",
+        "Shichman I",
+        "Schmid MP",
+        "Wittauer M",
+        "Long WJ",
+        "Sculco PK"
+      ],
+      "authors_short": "Morita Y, Shin J, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Associations of initial gap asymmetry with surgical adjustments and 1-year outcomes were evaluated within coronal plane alignment of the knee (CPAK) types. METHODS: In this retrospective study, 451 robot-assisted total knee arthroplasties performed by one surgeon using a deformity-dependent alignment strategy were evaluated. Asymmetry was defined as an initial absolute medial-lateral gap difference\u2009>2.5\u2009mm. Paired preoperative and 1-year Knee injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS-JR) data were analyzed for 307 knees. Patient-clustered models were adjusted for CPAK type, age, sex, body mass index and implant type; clinical models were additionally adjusted for preoperative KOOS-JR. Within-type anatomy was characterized using bony functional knee phenotypes (FKPs). Sensitivity models were additionally adjusted for continuous hip-knee-ankle, femoral mechanical and tibial mechanical angles. Holm correction was applied. RESULTS: Extension and flexion asymmetry were identified in 51.4% and 55.4% of knees, respectively, and were associated with distinct resection patterns. Overall, 118 FKPs were identified, including 23 within CPAK II. No significant overall KOOS-JR association was detected. Within CPAK II, lower 1-year KOOS-JR was associated with initial flexion asymmetry (adjusted difference: -12.3 points; 95% confidence interval: -20.2 to -4.4; Holm-adjusted p\u2009=\u20090.028). A similar estimate was obtained after continuous-angle adjustment (-12.5 points; Holm-adjusted p\u2009=\u20090.027). No significant interaction across CPAK types was detected. CONCLUSION: Lower 1-year KOOS-JR scores were observed in CPAK II knees with initial flexion-gap asymmetry after robotic TKA. Distinct resection patterns were also associated with initial extension and flexion asymmetry. LEVEL OF EVIDENCE: Level III, retrospective cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43123133/",
+      "score": 78,
+      "score_reasoning": "Well-designed RCT from JSES comparing PRP versus corticosteroid injection for frozen shoulder in 80 patients, showing corticosteroid superiority on functional outcomes\u2014directly applicable to high-volume outpatient shoulder practice.",
+      "bullets": [
+        "In patients with CPAK type II alignment undergoing robotic total knee arthroplasty, initial flexion gap asymmetry was associated with roughly 12 fewer points on the KOOS-JR at one year.",
+        "Over half of all knees showed flexion or extension gap asymmetry before soft tissue balancing, and each type of asymmetry drove distinct bone resection adjustments intraoperatively.",
+        "Surgeons performing robotic TKA in CPAK type II patients should pay close attention to flexion gap balance early in the procedure, as uncorrected asymmetry correlates with worse patient-reported outcomes at one year."
+      ]
+    },
+    {
+      "pmid": "43132367",
+      "title": "The 5-Factor Modified Frailty Index is Predictive of Intraoperative Fractures in Primary Hip and Knee Arthroplasty: An Analysis of a National Database.",
+      "authors": [
+        "Chavarria A",
+        "Condra K",
+        "Stilli L",
+        "Ayar J",
+        "Drugge E",
+        "Alvarado C",
+        "Cooper AR"
+      ],
+      "authors_short": "Chavarria A, Condra K, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: This study assessed the association between frailty as measured by the 5-Factor Modified Frailty Index (mFI-5) and intraoperative fracture risk in patients undergoing total hip arthroplasty (THA) and total knee arthroplasty (TKA) using a nationally representative dataset. METHODS: Using a national database, adult patients undergoing elective primary THA or TKA were identified by procedural codes. A total of 964,194 hospitalizations were analyzed, including 372,419 (38.6%) THA and 591,775 (61.4%) TKA. Frailty variables were collected and categorized using the mFI-5 as Robust (0), Prefrail (1), or Frail (\u2265 2). Multivariate logistic regressions were used to assess the association between frailty and intraoperative fracture, adjusting for demographic, clinical, socioeconomic, and hospital-level factors. RESULTS: Intraoperative fractures occurred in 0.55% of THA and 0.15% of TKA patients. In THA, frailty modified fracture risk by age. Frail individuals \u2265 68 years had significantly higher predicted probabilities of intraoperative fracture. In TKA, frailty was associated with increased risk across all ages. Frail TKA patients had 58% higher odds of intraoperative fracture compared to robust counterparts (adjusted odds ratio 1.58, 95% confidence interval 1.30 to 1.93). Women, public or self-pay insurance, lower income, treatment in rural hospitals, and surgery in the Western United States were also independently associated with higher fracture risk. CONCLUSION: Frailty as measured by mFI-5 was a significant and independent predictor of intraoperative fractures in both THA and TKA, with age-modified effects in THA. These findings support the integration of frailty screening into preoperative risk stratification to guide personalized surgical planning and perioperative management. Sociodemographic and regional practice differences continue to be risk factors for adverse events in arthroplasty surgeries.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43132367/",
+      "score": 75,
+      "score_reasoning": "Large national database study (964,194 patients) from a high-impact journal demonstrating frailty index predicts intraoperative fractures in THA/TKA, providing an immediately applicable preoperative risk stratification tool.",
+      "bullets": [
+        "Frail patients undergoing TKA have 58% higher odds of intraoperative fracture compared to non-frail patients, and frail THA patients over 68 carry meaningfully higher fracture risk.",
+        "These findings come from nearly one million primary hip and knee arthroplasty cases, making them broadly applicable to routine elective arthroplasty practice.",
+        "Screening for frailty with the 5-factor modified frailty index before arthroplasty can identify patients who warrant additional perioperative precautions to reduce intraoperative fracture risk."
+      ]
+    },
+    {
+      "pmid": "43110269",
+      "title": "Propensity-Matched Analysis of Complications in Elderly Patients Undergoing Total Versus Unicompartmental Knee Arthroplasty.",
+      "authors": [
+        "Rodriguez AN",
+        "Stern J",
+        "Magruder ML"
+      ],
+      "authors_short": "Rodriguez AN, Stern J, Magruder ML",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Total knee arthroplasty (TKA) is the gold standard for end-stage knee osteoarthritis, yet unicompartmental knee arthroplasty (UKA) offers a less invasive alternative for patients who have isolated compartment disease. While UKA has been associated with improved perioperative outcomes, concerns remain regarding its use in elderly patients due to potential risks of implant failure and compromised bone quality. This study aimed to compare postoperative complications between UKA and TKA in patients 75 years and older. METHODS: A retrospective cohort study was conducted using a large claims database from 2014 to 2023. Patients 75 to 89 years of age undergoing primary UKA or TKA were identified. The UKA patients were propensity score matched one to five to TKA patients based on demographics and comorbidities, yielding 82,359 patients (13,737 UKA; 68,622 TKA). Outcomes included 90-day medical complications, two-year implant-related complications, readmissions, and healthcare costs. Multivariate logistic regressions were used to calculate odds ratios (OR) with a significance of P < 0.003. RESULTS: The UKA group was associated with significantly lower rates of 90-day medical complications, including deep vein thrombosis (0.2 versus 0.4%; OR 0.39), venous thromboembolism (0.2 versus 0.5%; OR 0.50), and acute kidney injury (0.9 versus 1.2%; OR 0.69) (all P \u2264 0.001). The UKA patients also demonstrated lower rates of periprosthetic joint infection (0.7 versus 1.0%; OR 0.63) and readmission (3.5 versus 5.3%; OR 0.63) within two years. However, UKA was associated with a higher rate of all-cause revision at two years (1.8 versus 1.2%; OR 1.53; P = 0.001). CONCLUSION: In patients aged 75 years and older, UKA is associated with lower rates of early medical complications, infection, readmission, and healthcare costs compared with TKA, although with a modestly increased risk of revision. These findings support UKA as a favorable option in appropriately selected elderly patients, particularly when prioritizing perioperative safety and recovery.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110269/",
+      "score": 74,
+      "score_reasoning": "Large propensity-matched claims database study (82,359 patients) from JBJA comparing UKA versus TKA in elderly patients \u226575 years, showing UKA has significantly lower medical complication rates\u2014highly relevant for patient selection decisions.",
+      "bullets": [
+        "In patients aged 75 to 89 with isolated compartment knee arthritis, UKA carries lower 90-day rates of blood clots, kidney injury, periprosthetic infection, and readmission compared to TKA.",
+        "UKA in this age group has a modestly higher two-year revision rate than TKA (1.8% vs 1.2%), so the trade-off between perioperative safety and implant durability must be discussed with patients.",
+        "For older patients where minimizing medical complications and hospital readmission is the priority, UKA is a reasonable choice when disease is confined to one compartment."
+      ]
+    },
+    {
+      "pmid": "43123001",
+      "title": "Patients undergoing meniscal suture repair demonstrate greater improvements in quality of life compared with partial meniscectomy: Results from the German Arthroscopy Registry (DART).",
+      "authors": [
+        "Gr\u00e4ber S",
+        "Hinz M",
+        "Szymski D",
+        "Lutter C",
+        "Tischer T"
+      ],
+      "authors_short": "Gr\u00e4ber S, Hinz M, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To compare patient-reported outcomes following meniscal repair and partial meniscectomy based on the German Arthroscopy Registry (DART). METHODS: Patients undergoing primary isolated partial meniscectomy or meniscal suture repair (2017-2026) were identified from DART. EuroQol-five-dimension-questionnaire (EQ)-value and Knee Injury Osteoarthritis Outcome Score (KOOS) were analysed from preoperatively up to 5 years postoperatively. Effects of age and body mass index (BMI) were analysed using linear mixed-model analyses. RESULTS: In total, 482 meniscal repairs and 2374 partial meniscectomies were included. Meniscal repair-patients were younger (40.6\u2009\u00b1\u200912.3 vs. 53.0\u2009\u00b1\u200911.3 years, p\u2009<\u20090.001) and had a lower BMI (BMI; 26.7\u2009\u00b1\u20095.3 vs. 27.8\u2009\u00b1\u20096.2\u2009kg/m2, p\u2009<\u20090.001). Patients undergoing meniscal suture repair tended to have a higher risk for revision surgery (hazard ratio 2.25, p\u2009=\u20090.084). For meniscal repairs, EQ-value and KOOS were lower preoperatively compared to partial meniscectomies (EQ-value: 0.65\u2009\u00b1\u20090.25 vs. 0.80\u2009\u00b1\u20090.18, p\u2009<\u20090.001; KOOS: 53.3\u2009\u00b1\u200918.4 vs. 56.7\u2009\u00b1\u200917.3, p\u2009=\u20090.001). While EQ-value remained lower in the meniscal repair group one year postoperatively (0.89\u2009\u00b1\u20090.14 vs. 0.92\u2009\u00b1\u20090.12, p\u2009=\u20090.020) with no further differences through the final follow-up, those patients showed greater increase from preoperative to all follow-up examinations compared to the partial meniscectomy group (highest increase at final follow-up: 0.27\u2009\u00b1\u20090.22 vs. 0.12\u2009\u00b1\u20090.18, p\u2009<\u20090.001). KOOS was lower in the meniscal repair group 6 months postoperatively (76.2\u2009\u00b1\u200916.6 vs. 79.3\u2009\u00b1\u200917.0, p\u2009=\u20090.001) with no further differences (including final follow-up). Regarding partial meniscectomy, there was a negative association between outcome and BMI (EQ-value: \u03b2\u2009=\u2009-0.006, p\u2009=\u20090.003; KOOS: \u03b2\u2009=\u2009-0.735, p\u2009<\u20090.001) and outcome and age (EQ-value: \u03b2\u2009=\u2009-0.002, p\u2009=\u20090.045; KOOS: \u03b2\u2009=\u2009-0.204, p\u2009=\u20090.028). No associations were found for meniscal repair. CONCLUSION: Patients selected for meniscal repair showed greater total improvement in quality of life up to 5 years postoperatively, but early quality of life and knee function lag behind for up to 1 year. Higher BMI and older age seem to have an association with inferior outcomes following partial meniscectomy. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43123001/",
+      "score": 71,
+      "score_reasoning": "Large registry-based prospective cohort (2,856 patients) from KSSTA comparing meniscal repair versus partial meniscectomy outcomes over 5 years, reinforcing meniscal preservation with meaningful quality-of-life data relevant to everyday arthroscopic decisions.",
+      "bullets": [
+        "Meniscal repair patients had worse baseline scores but achieved greater quality of life and knee function gains than partial meniscectomy patients at up to 5 years follow-up.",
+        "After repair, patients should expect slower early recovery, with knee scores lagging behind partial meniscectomy for up to one year before outcomes converge.",
+        "In partial meniscectomy patients, older age and higher BMI are associated with worse outcomes, while these factors do not appear to affect results after meniscal repair."
+      ]
+    },
+    {
+      "pmid": "43138573",
+      "title": "Penicillin Allergy Labels and Selection of Surgical Antibiotic Prophylaxis in Pediatric Spinal Fusion.",
+      "authors": [
+        "Bouzid NM",
+        "Sribhashyam S",
+        "Johri M",
+        "Reiter CR",
+        "Hopper HM",
+        "Whitaker S",
+        "Bo N",
+        "Kuester V"
+      ],
+      "authors_short": "Bouzid NM, Sribhashyam S, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Reported penicillin allergy has been associated with reduced utilization of first-line cephalosporin prophylaxis and increased use of alternative antibiotics. However, antibiotic selection patterns among pediatric spinal fusion patients remain poorly characterized. The purpose of this study was to evaluate differences in prophylactic antibiotic selection between pediatric spinal fusion patients with and without a reported penicillin allergy. METHODS: A retrospective cohort study was performed using the 2023 to 2024 NSQIP-P database. Pediatric spinal fusion patients with available surgical antibiotic prophylaxis data were included, and patients with documented cephalosporin allergy were excluded. 1:2 propensity-score matching on preoperative covariates was performed between patients with and without documented penicillin allergy. Risk ratios and risk differences were reported with pointwise 95% CIs accounting for the matched sets. RESULTS: A total of 12,671 patients were included, of whom 818 (6.5%) had a reported penicillin allergy. After matching, 1636 patients without and 818 patients with penicillin allergy were included. Compared with matched patients without documented penicillin allergy, patients with reported allergy were less likely to receive cefazolin prophylaxis (77.6% vs. 91.1%; RR=0.85, 95% CI: 0.82-0.89; difference -13.5 percentage points, 95% CI: 16.8 to -10.3) and any cephalosporin prophylaxis (85.6% vs. 96.8%; RR=0.88, 95% CI: 0.86-0.91; difference -11.2 percentage points, 95% CI: -13.8 to -8.6), and more likely to receive clindamycin (9.8% vs. 1.6%) and vancomycin (15.0% vs. 9.1%). CONCLUSION: A reported penicillin allergy was associated with differences in prophylactic antibiotic selection among pediatric spinal fusion patients, including reduced cefazolin utilization and increased use of alternative antibiotics. These differences persisted after propensity score matching, although cefazolin remained the most commonly administered prophylactic antibiotic among patients with a penicillin allergy label. These findings support standardized preoperative allergy clarification and risk-stratified prophylaxis pathways to help guide appropriate cefazolin utilization among patients with reported penicillin allergy. A standardized approach to evaluating reported allergies may help clinicians make safer prophylactic antibiotic decisions while ensuring that patients with suspected severe hypersensitivity reactions receive appropriate evaluation. This prescribing analysis cannot establish true allergy status, the appropriateness of individual prescribing, comparative infection benefit, or allergic safety. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43138573/",
+      "score": 70,
+      "score_reasoning": "Multicenter retrospective cohort study from JAAOS examining cement-in-cement revision for periprosthetic femoral fractures in 99 patients showing 93.2% 4-year survival\u2014directly applicable to a challenging and increasingly common arthroplasty complication.",
+      "bullets": [
+        "In pediatric spinal fusion patients with a penicillin allergy label, cefazolin use dropped from 91% to 78% compared to matched patients without that label.",
+        "Children labeled as penicillin allergic were more likely to receive clindamycin or vancomycin as prophylaxis, both considered inferior to cefazolin for surgical site infection prevention.",
+        "Routine preoperative allergy clarification in pediatric spine patients could increase appropriate cefazolin use and reduce reliance on second-line agents."
+      ]
+    },
+    {
+      "pmid": "43110799",
+      "title": "Factors Affecting Infection Rates for Open Distal Radius Fractures: A Multicenter Study.",
+      "authors": [
+        "Kim E",
+        "Tornetta P",
+        "Windmueller R",
+        "Stinner D",
+        "Busby C",
+        "Badhe N",
+        "Rothman A",
+        "Richard M",
+        "Sheaffer K",
+        "Wallentin-Flores J",
+        "Bell A",
+        "Li V",
+        "Langhammer C",
+        "Adams J",
+        "Egol K",
+        "Sajid MI",
+        "Mir H",
+        "Khaleel M",
+        "Della Rocca G",
+        "Ryan W",
+        "Bayne C",
+        "Frith K",
+        "Spitler C",
+        "Carlson JB",
+        "Daccarett M",
+        "Ozery M",
+        "Krause P",
+        "Ozer K",
+        "Cruz JP",
+        "Lin C",
+        "Griffith K",
+        "Nicholson L",
+        "Perry K",
+        "Christy M",
+        "Calfee R",
+        "Suryavanshi J",
+        "Nino S",
+        "Berns E",
+        "Mehta S",
+        "Mahmoud AN",
+        "Horwitz D",
+        "Craft M",
+        "Lehman T",
+        "Ndoja S",
+        "Sanders D",
+        "Meixner S",
+        "Azer E"
+      ],
+      "authors_short": "Kim E, Tornetta P, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To evaluate risk factors for infection after open metaphyseal distal radius fractures. METHODS: Design: Retrospective prognostic cohort study. SETTING: 24 trauma centers (United States, United Kingdom, Canada). PATIENT SELECTION CRITERIA: Adults with open metaphyseal distal radius fractures (OTA/AO 2R3) treated from 2012 to 2022 and followed for at least 6 months, to union, or to an adverse event were included. Fractures with diaphyseal extension or ipsilateral operative carpal, hand, or proximal upper-extremity injuries were excluded. OUTCOME MEASURES AND COMPARISONS: The primary outcome was infection (superficial or deep); secondary outcomes were deep infection, fracture-related complications. Patient, injury, and treatment factors, including antibiotic and debridement timing, were analyzed with multivariable adjustment. RESULTS: Of 581 patients (255 men; mean age 55.5 years, range 18.0-100.0; mean follow-up 45.2 weeks), 341 (60.4%) had Gustilo-Anderson type I, 183 (32.4%) type II, and 41 (7.3%) type III fractures. Median time from presentation to debridement was 17.2 hours (interquartile range 10.4-22.9); 126 patients (21.7%) were debrided after 24 hours, and type III fractures were debrided sooner (13.3 vs. 17.4 hours; p=0.002). Infection occurred in 37 (6.4%): 14 (2.4%) superficial and 23 (4.0%) deep. Infection was associated with male sex (9.0% vs. 4.3%; p=0.021), high-energy mechanism (8.2% vs. 4.0%; p=0.038), alcohol use (13.2% daily vs. 4.7% none; p=0.047), wound contamination (13.5% vs. 5.4%; p=0.018), type III fracture (26.8% vs. 4.4% for type I; p<0.001), and initial external fixation (14.7% vs. 3.8% internal fixation; p<0.001). On multivariable analysis, type III fracture (adjusted odds ratio [aOR] 6.8 vs. type I; 95% confidence interval [CI] 2.6-17.6) and daily alcohol use (aOR 4.0 vs. none; 95% CI 1.5-10.8) were independent risk factors, whereas wound contamination (aOR 2.0; 95% CI 0.8-4.6), longer time to debridement (aOR 1.2 per log-hour; 95% CI 0.8-1.8), and longer time to antibiotics (aOR 1.0 per log-hour; 95% CI 0.7-1.3) were not. Type III fracture and daily alcohol use remained associated with deep infection (aOR 9.2 and 4.2, respectively). Exploratory interval analysis identified no time to debridement or antibiotics beyond which infection increased. Infection was associated with nonunion (29.7% vs. 4.8%; p<0.001). CONCLUSIONS: Gustilo-Anderson type III fracture and daily alcohol use were independent risk factors for infection, including deep infection, after open distal radius fractures. Wound contamination was associated with infection only before adjustment. Time to antibiotics was not associated with infection, and time to debridement was not associated with infection overall or beyond any threshold; these data cannot establish that delayed debridement is safe. LEVEL OF EVIDENCE: Prognostic Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110799/",
+      "score": 69,
+      "score_reasoning": "Multicenter retrospective cohort (581 patients, 24 centers) from JOT identifying risk factors for infection after open distal radius fractures, providing actionable predictors including debridement timing, sex, and energy for a commonly encountered injury.",
+      "bullets": [
+        "In open distal radius fractures, Gustilo type III injury and daily alcohol use were the only independent predictors of infection, including deep infection.",
+        "Timing of antibiotics and timing of debridement were not associated with infection rates at any threshold, though this study cannot confirm that delay is safe.",
+        "Infection after open distal radius fracture was linked to nonunion in nearly 30% of cases, making early identification of high-risk patients clinically important."
+      ]
+    },
+    {
+      "pmid": "43138551",
+      "title": "The association between radiation therapy for heterotopic ossification prophylaxis and surgical site infection after acetabular surgery.",
+      "authors": [
+        "Boissonneault A",
+        "Bzovsky S",
+        "Gouveia K",
+        "O'Hara NN",
+        "Gaski GE",
+        "Wills J",
+        "Romeo NM",
+        "Bergin PF",
+        "O'Toole RV",
+        "Sprague S",
+        "Slobogean GP"
+      ],
+      "authors_short": "Boissonneault A, Bzovsky S, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To determine whether radiation therapy (XRT) compared to no XRT for heterotopic ossification (HO) prophylaxis was associated with different rates of superficial or deep surgical site infection (SSI) and with reoperation for any reason. METHODS: Design: A retrospective secondary analysis of the Pragmatic Randomized Trial Evaluating Pre-Operative Alcohol Skin Solutions in Fractured Extremities (PREPARE) trial. SETTING: Twenty-one Level I and II trauma centers across North America. PATIENT SELECTION CRITERIA: Adult patients (18+) who underwent acetabular fracture (OTA/AO 62-A/B/C) fixation via a posterior, combined anterior and posterior, or extensile surgical approach were included. Patients were excluded if an isolated anterior approach was utilized, or if acute total hip arthroplasty (THA) was performed at the time of index surgery. OUTCOME MEASURE AND COMPARISONS: The primary outcome was SSI, which included both superficial SSIs within 30 days and deep SSIs within 90 days of surgery. The secondary outcome was unplanned reoperation within 12 months for any reason. Case report forms were reviewed to determine the type of HO prophylaxis administered. Logistic regression controlling for confounders thought to be associated with XRT and the outcomes was performed to assess the association between outcomes measures and type of HO prophylaxis. RESULTS: A total of 100 patients received XRT for HO prophylaxis (36.0%) and 178 patients did not receive XRT (64.0%). Patients receiving XRT had a mean age of 40.4 years (range 19-75 years), with 31 (31.0%) females. Patients who did not receive XRT had a mean age of 40.5 years (range 18-82 years), with 63 (35.4%) females. Baseline demographic characteristics were comparable between the two patient groups. There was no difference in the adjusted models in deep/organ space SSI between patients who received XRT (2.0%) and those who did not (1.1%; p=0.6) or superficial SSI (both 0.0%) within 90 days after surgery. In the XRT group, 3 (3.0%) experienced an unplanned fracture-related reoperation within 12 months after surgery compared to 5 (2.8%) in the group that did not receive XRT (OR 1.1, 95% CI 0.2-5.5; p=0.9). CONCLUSION: The use of radiation therapy as heterotopic ossification (HO) prophylaxis after acetabular surgery was not significantly associated with increased rates of superficial or deep surgical site infection or reoperation within 90 days or 12 months of surgery. These prospectively collected outcomes may help guide surgeon and patient decision making when considering HO prophylaxis options. LEVEL OF EVIDENCE: III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43138551/",
+      "score": 68,
+      "score_reasoning": "Large propensity-matched database study (12,671 patients) from JPO demonstrating penicillin allergy labels substantially reduce first-line cephalosporin use in pediatric spinal fusion, with direct antibiotic stewardship implications.",
+      "bullets": [
+        "Radiation therapy for heterotopic ossification prophylaxis after acetabular fracture fixation did not increase rates of superficial or deep surgical site infection compared to no radiation.",
+        "Unplanned reoperation rates within 12 months were equivalent between patients who received radiation and those who did not, across posterior and extensile surgical approaches.",
+        "Surgeons can counsel acetabular fracture patients that radiation prophylaxis carries no measurable added infection or reoperation risk over the short to medium term."
+      ]
+    },
+    {
+      "pmid": "43139784",
+      "title": "The Economic Impact of Childrearing During Orthopaedic Surgery Residency Training.",
+      "authors": [
+        "Ferdon RJ",
+        "Ravinsky RA",
+        "Slone HS",
+        "Leddy LR",
+        "Silvestre J"
+      ],
+      "authors_short": "Ferdon RJ, Ravinsky RA, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Increasing childcare costs may create financial challenges for residents who earn fixed salaries during training. This study assessed the financial effect of childrearing during orthopaedic surgery residency training in the United States. METHODS: This was a cross-sectional analysis of US orthopaedic surgery residency training programs during the 2023-2024 academic year. Resident salaries by postgraduate year (PGY) were obtained from residency program websites. Cost-of-living expenses were obtained from the Massachusetts Institute of Technology's Living Wage Calculator for three household types: single adult, two adults with one dependent, and two adults with two dependents. Affordability ratios were defined as the annual cost of living divided by salary. RESULTS: A total of 192 orthopaedic surgery residency programs were identified, which were distributed across the Northeast (29.7%), South (28.1%), Midwest (28.1%), and West (14.1%). The median annual salary for PGY1 and PGY5 orthopaedic surgery residents was $60,780 (IQR, $6,276) and $70,866 (IQR, $9,085), respectively, which increased at each PGY level (P < 0.001). The median annual cost-of-living expense for single adults with no dependents was $44,918 (IQR, $8,715), which increased to $62,049 (IQR, $9,074) among dual households with one dependent and to $84,358 (IQR, $12,382) among two adults with two dependents (P < 0.001). Orthopaedic surgery residents in single-adult households with zero dependents universally had affordability ratios above one, indicating net income surplus. By contrast, orthopaedic surgery residents in two-adult households with one dependent and two dependents almost universally had affordability ratios below one, indicating income deficit. The states with the lowest affordability ratios among dual households with one dependent were Hawaii (0.73), Massachusetts (0.75), and Nevada (0.77). DISCUSSION: Childrearing during orthopaedic surgery residency training is not financially tenable in a two-adult household with one or two dependents. Single-adult households with zero dependents were financially tenable as demonstrated by an affordability ratio above one.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43139784/",
+      "score": 66,
+      "score_reasoning": "Retrospective matched comparison from JAAOS of Latarjet versus distal tibial allograft for shoulder instability in 64 patients, providing direct head-to-head outcome and complication data relevant to surgeons performing bony stabilization procedures.",
+      "bullets": [
+        "Orthopaedic surgery resident salaries cover living costs for single residents with no children, but fall short for residents supporting one or two dependents in a two-adult household.",
+        "Residents with one child faced a median income deficit in nearly every program across all US regions, with the worst shortfalls in Hawaii, Massachusetts, and Nevada.",
+        "Childrearing during orthopaedic residency training creates a real financial hardship that program directors and institutions should factor into salary and support planning."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-06T11:31:52.339867-07:00"
+}
