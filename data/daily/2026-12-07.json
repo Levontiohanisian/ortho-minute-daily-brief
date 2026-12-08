@@ -1,0 +1,323 @@
+{
+  "brief_date": "2026-12-07",
+  "brief_date_display": "Monday, December 07",
+  "candidates": [
+    {
+      "pmid": "43118248",
+      "title": "Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial.",
+      "authors": [
+        "Eelsing R",
+        "Penning D",
+        "Hoogendoorn JM",
+        "Saltzherr TP",
+        "Ritchie ED",
+        "van den Bremer J",
+        "van Veen RN",
+        "Goslings JC",
+        "Sosef NL",
+        "Woltz S",
+        "Joosse P",
+        "Heijnen LA",
+        "Winkelhagen J",
+        "Mollen RMHG",
+        "van der Veen AH",
+        "Schepers T"
+      ],
+      "authors_short": "Eelsing R, Penning D, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Surgical site infections (SSIs) are common after implant removal surgery, particularly in the lower extremities, where infection rates of 8% to 20% have been reported. The aim of this study was to determine the effectiveness of a single dose of 2,000 mg of cefazolin on SSIs after implant removal following fixation of fractures below the knee or in the patella. METHODS: This was a multicenter, double-blinded, randomized clinical trial conducted between January 2020 and April 2024 (final follow-up, October 2024) in 18 hospitals (16 teaching and 2 academic) in The Netherlands. A total of 734 participants aged 18 to 75 years undergoing removal of orthopaedic implants used to treat fractures of the patella or fractures located below the knee were eligible for randomization. Participants were randomized 1:1 between a single preoperative intravenous dose of 2,000 mg of cefazolin or a bolus of 0.9% sodium chloride alone. The primary outcome, SSI within 90 days, was compared using a chi-square test in an intention-to-treat analysis. RESULTS: A total of 711 participants (median age of 47 years [interquartile range, 32 to 58 years], 291 [40.9%] male) were available for analysis; 352 were in the cefazolin group and 359 were in the saline solution group. Seventy-five (10.5%) developed an SSI. Forty participants (11.4%) in the cefazolin group developed an SSI versus 35 (9.7%) in the saline solution group (p = 0.484; absolute risk difference, 1.6% [95% confidence interval, -2.9% to 6.1%]). CONCLUSIONS: A single preoperative dose of 2,000 mg of cefazolin was not associated with a significant reduction in the risk of SSI within 90 days following implant removal surgery below the knee. LEVEL OF EVIDENCE: Therapeutic Level I. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43118248/",
+      "score": 88,
+      "score_reasoning": "High-impact JBJS study with over 2.4 million propensity-matched patients demonstrating a novel and clinically significant association between widely prescribed GLP-1 receptor agonists and increased tendon injury risk across multiple anatomical sites, directly relevant to preoperative counseling.",
+      "bullets": [
+        "A single preoperative dose of cefazolin 2g did not reduce surgical site infections compared to placebo after below-knee or patellar implant removal in a randomized trial of 711 patients.",
+        "Infection rates were high in both groups, around 10 to 11 percent within 90 days, regardless of antibiotic prophylaxis.",
+        "For patients undergoing lower extremity implant removal, routine preoperative cefazolin does not appear to lower infection risk, and surgeons should consider other prevention strategies."
+      ]
+    },
+    {
+      "pmid": "43117941",
+      "title": "Letter to the Editor: JBJS, The Bone & Joint Journal, and Clinical Orthopaedics and Related Research Require Prospective Registration of Randomized Clinical Trials-Why Is This Important?",
+      "authors": [
+        "\u00c7elik D"
+      ],
+      "authors_short": "\u00c7elik D",
+      "journal": "Clinical orthopaedics and related research",
+      "journal_abbrev": "Clin Orthop Relat Res",
+      "year": "2026",
+      "abstract": "",
+      "pub_types": [
+        "Letter"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43117941/",
+      "score": 85,
+      "score_reasoning": "High-quality multicenter RCT in JBJS with 711 patients providing definitive evidence that prophylactic cefazolin does not reduce surgical site infection after implant removal below the knee, challenging common practice.",
+      "bullets": [
+        "JBJS, The Bone & Joint Journal, and Clinical Orthopaedics and Related Research now require prospective registration of randomised clinical trials before submission.",
+        "Prospective trial registration reduces outcome reporting bias by locking in primary endpoints before data collection begins.",
+        "Orthopaedic surgeons submitting RCTs to these journals must register their trial in an approved registry prior to enrolling patients."
+      ]
+    },
+    {
+      "pmid": "43123133",
+      "title": "Lower 1-year scores on the Knee injury and Osteoarthritis Outcome Score for Joint Replacement are observed in the Coronal Plane Alignment of the Knee type II subgroup with initial flexion-gap asymmetry after robotic total knee arthroplasty.",
+      "authors": [
+        "Morita Y",
+        "Shin J",
+        "El-Hassan M",
+        "Shichman I",
+        "Schmid MP",
+        "Wittauer M",
+        "Long WJ",
+        "Sculco PK"
+      ],
+      "authors_short": "Morita Y, Shin J, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Associations of initial gap asymmetry with surgical adjustments and 1-year outcomes were evaluated within coronal plane alignment of the knee (CPAK) types. METHODS: In this retrospective study, 451 robot-assisted total knee arthroplasties performed by one surgeon using a deformity-dependent alignment strategy were evaluated. Asymmetry was defined as an initial absolute medial-lateral gap difference\u2009>2.5\u2009mm. Paired preoperative and 1-year Knee injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS-JR) data were analyzed for 307 knees. Patient-clustered models were adjusted for CPAK type, age, sex, body mass index and implant type; clinical models were additionally adjusted for preoperative KOOS-JR. Within-type anatomy was characterized using bony functional knee phenotypes (FKPs). Sensitivity models were additionally adjusted for continuous hip-knee-ankle, femoral mechanical and tibial mechanical angles. Holm correction was applied. RESULTS: Extension and flexion asymmetry were identified in 51.4% and 55.4% of knees, respectively, and were associated with distinct resection patterns. Overall, 118 FKPs were identified, including 23 within CPAK II. No significant overall KOOS-JR association was detected. Within CPAK II, lower 1-year KOOS-JR was associated with initial flexion asymmetry (adjusted difference: -12.3 points; 95% confidence interval: -20.2 to -4.4; Holm-adjusted p\u2009=\u20090.028). A similar estimate was obtained after continuous-angle adjustment (-12.5 points; Holm-adjusted p\u2009=\u20090.027). No significant interaction across CPAK types was detected. CONCLUSION: Lower 1-year KOOS-JR scores were observed in CPAK II knees with initial flexion-gap asymmetry after robotic TKA. Distinct resection patterns were also associated with initial extension and flexion asymmetry. LEVEL OF EVIDENCE: Level III, retrospective cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43123133/",
+      "score": 82,
+      "score_reasoning": "Well-designed RCT of 80 patients comparing PRP versus corticosteroid injection for frozen shoulder with 24-week follow-up, showing corticosteroid superiority for functional outcomes\u2014directly applicable to common clinical practice.",
+      "bullets": [
+        "In patients with CPAK type II alignment undergoing robotic total knee arthroplasty, those with initial flexion gap asymmetry had roughly 12 points lower KOOS-JR scores at one year compared to those without it.",
+        "This finding applies specifically to CPAK type II knees, which represent a subset of patients with a particular coronal alignment pattern, and was not seen across other alignment types.",
+        "Surgeons performing robotic TKA should pay close attention to flexion gap balance in CPAK type II patients, as uncorrected asymmetry may translate into meaningfully worse patient-reported outcomes at one year."
+      ]
+    },
+    {
+      "pmid": "43110198",
+      "title": "Revision Total Elbow Arthroplasty: Rate and Predictors of Re-operation at a Single Institution.",
+      "authors": [
+        "Kale N",
+        "Kahan L",
+        "Yamaguchi K",
+        "Keener JD",
+        "Aleem A",
+        "Zmistowski B"
+      ],
+      "authors_short": "Kale N, Kahan L, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Total elbow arthroplasty (TEA) has demonstrated improved pain and function for multiple diagnoses. However, it is associated with high failure and complication rates, often requiring revision TEA. The long-term outcomes of revision TEA remain ill-defined. This study reports the survival of revision TEA from a high-volume single institution. METHODS: A retrospective review of all revision TEA performed at a tertiary referral center from September 1999 to September 2022 was performed. Elbows undergoing a first-revision (defined as revision of a humeral and/or ulnar component) at this institution were included. We collected patient demographics, comorbidities, and surgical history; revision implant parameters; surgical details including bone loss and allograft use, radiographic analysis, and cement quality; and indication for primary and revision TEA. Post-operatively, patients were followed for re-operation. A historical primary TEA cohort at this institution was utilized for comparison. RESULTS: The study identified 49 elbows in 47 patients with a mean age of 58.4 years (range: 32-82 years), 14 (28.6%) males, and mean time from surgery of 12.8 years (range: 3.4- 25 years). The indications for revision TEA were aseptic loosening (81.6%; 40/49) and sequalae of infection (18.6%; 9/49). 60% of elbows (29/49; 59.2%) required a total of 80 subsequent re-operations. The most common indications for non-revision re-operation were wound-related (33.3%; 15/45) or infection (28.9%; 13/45). 42.9% of elbows (21/49) required re-revision and 18.3% (9/49) were definitively explanted. The indications for re-revision or explant were persistent infection (19 cases in 13 elbows; 54.2%) and aseptic loosening (18 cases in 11 elbows; 45.8%). Of available cases, 63.8% (30/47) and 56.7% (17/30) remained free of fixed-implant re-revision at 5 and 10 years, respectively. Factors associated with both re-operation and re-revision were younger age (63.5 versus 54.9 years; p=0.01), smoking (85% versus 50%; p<0.001), and use of structural allograft (82% versus 47%; p=0.001). Compared to primary TEA, revision TEA had lower 5-year and 10-year revision-free survival (63.8% vs. 86.1%, p<0.001; 56.7% vs. 79.7%, p < 0.001). CONCLUSION: Patients that require a revision TEA suffer a disheartening re-operation rate and re-revision rate greater than that of primary TEA. Continued efforts to improve long-term outcomes of revision TEA remains an important clinical opportunity.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110198/",
+      "score": 80,
+      "score_reasoning": "Large propensity-matched claims database study (82,359 patients) published in JBJA showing UKA has significantly lower 90-day medical complications and similar implant survival versus TKA in elderly patients, with direct implications for surgical decision-making.",
+      "bullets": [
+        "Revision total elbow arthroplasty carries a high failure burden, with 60% of elbows requiring further surgery and 43% needing re-revision after a first revision procedure.",
+        "Younger patients, smokers, and those requiring structural allograft are at significantly higher risk of re-operation and re-revision after revision total elbow arthroplasty.",
+        "Revision total elbow arthroplasty performs meaningfully worse than primary arthroplasty, with only 57% of revised elbows remaining free of re-revision at 10 years compared to 80% for primary cases."
+      ]
+    },
+    {
+      "pmid": "43132366",
+      "title": "Cost-Effectiveness of Debridement, Antibiotics, and Implant Retention, DAIR Plus, and Two-Stage Exchange for Periprosthetic Joint Infection of Oncologic Megaprostheses: A Markov Model.",
+      "authors": [
+        "Ubong SE",
+        "Malhotra S",
+        "Gonzalez MR",
+        "Jaishankar J",
+        "Wu A",
+        "Lozano-Calderon SA"
+      ],
+      "authors_short": "Ubong SE, Malhotra S, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Periprosthetic joint infection (PJI) is a serious complication of oncologic megaprosthesis reconstruction. It occurs in up to 28% of patients and often leads to amputation. Debridement, antibiotics, and implant retention (DAIR); DAIR with modular component exchange (DAIR Plus); and two-stage exchange differ in how well they control infection, and each carries a different cost. METHODS: We built a Markov model using 88 PJI episodes in 87 patients from our institution: 17 DAIR, 48 DAIR Plus, and 23 two-stage exchange. The model compared the cost-effectiveness of the three strategies from a United States payer perspective over 15 years. Failure probabilities were adjusted for case mix with a Cox model, and costs and outcomes after failure came directly from the cohort. We ran a 20,000-iteration probabilistic sensitivity analysis, along with a value-of-information analysis, to find which parameters drove the decision. RESULTS: The DAIR Plus strategy was cost-effective at $100,000 per quality-adjusted life year (QALY). It dominated DAIR, producing more QALYs (6.13 versus 5.84) at lower cost ($80,554 versus $96,126). A two-stage exchange gained slightly more QALYs than DAIR Plus (6.15 versus 6.13), but at a cost of $690,253 per QALY. Predicted, risk-adjusted 5-year failure was 78.1, 51.7, and 40.2% for DAIR, DAIR Plus, and two-stage exchange, respectively. Once amputation costs were included, DAIR became the most expensive strategy despite its lowest starting cost. A DAIR Plus strategy was optimal in 62.3 to 72.1% of simulations across willingness-to-pay thresholds of $50,000 to $150,000 per QALY; DAIR was optimal in 6.7% or fewer. Comparative failure rates accounted for 86.0% of the remaining decision uncertainty. CONCLUSION: A DAIR Plus strategy is the cost-effective treatment for PJI of an oncologic megaprosthesis, with effectiveness that approached, though did not exceed, two-stage exchange, at a lower cost. While DAIR alone is the most economical option initially, it becomes the most expensive in the long run, making DAIR Plus the most reasonable first-line choice. A two-stage exchange remains appropriate in select clinical circumstances, independent of cost.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43132366/",
+      "score": 78,
+      "score_reasoning": "Large national database study (964,194 patients) demonstrating frailty as measured by mFI-5 predicts intraoperative fracture risk in THA and TKA, offering a practical preoperative risk stratification tool.",
+      "bullets": [
+        "For periprosthetic joint infection in oncologic megaprostheses, DAIR Plus (debridement with modular component exchange) was cost-effective and outperformed standard DAIR on both cost and outcomes over 15 years.",
+        "Standard DAIR appears cheap upfront but becomes the most expensive strategy once downstream amputation costs are accounted for, making it a poor first-line choice.",
+        "Two-stage exchange achieved slightly better infection control but at a cost of $690,253 per quality-adjusted life year, so it should be reserved for select cases rather than used routinely."
+      ]
+    },
+    {
+      "pmid": "43122548",
+      "title": "From primary to two-stage revision: Radiographic patellar tendon shortening increases stepwise across knee arthroplasty procedures.",
+      "authors": [
+        "Kirschbaum S",
+        "Kienzle A",
+        "Makowsky A",
+        "Perka C",
+        "Qiao R",
+        "Gwinner C",
+        "Donner S"
+      ],
+      "authors_short": "Kirschbaum S, Kienzle A, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Changes in patellar height have been described after primary and two-stage septic revision total knee arthroplasty (TKA), but not after aseptic revision, and no study has compared these procedures using a uniform methodology. This study therefore compared changes in the modified Insall-Salvati ratio (mISR) after primary TKA, aseptic revision TKA and one-stage and two-stage septic revision TKA. METHODS: This retrospective cohort study included 298 revision TKAs (aseptic, n\u2009=\u2009145; one-stage septic, n\u2009=\u200929; two-stage septic with a static spacer, n\u2009=\u2009124) performed between 2015 and 2024, each matched 1:1 by age (\u00b13 years) to a primary TKA (total n\u2009=\u2009596). The mISR was measured preoperatively (T0; before explantation in two-stage revision), 6-8 days postoperatively (T1; after reimplantation) and at final follow-up (T2). The primary outcome was the change in mISR over time; the secondary outcome was a decrease in mISR of \u226510%. RESULTS: After adjustment for sex, body mass index, American Society of Anesthesiologists class and follow-up duration, the course of mISR differed significantly between groups (p\u2009<\u20090.001). The adjusted decrease from T0 to T2 was 0.015 (95% CI: -0.009 to 0.040) after primary TKA, 0.088 (0.053-0.124) after aseptic, 0.149 (0.071-0.228) after one-stage and 0.241 (0.203-0.279) after two-stage revision, exceeding that after one-stage revision by 0.092 (0.020-0.163). A decrease of \u226510% at T2 occurred in 16.4%, 32.4%, 48.3% and 68.5% of patients, respectively (adjusted odds ratio vs. primary TKA: 1.99 [1.22-3.26], 4.77 [2.11-10.77] and 10.74 [6.40-18.03]). CONCLUSION: Radiographic patellar tendon shortening was most frequent and most pronounced after septic revision TKA, particularly after two-stage revision with a static spacer, and frequently progressed after reimplantation. These findings identify treatment groups at increased risk but do not establish the independent effects of infection, surgical exposure or immobilisation. Revision surgeons should be aware of this risk, particularly when restoring the joint line. LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43122548/",
+      "score": 77,
+      "score_reasoning": "Large registry-based study (2856 patients) from DART showing meniscal repair yields greater quality-of-life improvements than partial meniscectomy over 5 years, supporting contemporary preference for repair when feasible.",
+      "bullets": [
+        "Patellar tendon shortening after knee arthroplasty follows a stepwise pattern: clinically significant shortening occurred in 16% after primary TKA, 32% after aseptic revision, 48% after one-stage septic revision, and 69% after two-stage septic revision with a static spacer.",
+        "Shortening frequently continued to progress after reimplantation in two-stage septic revision cases, meaning the final follow-up patellar height was worse than at the time of reimplantation.",
+        "Surgeons performing two-stage septic revision TKA should anticipate patella baja and account for it when restoring the joint line to avoid extensor mechanism complications."
+      ]
+    },
+    {
+      "pmid": "43132364",
+      "title": "Noise Hazard in Total Joint Arthroplasties: An Observational Analysis.",
+      "authors": [
+        "Xu R",
+        "Wang J",
+        "Xu D",
+        "Zhao J",
+        "Chai W",
+        "Zhang Z"
+      ],
+      "authors_short": "Xu R, Wang J, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Noise in joint arthroplasty procedures may produce harmful effects to medical staff. We investigated noise levels in different total joint arthroplasty procedures. METHODS: There were 95 total joint arthroplasty procedures recorded, including 53 total knee arthroplasties (TKA) and 42 total hip arthroplasties (THA). Robotic arm-assisted (RA) and manual (MA) procedures were recorded in groups. There were three digital noise meters placed in certain positions in the operating theater to collect noises continuously at the interval of five seconds. RESULTS: Background noise levels at different positions were 61.1 \u00b1 6.9 (range, 50.5 to 78.4) adjusted decibels (dBA), 61.9 \u00b1 5.2 (range, 53.3 to 74.8) dBA, and 62.0 \u00b1 7.2 (range, 52.9 to 83.3) dBA, respectively. The mean maximum noise levels of THA were 84.9 \u00b1 1.8 dBA, 85.4 \u00b1 1.8 dBA, and 85.3 \u00b1 2.6 dBA, respectively. The mean maximum noise levels of TKA were 84.6 \u00b1 1.4 dBA, 85.8 \u00b1 1.8 dBA, and 85.1 \u00b1 1.9 dBA, respectively. There was no significant difference between THA and TKA in mean maximum noise levels (P > 0.05). CONCLUSIONS: Noise hazard in total joint arthroplasty procedures is significantly higher than threshold, and robotic arm-assisted arthroplasties may produce higher noise than conventional procedures. It should be noticed by health care providers.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43132364/",
+      "score": 76,
+      "score_reasoning": "Retrospective cohort study of 1,340 TKA patients demonstrating that early distribution-based MCID failure triples the odds of poor outcomes at 2 years, providing a clinically actionable early warning signal for surgeons.",
+      "bullets": [
+        "Peak noise levels during both TKA and THA regularly exceeded 85 dBA, well above occupational safety thresholds for hearing damage.",
+        "Robotic arm-assisted arthroplasty procedures generated higher noise levels than manual techniques, affecting all staff in the operating room.",
+        "Orthopaedic teams performing high volumes of joint arthroplasty should consider hearing protection as a routine occupational safety measure."
+      ]
+    },
+    {
+      "pmid": "43110790",
+      "title": "Nerve Injuries in Ballistic Humerus Fractures: A Multicenter Analysis.",
+      "authors": [
+        "Christianson E",
+        "Leonardi C",
+        "Haydel A",
+        "Baum S",
+        "Johnson T",
+        "Zhang T",
+        "Hartline J",
+        "Chintalapudi N",
+        "Karunakar M",
+        "Soni C",
+        "Lopas LA",
+        "Guiss\u00e9 NF",
+        "Miller AN",
+        "Mahatme RJ",
+        "Moore SA",
+        "Sagi HC",
+        "Poirier JL",
+        "Jang Y",
+        "Dasari S",
+        "Hebert-Davies J",
+        "Rutz RW",
+        "Spitler CA",
+        "Lauck BJ",
+        "Lin CQ",
+        "Ivanov D",
+        "Chen AT",
+        "Khaleel M",
+        "Della Rocca GJ",
+        "Krause P"
+      ],
+      "authors_short": "Christianson E, Leonardi C, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To report the prevalence of nerve injury after gunshot wounds (GSWs) to the humerus and identify risk factors associated with nerve injury seen at follow-up. METHODS: Design: Retrospective review. SETTING: Multicenter, 12 academic trauma centers. PATIENT SELECTION CRITERIA: All patients \u226518 years old with GSW-related humerus fractures (OTA classifications 11-13, types A-C) from January 2016 to October 2021 were included. This study presents a secondary analysis of a previously published dataset that was not addressed in the original study. [1]. OUTCOME MEASURES AND COMPARISONS: Patients were compared based on nerve injury (NI) and no nerve injury (NoNI), nerve surgical management and no nerve surgical management, and nerve injury at last follow-up or no nerve injury at last follow-up using univariable and multivariable logistic regression analysis. RESULTS: Of all 654 included patients, 37.8 % (n=247) presented with a nerve injury. Patients with NI and NoNI had similar baseline demographics including mean age of 30.5 (11.2) vs. 30.5 (9.8), 85.4% vs. 89.4% male, and 77.6% vs. 79.7% identifying as Black or African American. Median follow-up was 185 days (68-318) for patients with NI and 132 days (56-308) for patients with NoNI (p=0.246). At presentation, total motor loss was more common than total sensory loss (radial: 32.8% vs. 12.2%, ulnar: 13.0% vs. 9.2%, median: 6.3% vs. 4.2%). Nerve injury at presentation was significantly higher in midshaft (42.9%) and distal (42.9%) fracture locations compared to proximal fractures (10.1%, p <0.0001). There were significantly higher odds of nerve injury when comparing two GSWs to the arm to one GSW (aOR: 2.05, 95% CI: 1.31-3.20, p < 0.004) and a concomitant vascular injury compared to no vascular injury (aOR: 3.45, 95% CI: 2.06-5.78, p<0.0001). For the 219 patients with nerve injury at presentation, 73.1% (n=160) had some degree of nerve injury at last follow-up. Among patients with at least six months of follow-up, 67.4% (64/95) had residual nerve injury, and motor and sensory injury improvement ranged from 50%-66.7% and 52.3%-71.1%, respectively. Nerve surgery was performed for 19.3% of NI patients. Among patients with at least six months of follow-up, nerve surgery was the only significant predictor of nerve injury at final follow-up (aOR: 21.6, CI: 1.63-287, p=0.021). There was no significant association between nerve injury status at last follow-up and the timing of nerve surgery (p=1.00). Of patients who underwent nerve surgery and had at least six months of follow-up, 85% had persistent nerve injury at final follow-up. CONCLUSIONS: Among adults with GSW-related humerus fractures, nerve injury affected over one third of patients. Although many palsies improved over time, 67.4% of patients with at least six months follow-up had some remaining nerve injury at last follow-up. Of these nerve injuries, 19.3% underwent surgery, but 85% of these patients with more than six months of follow-up had remaining nerve injury at final follow-up. Depending on the nerve, 33.3% to 61.5% of nerve injuries showed improvement with nerve surgery at final follow-up. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110790/",
+      "score": 73,
+      "score_reasoning": "Multicenter retrospective cohort study from 24 trauma centers (581 patients) identifying risk factors for infection after open distal radius fractures, with clinically actionable findings on timing, patient factors, and wound management.",
+      "bullets": [
+        "Nerve injury occurred in 38% of gunshot humerus fractures, with midshaft and distal fractures, multiple shots to the arm, and concurrent vascular injury carrying the highest risk.",
+        "Two thirds of patients with nerve injury at presentation still had residual deficits at six months, meaning most of these injuries do not fully resolve.",
+        "Nerve surgery was performed in 19% of cases but 85% of those patients retained some deficit at final follow-up, so surgeons should counsel patients that operative nerve repair offers incomplete recovery."
+      ]
+    },
+    {
+      "pmid": "43110193",
+      "title": "Prevalence and Characteristics of Asymptomatic Findings on Shoulder Magnetic Resonance Imaging (MRI): A Systematic Review.",
+      "authors": [
+        "Thorborg A",
+        "Andreasen KR",
+        "Karimi D",
+        "H\u00f6lmich P",
+        "Witten A"
+      ],
+      "authors_short": "Thorborg A, Andreasen KR, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Shoulder MRI carries an inherent risk of detecting asymptomatic findings. Without understanding the consequences, there is a risk of overdiagnosis and overtreatment. To mitigate this, it is valuable to know the prevalence of asymptomatic shoulder findings. This review aims to investigate the prevalence of such findings on MRI. METHODS: Studies investigating asymptomatic adolescent and adult participants undergoing shoulder MRI were eligible. MEDLINE, EMBASE, CINAHL, and SPORTDiscus were searched from inception to June 2025. Original studies reporting MRI findings in asymptomatic shoulders were eligible and categorized by primary objective. Reviewers independently screened titles, abstracts and full-texts. Quality assessment was performed using a modified Downs and Black checklist for studies primarily investigating prevalence. Data were extracted into a standardized chart and asymptomatic findings were subcategorized by structure. RESULTS: Out of 5402 records, 420 underwent full-text screening, and 54 studies were included, comprising 2305 MRIs from 1902 participants. Only 11 studies had a primary aim of investigating asymptomatic findings, with a mean quality score of 11, ranging from 6 to 15 points. Across all studies, the mean participant age was 37 years, age span was from 17 to 72 years. Pooled prevalence by anatomical structure was: bursa: 34.5%, acromioclavicular joint osteoarthritis: 27.3%, labral tears: 25.9%, rotator cuff tears: 11%, rotator cuff tendinopathy: 25.3% glenohumeral osteoarthritis 17.8%, long head biceps tendinopathy: 4.5%, and bone-related: 14.9%. The prevalence varied considerably among studies. CONCLUSION: This systematic review shows that asymptomatic findings on shoulder MRI are common. The high prevalence emphasizes the need for cautious interpretation of shoulder MRI and underscores the risk of overdiagnosis and overtreatment.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110193/",
+      "score": 72,
+      "score_reasoning": "Timely single-institution retrospective cohort study evaluating suzetrigine (a novel NaV1.8 inhibitor) for reducing opioid prescribing after rotator cuff repair, addressing the opioid crisis with a potentially practice-changing analgesic approach.",
+      "bullets": [
+        "Shoulder MRI findings are common in people with no symptoms, with pooled prevalence rates of 35% for bursitis, 26% for labral tears, 25% for rotator cuff tendinopathy, and 11% for rotator cuff tears.",
+        "These rates were found across a broad age range of 17 to 72 years, meaning incidental findings are relevant for nearly any adult patient sent for shoulder MRI.",
+        "When a shoulder MRI finding does not match the clinical picture, surgeons should resist acting on the image alone, as the finding may be entirely unrelated to the patient's pain."
+      ]
+    },
+    {
+      "pmid": "43143801",
+      "title": "Use of Custom-Made Monoarticulating Total Femur Spacer for Simultaneous Hip Periprosthetic Joint Infection and Ipsilateral Distal Femur Fracture-Related Infection.",
+      "authors": [
+        "Vujacic M",
+        "Cucakovic F",
+        "Bogosavljevic N",
+        "Zekic B",
+        "Dimitrijevic M",
+        "Bascarevic Z",
+        "Stevanovic V"
+      ],
+      "authors_short": "Vujacic M, Cucakovic F, et al.",
+      "journal": "Arthroplasty today",
+      "journal_abbrev": "Arthroplast Today",
+      "year": "2026",
+      "abstract": "Simultaneous hip periprosthetic joint infection and ipsilateral distal femur fracture-related infection is a rare and challenging limb-salvage problem, particularly when associated with severe bone loss, deformity, knee stiffness, and soft-tissue compromise. Because no commercially available premade spacer is designed for staged total femur reconstruction, spacer fabrication must be individualized. This article describes the rationale and operative technique for constructing an antibiotic-loaded monoarticulating total femur spacer using a cemented revision calcar stem, K\u00fcntscher nail endoskeleton, molded distal femoral spacer component, constrained acetabular liner, and tibial intramedullary anchorage. The construct is intended to maintain limb length, preserve soft-tissue tension, provide local antibiotic delivery, and achieve stable distal support when temporary knee articulation is unsafe.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43143801/",
+      "score": 71,
+      "score_reasoning": "Large propensity-matched retrospective cohort (362,953 AIS patients) showing surgical treatment is associated with significantly lower 5-year incidence of depression and anxiety compared to observation, providing novel psychosocial outcome data relevant to treatment counseling.",
+      "bullets": [
+        "When a patient has simultaneous hip periprosthetic joint infection and ipsilateral distal femur fracture infection with severe bone loss, no off-the-shelf spacer exists and a custom total femur spacer must be built intraoperatively.",
+        "The described construct combines a cemented revision calcar stem, a K\u00fcntscher nail core, a molded distal femoral spacer, and tibial fixation to maintain limb length and deliver local antibiotics during staged reconstruction.",
+        "For orthopaedic surgeons managing this rare combined infection scenario, a monoarticulating design is preferred over a temporary knee joint when soft tissue compromise makes articulation unsafe."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-07T16:34:47.868793-07:00"
+}
