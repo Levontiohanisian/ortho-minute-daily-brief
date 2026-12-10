@@ -1,0 +1,299 @@
+{
+  "brief_date": "2026-12-09",
+  "brief_date_display": "Wednesday, December 09",
+  "candidates": [
+    {
+      "pmid": "43118248",
+      "title": "Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial.",
+      "authors": [
+        "Eelsing R",
+        "Penning D",
+        "Hoogendoorn JM",
+        "Saltzherr TP",
+        "Ritchie ED",
+        "van den Bremer J",
+        "van Veen RN",
+        "Goslings JC",
+        "Sosef NL",
+        "Woltz S",
+        "Joosse P",
+        "Heijnen LA",
+        "Winkelhagen J",
+        "Mollen RMHG",
+        "van der Veen AH",
+        "Schepers T"
+      ],
+      "authors_short": "Eelsing R, Penning D, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Surgical site infections (SSIs) are common after implant removal surgery, particularly in the lower extremities, where infection rates of 8% to 20% have been reported. The aim of this study was to determine the effectiveness of a single dose of 2,000 mg of cefazolin on SSIs after implant removal following fixation of fractures below the knee or in the patella. METHODS: This was a multicenter, double-blinded, randomized clinical trial conducted between January 2020 and April 2024 (final follow-up, October 2024) in 18 hospitals (16 teaching and 2 academic) in The Netherlands. A total of 734 participants aged 18 to 75 years undergoing removal of orthopaedic implants used to treat fractures of the patella or fractures located below the knee were eligible for randomization. Participants were randomized 1:1 between a single preoperative intravenous dose of 2,000 mg of cefazolin or a bolus of 0.9% sodium chloride alone. The primary outcome, SSI within 90 days, was compared using a chi-square test in an intention-to-treat analysis. RESULTS: A total of 711 participants (median age of 47 years [interquartile range, 32 to 58 years], 291 [40.9%] male) were available for analysis; 352 were in the cefazolin group and 359 were in the saline solution group. Seventy-five (10.5%) developed an SSI. Forty participants (11.4%) in the cefazolin group developed an SSI versus 35 (9.7%) in the saline solution group (p = 0.484; absolute risk difference, 1.6% [95% confidence interval, -2.9% to 6.1%]). CONCLUSIONS: A single preoperative dose of 2,000 mg of cefazolin was not associated with a significant reduction in the risk of SSI within 90 days following implant removal surgery below the knee. LEVEL OF EVIDENCE: Therapeutic Level I. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43118248/",
+      "score": 82,
+      "score_reasoning": "Large propensity-matched study (2.4M+ patients) in JBJS examining GLP-1 RA association with tendon injury across multiple sites\u2014highly novel finding with broad clinical relevance as these drugs become ubiquitous in orthopaedic patients.",
+      "bullets": [
+        "A single preoperative dose of cefazolin 2g did not reduce surgical site infections compared to placebo after below-knee or patellar implant removal in a trial of 711 patients.",
+        "The 90-day infection rate was approximately 10% in both groups, confirming that implant removal in the lower extremity carries meaningful infection risk regardless of antibiotic prophylaxis.",
+        "Routine antibiotic prophylaxis for below-knee implant removal should be reconsidered, as this Level I evidence shows no protective benefit in this patient population."
+      ]
+    },
+    {
+      "pmid": "43123133",
+      "title": "Lower 1-year scores on the Knee injury and Osteoarthritis Outcome Score for Joint Replacement are observed in the Coronal Plane Alignment of the Knee type II subgroup with initial flexion-gap asymmetry after robotic total knee arthroplasty.",
+      "authors": [
+        "Morita Y",
+        "Shin J",
+        "El-Hassan M",
+        "Shichman I",
+        "Schmid MP",
+        "Wittauer M",
+        "Long WJ",
+        "Sculco PK"
+      ],
+      "authors_short": "Morita Y, Shin J, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Associations of initial gap asymmetry with surgical adjustments and 1-year outcomes were evaluated within coronal plane alignment of the knee (CPAK) types. METHODS: In this retrospective study, 451 robot-assisted total knee arthroplasties performed by one surgeon using a deformity-dependent alignment strategy were evaluated. Asymmetry was defined as an initial absolute medial-lateral gap difference\u2009>2.5\u2009mm. Paired preoperative and 1-year Knee injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS-JR) data were analyzed for 307 knees. Patient-clustered models were adjusted for CPAK type, age, sex, body mass index and implant type; clinical models were additionally adjusted for preoperative KOOS-JR. Within-type anatomy was characterized using bony functional knee phenotypes (FKPs). Sensitivity models were additionally adjusted for continuous hip-knee-ankle, femoral mechanical and tibial mechanical angles. Holm correction was applied. RESULTS: Extension and flexion asymmetry were identified in 51.4% and 55.4% of knees, respectively, and were associated with distinct resection patterns. Overall, 118 FKPs were identified, including 23 within CPAK II. No significant overall KOOS-JR association was detected. Within CPAK II, lower 1-year KOOS-JR was associated with initial flexion asymmetry (adjusted difference: -12.3 points; 95% confidence interval: -20.2 to -4.4; Holm-adjusted p\u2009=\u20090.028). A similar estimate was obtained after continuous-angle adjustment (-12.5 points; Holm-adjusted p\u2009=\u20090.027). No significant interaction across CPAK types was detected. CONCLUSION: Lower 1-year KOOS-JR scores were observed in CPAK II knees with initial flexion-gap asymmetry after robotic TKA. Distinct resection patterns were also associated with initial extension and flexion asymmetry. LEVEL OF EVIDENCE: Level III, retrospective cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43123133/",
+      "score": 79,
+      "score_reasoning": "RCT comparing PRP versus corticosteroid injection for frozen shoulder with 24-week follow-up in JSES, directly applicable to common clinical practice with clear outcome reporting including MCID analysis.",
+      "bullets": [
+        "In patients with CPAK type II alignment undergoing robotic total knee arthroplasty, those with initial flexion gap asymmetry had roughly 12 points lower KOOS-JR scores at one year compared to those without asymmetry.",
+        "This finding applies specifically to CPAK type II knees, which represent a distinct coronal alignment phenotype, and was not seen across other CPAK types in this 451-knee cohort.",
+        "Surgeons performing robotic TKA in CPAK type II patients should pay close attention to flexion gap balance intraoperatively, as early asymmetry in this group appears to translate into meaningfully worse patient-reported outcomes at one year."
+      ]
+    },
+    {
+      "pmid": "43117941",
+      "title": "Letter to the Editor: JBJS, The Bone & Joint Journal, and Clinical Orthopaedics and Related Research Require Prospective Registration of Randomized Clinical Trials-Why Is This Important?",
+      "authors": [
+        "\u00c7elik D"
+      ],
+      "authors_short": "\u00c7elik D",
+      "journal": "Clinical orthopaedics and related research",
+      "journal_abbrev": "Clin Orthop Relat Res",
+      "year": "2026",
+      "abstract": "",
+      "pub_types": [
+        "Letter"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43117941/",
+      "score": 78,
+      "score_reasoning": "Multicenter double-blinded RCT in JBJS examining antibiotic prophylaxis for implant removal below the knee\u2014high-quality study design addressing a common clinical question with direct practice implications despite negative findings.",
+      "bullets": [
+        "JBJS, The Bone & Joint Journal, and Clinical Orthopaedics and Related Research now require prospective trial registration before patient enrollment for all randomized clinical trials.",
+        "Prospective registration prevents outcome switching and selective reporting, which have distorted findings in previously published orthopaedic trials.",
+        "Surgeons reading RCT evidence should verify that the trial was registered before enrollment began, as post-hoc registration is a red flag for reporting bias."
+      ]
+    },
+    {
+      "pmid": "43148677",
+      "title": "Self-Adherent Silicone Waterproof Dressings Versus Conventional Gauze for Postoperative Wound Management After Total Joint Arthroplasty: A Randomized Controlled Trial.",
+      "authors": [
+        "Chen L",
+        "Hua L",
+        "Xu B",
+        "Guo W",
+        "Mu W",
+        "Ji B",
+        "Li Y",
+        "Zhang X",
+        "Cao L"
+      ],
+      "authors_short": "Chen L, Hua L, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Optimal postoperative wound management is important after total joint arthroplasty (TJA). We evaluated whether a self-adherent silicone waterproof dressing improves early wound healing outcomes and influences protocol-defined dressing changes compared with conventional gauze. METHODS: This randomized controlled trial included patients undergoing primary total hip or knee arthroplasty who were randomly assigned to receive either a self-adherent silicone waterproof dressing or conventional sterile gauze. To minimize variability in incision characteristics, only total hip arthroplasties performed through a postero-lateral approach were included in the final analyses. Among 247 patients included in the final analyses, 149 received conventional gauze and 98 received silicone dressings. The primary endpoint was the redness, edema, ecchymosis, discharge, and approximation (REEDA) score on postoperative day five. The secondary outcomes included later REEDA scores, protocol-defined dressing changes, functional outcomes, inflammatory markers, and postoperative complications. RESULTS: On postoperative day five, the silicone group had lower REEDA scores than the conventional gauze group (2.6 \u00b1 0.9 versus 2.9 \u00b1 0.9; mean difference, -0.34; 95% confidence interval (CI): -0.56 to -0.12; P = 0.002). This difference remained significant at one month after surgery (0.5 \u00b1 1.0 versus 0.7 \u00b1 0.8; P = 0.012), but was not observed at three months (0.1 \u00b1 0.3 versus 0.1 \u00b1 0.2; P = 0.376). The silicone group required fewer protocol-defined dressing changes than the conventional gauze group (1.0 [interquartile range: 1.0 to 1.0] versus 2.0 [interquartile range: 2.0 to 2.0]; P < 0.001); however, this difference primarily reflected scheduled gauze changes rather than separately quantified clinically indicated changes. CONCLUSIONS: Self-adherent silicone waterproof dressings were associated with improved early wound assessment scores after primary hip or knee arthroplasty, with differences observed through the first postoperative month, but not at three months. The clinical implications of dressing-change reduction should be interpreted in the context of protocol-driven management.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43148677/",
+      "score": 74,
+      "score_reasoning": "Large prospective cohort (2,913 patients) examining neuropathic pain prevalence before and up to 10 years after TKA, providing clinically actionable data on a poorly understood complication affecting patient satisfaction.",
+      "bullets": [
+        "In a randomized trial of primary hip arthroplasty patients, silicone waterproof dressings produced better wound appearance scores than standard gauze at five days and one month, but scores were equal by three months.",
+        "Patients with silicone dressings required half as many dressing changes as the gauze group, though most of the difference came from scheduled protocol changes rather than wound-driven interventions.",
+        "For orthopaedic surgeons managing total joint arthroplasty wounds, silicone dressings offer a modest early healing advantage and fewer routine dressing changes, with no clear benefit beyond the first postoperative month."
+      ]
+    },
+    {
+      "pmid": "43148678",
+      "title": "Neuropathic Pain Before and One, Five, and 10 Years After Total Knee Arthroplasty.",
+      "authors": [
+        "Bonnefoy-Mazure A",
+        "Miozzari HH",
+        "Silvestrini N",
+        "Barea C",
+        "Hannouche D",
+        "L\u00fcbbeke A"
+      ],
+      "authors_short": "Bonnefoy-Mazure A, Miozzari HH, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Neuropathic pain (NP) affects approximately 5% of patients after total knee arthroplasty (TKA). Although NP may be present before surgery, little is known about its onset and evolution over time. To assess and compare NP prevalence before and one, five, and 10 years after TKA, describe specific NP characteristics before and one year after surgery and examine the association between NP and clinical outcomes. METHODS: We included patients who underwent primary TKAs performed between 2010 and 2022. The NP was assessed using the Douleur Neuropatique en 4 questions (DN4) questionnaire (DN4 score \u2265 4). Clinical outcomes included patient satisfaction, the Western Ontario and McMaster Universities Arthritis Index (WOMAC) pain and function, and general health. The NP prevalence was evaluated preoperatively and at one, five, and 10 years post-TKA and compared using McNemar tests. Clinical outcomes of patients who do not have preoperative NP were compared between those who developed NP and those who did not one year after TKA. RESULTS: Among 2,913 patients who underwent TKAs (66.5% women, mean age 71 years), NP prevalence decreased from 19.9% preoperatively to 11.2, 9.1, and 7.1% at one, five, and 10 years post-TKA, respectively. We identified four patient groups: 1) no NP before and after TKA (76%), 2) no NP before TKA, but NP after TKA (6.4%), 3) NP before TKA, but no NP after TKA (13.4%), and 4) NP before and after TKA (4.2%). The NP prevalence was significantly reduced after TKA; however, 7.8% of patients developed new-onset NP postoperatively, reporting lower satisfaction and worse clinical outcomes one year after TKA. CONCLUSIONS: The occurrence of NP significantly decreased over the 10 years following primary TKA. However, new-onset NP after TKA was associated with poorer outcomes, highlighting the importance of early identification and management of postoperative NP.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43148678/",
+      "score": 73,
+      "score_reasoning": "Prospective 5-year follow-up study on symptomatic rotator cuff tear progression with serial MRI in JSES, providing important natural history data directly informing surgical timing decisions for a very common condition.",
+      "bullets": [
+        "Neuropathic pain affected 1 in 5 TKA patients before surgery, dropping to 1 in 14 by 10 years postoperatively.",
+        "About 8% of patients who had no neuropathic pain before TKA developed it after surgery, and these patients reported lower satisfaction and worse pain and function scores at one year.",
+        "Screening TKA patients for new-onset neuropathic pain after surgery matters, as this subgroup has measurably worse outcomes and may benefit from early targeted management."
+      ]
+    },
+    {
+      "pmid": "43158030",
+      "title": "Explainable machine learning identifies biomechanical profiles distinguishing ACL-reconstructed athletes from uninjured controls.",
+      "authors": [
+        "B\u00f6hmer M",
+        "Hollaus B",
+        "Scharbert J",
+        "W\u00f6rg\u00f6tter S",
+        "AminiAghdam S",
+        "Fink C",
+        "Baumert P"
+      ],
+      "authors_short": "B\u00f6hmer M, Hollaus B, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Persistent neuromuscular differences after anterior cruciate ligament reconstruction (ACLR) may not be captured by conventional assessments that evaluate single variables against predefined thresholds. This cross-sectional study investigated whether combined biomechanical assessments with explainable machine learning could discriminate between ACLR athletes and uninjured controls, how this compared with test modalities, and which biomechanical variables contributed most strongly to the discrimination. METHODS: This single-centre cross-sectional cohort included 95 recreational athletes, comprising 43 ACLR athletes and 52 uninjured controls. Participants completed isokinetic strength testing, double-leg countermovement jumps (CMJ) and single-leg CMJs. Five supervised machine learning algorithms were compared. Logistic regression was selected for subsequent nested cross-validation, feature selection and explainability analyses. Model discrimination was assessed using the area under the receiver operating characteristic curve (ROC-AUC). Feature importance was evaluated using SHAP (SHapley Additive exPlanations). RESULTS: Principal component analysis demonstrated substantial overlap between groups. Logistic regression achieved the highest classification performance (ROC-AUC: 0.971, 95% confidence interval [CI]: 0.913-1.000; balanced accuracy: 0.871, 95% CI: 0.756-0.950). In fully nested cross-validation, the combined assessment achieved a ROC-AUC of 0.970 (95% CI: 0.891-1.000) and outperformed isokinetic testing alone (0.915), whereas its advantage over double-leg CMJ testing alone (0.954) was small. Performance was maintained with a stable subset of 18 of 112 features (ROC-AUC: 0.976, 95% CI: 0.924-1.000; permutation p\u2009=\u20090.001). The most influential features included the double-leg CMJ concentric asymmetry index, involved-limb hamstring work and quadriceps strength asymmetry. CONCLUSION: ACLR athletes approximately seven months after surgery could be distinguished from uninjured controls in internal cross-validation using combined biomechanical assessments and explainable machine learning, with jump asymmetry and knee flexor and extensor strength contributing most. Combined biomechanical assessments may therefore help identify functional asymmetries that persist around the typical time of return to sport, pending external validation. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43158030/",
+      "score": 70,
+      "score_reasoning": "Systematic review and meta-analysis on PCL reconstruction/repair with suture tape augmentation in KSSTA, synthesizing clinical and biomechanical data on an evolving technique with meaningful outcome data including failure rates and laxity measures.",
+      "bullets": [
+        "A machine learning model combining jump testing and isokinetic strength accurately distinguished ACL-reconstructed athletes from uninjured controls at roughly seven months post-surgery.",
+        "Jump asymmetry on double-leg countermovement jump, hamstring work on the involved limb, and quadriceps strength asymmetry were the variables that contributed most to identifying persistent deficits.",
+        "For surgeons clearing athletes to return to sport, combined biomechanical assessment may reveal functional asymmetries that single-variable threshold tests miss, though external validation is still needed."
+      ]
+    },
+    {
+      "pmid": "43119230",
+      "title": "Glenoid Orientation in Baseball Players With and Without a History of Throwing-Related Shoulder Injury: A 3D Magnetic Resonance Imaging Bone Model Study.",
+      "authors": [
+        "Toda H",
+        "Imamura R",
+        "Kanno Y",
+        "Katayose M"
+      ],
+      "authors_short": "Toda H, Imamura R, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Overhead throwing is associated with sports-specific osseous variation in the scapula. We quantified the 3D glenoid orientation, version, inclination, and torsion in adult baseball players with and without a history of throwing-related shoulder injury, and compared them with non-overhead controls using magnetic resonance imaging-derived bone models. METHODS: Sixty-eight adults were analyzed in this cross-sectional three-group study, including throwers without (n = 19) and with an injury history (n = 19) and controls (n = 30). The dominant shoulders underwent 3.0-T magnetic resonance imaging. Scapulae were segmented into 3D surface meshes, and glenoid version, inclination, and torsion were computed using a scapula-based coordinate system. Group differences were assessed using one-way analysis of variance with Tukey-Kramer post-hoc tests. RESULTS: Controls were older than both thrower groups, and height, weight, and body mass index were similar across groups. Glenoid version differed among groups (F[2,65]= 8.31; P = 0.001); uninjured throwers showed greater retroversion than controls (6.6 \u00b1 5.1\u00b0 versus 0.9 \u00b1 4.5\u00b0; P = 0.001). Glenoid inclination did not differ among groups (P = 0.56), while torsion did (F[2,65]= 4.57; P = 0.014); uninjured throwers had greater anterior torsion than previously injured throwers (24.4 \u00b1 7.2\u00b0 versus 18.6 \u00b1 4.7\u00b0; P = 0.014). CONCLUSION: These findings suggest a thrower-associated trend toward greater glenoid retroversion within normal morphological variation and point to reduced anterior torsion as a feature of previously injured throwers. Prospective studies are needed to determine whether these morphological characteristics predict subsequent throwing-related shoulder injury and have clinical implications for prevention.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43119230/",
+      "score": 69,
+      "score_reasoning": "Long-term (mean 11-year) follow-up case series of 71 patients after arthroscopic Latarjet in JSES, providing durable outcome data for a technically demanding procedure with high clinical relevance for shoulder instability management.",
+      "bullets": [
+        "Baseball throwers show greater glenoid retroversion than non-throwing controls, suggesting overhead throwing drives measurable bony adaptation in the scapula.",
+        "Throwers with a prior shoulder injury had less anterior glenoid torsion than uninjured throwers, pointing to a potential structural difference in the injured throwing shoulder.",
+        "In overhead athletes presenting with shoulder pain, glenoid torsion measured on MRI may become a useful marker for injury risk, though prospective data are still needed."
+      ]
+    },
+    {
+      "pmid": "43139784",
+      "title": "The Economic Impact of Childrearing During Orthopaedic Surgery Residency Training.",
+      "authors": [
+        "Ferdon RJ",
+        "Ravinsky RA",
+        "Slone HS",
+        "Leddy LR",
+        "Silvestre J"
+      ],
+      "authors_short": "Ferdon RJ, Ravinsky RA, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Increasing childcare costs may create financial challenges for residents who earn fixed salaries during training. This study assessed the financial effect of childrearing during orthopaedic surgery residency training in the United States. METHODS: This was a cross-sectional analysis of US orthopaedic surgery residency training programs during the 2023-2024 academic year. Resident salaries by postgraduate year (PGY) were obtained from residency program websites. Cost-of-living expenses were obtained from the Massachusetts Institute of Technology's Living Wage Calculator for three household types: single adult, two adults with one dependent, and two adults with two dependents. Affordability ratios were defined as the annual cost of living divided by salary. RESULTS: A total of 192 orthopaedic surgery residency programs were identified, which were distributed across the Northeast (29.7%), South (28.1%), Midwest (28.1%), and West (14.1%). The median annual salary for PGY1 and PGY5 orthopaedic surgery residents was $60,780 (IQR, $6,276) and $70,866 (IQR, $9,085), respectively, which increased at each PGY level (P < 0.001). The median annual cost-of-living expense for single adults with no dependents was $44,918 (IQR, $8,715), which increased to $62,049 (IQR, $9,074) among dual households with one dependent and to $84,358 (IQR, $12,382) among two adults with two dependents (P < 0.001). Orthopaedic surgery residents in single-adult households with zero dependents universally had affordability ratios above one, indicating net income surplus. By contrast, orthopaedic surgery residents in two-adult households with one dependent and two dependents almost universally had affordability ratios below one, indicating income deficit. The states with the lowest affordability ratios among dual households with one dependent were Hawaii (0.73), Massachusetts (0.75), and Nevada (0.77). DISCUSSION: Childrearing during orthopaedic surgery residency training is not financially tenable in a two-adult household with one or two dependents. Single-adult households with zero dependents were financially tenable as demonstrated by an affordability ratio above one.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43139784/",
+      "score": 68,
+      "score_reasoning": "Matched comparative study of Latarjet versus distal tibial allograft for anterior shoulder instability in JAAOS, directly addressing a clinically relevant surgical decision with comparable recurrence rates but ROM differences noted.",
+      "bullets": [
+        "Orthopaedic surgery residents with one or two children in a two-income household spend more than they earn, based on 2023-2024 salary and cost-of-living data across 192 U.S. programs.",
+        "Single residents without children can cover living expenses on a resident salary, but adding one dependent creates a net income deficit in nearly every program nationwide.",
+        "Programs and governing bodies should consider financial support structures for residents who have children during orthopaedic surgery training, as current salaries do not meet the cost of raising a family."
+      ]
+    },
+    {
+      "pmid": "43138573",
+      "title": "Penicillin Allergy Labels and Selection of Surgical Antibiotic Prophylaxis in Pediatric Spinal Fusion.",
+      "authors": [
+        "Bouzid NM",
+        "Sribhashyam S",
+        "Johri M",
+        "Reiter CR",
+        "Hopper HM",
+        "Whitaker S",
+        "Bo N",
+        "Kuester V"
+      ],
+      "authors_short": "Bouzid NM, Sribhashyam S, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Reported penicillin allergy has been associated with reduced utilization of first-line cephalosporin prophylaxis and increased use of alternative antibiotics. However, antibiotic selection patterns among pediatric spinal fusion patients remain poorly characterized. The purpose of this study was to evaluate differences in prophylactic antibiotic selection between pediatric spinal fusion patients with and without a reported penicillin allergy. METHODS: A retrospective cohort study was performed using the 2023 to 2024 NSQIP-P database. Pediatric spinal fusion patients with available surgical antibiotic prophylaxis data were included, and patients with documented cephalosporin allergy were excluded. 1:2 propensity-score matching on preoperative covariates was performed between patients with and without documented penicillin allergy. Risk ratios and risk differences were reported with pointwise 95% CIs accounting for the matched sets. RESULTS: A total of 12,671 patients were included, of whom 818 (6.5%) had a reported penicillin allergy. After matching, 1636 patients without and 818 patients with penicillin allergy were included. Compared with matched patients without documented penicillin allergy, patients with reported allergy were less likely to receive cefazolin prophylaxis (77.6% vs. 91.1%; RR=0.85, 95% CI: 0.82-0.89; difference -13.5 percentage points, 95% CI: 16.8 to -10.3) and any cephalosporin prophylaxis (85.6% vs. 96.8%; RR=0.88, 95% CI: 0.86-0.91; difference -11.2 percentage points, 95% CI: -13.8 to -8.6), and more likely to receive clindamycin (9.8% vs. 1.6%) and vancomycin (15.0% vs. 9.1%). CONCLUSION: A reported penicillin allergy was associated with differences in prophylactic antibiotic selection among pediatric spinal fusion patients, including reduced cefazolin utilization and increased use of alternative antibiotics. These differences persisted after propensity score matching, although cefazolin remained the most commonly administered prophylactic antibiotic among patients with a penicillin allergy label. These findings support standardized preoperative allergy clarification and risk-stratified prophylaxis pathways to help guide appropriate cefazolin utilization among patients with reported penicillin allergy. A standardized approach to evaluating reported allergies may help clinicians make safer prophylactic antibiotic decisions while ensuring that patients with suspected severe hypersensitivity reactions receive appropriate evaluation. This prescribing analysis cannot establish true allergy status, the appropriateness of individual prescribing, comparative infection benefit, or allergic safety. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43138573/",
+      "score": 67,
+      "score_reasoning": "Long-term study of 99 patients evaluating cement-in-cement revision for periprosthetic femoral fractures with 93.2% implant survival at 4+ years, providing clinically valuable outcome data for a less-invasive alternative revision technique.",
+      "bullets": [
+        "In pediatric spinal fusion, children labeled as penicillin-allergic received cefazolin 14 percentage points less often than non-allergic peers and were given clindamycin or vancomycin far more frequently.",
+        "Roughly 1 in 15 pediatric spinal fusion patients carries a penicillin allergy label, and that label consistently drives surgeons away from first-line cephalosporin prophylaxis.",
+        "Routine preoperative allergy clarification in pediatric spine patients could allow more children to safely receive cefazolin and reduce reliance on inferior alternative agents."
+      ]
+    },
+    {
+      "pmid": "43146751",
+      "title": "Incidence of Depressive and Anxiety Diagnoses Within Five Years in Adolescent Idiopathic Scoliosis: A Propensity Score-Matched Comparison of Observation, Bracing, and Surgical Treatment Modalities.",
+      "authors": [
+        "Buneti P",
+        "Bank NC",
+        "Isaacs D",
+        "Mitchell SL"
+      ],
+      "authors_short": "Buneti P, Bank NC, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Adolescent idiopathic scoliosis (AIS) is linked to impaired psychosocial well-being, but the long-term psychiatric impact of conservative versus surgical management remains poorly understood. This study compared the incidence of new-onset psychiatric diagnoses within 5 years following observation (no treatment), bracing, or surgery. METHODS: A retrospective cohort study was performed using the TriNetX network. A total of 362,953 patients aged 10 to 18 years with an AIS diagnosis were identified using ICD-10, CPT, and HCPCS codes. Overall, 9791 underwent surgery, 3898 were braced, and 349,264 were observed. Pairwise comparisons used 1:1 propensity score matching based on age, sex, race, obesity, and chronic pain; pre-existing psychiatric diagnoses were excluded. Primary and secondary outcomes were incident depressive disorders and anxiety/stress disorders within 5 years of the index event, respectively. RESULTS: Compared with observation, surgery was associated with a lower incidence of depressive disorders (7% vs. 10%; RR 0.72, 95% CI 0.65-0.79; P<0.001) and anxiety/stress disorders (6% vs. 10%; RR 0.60, 95% CI 0.54-0.67; P<0.001). Bracing was associated with a modest reduction in anxiety/stress disorders (8% vs. 9%; RR 0.84, 95% CI 0.72-0.97; P=0.021). Compared with bracing, surgery was associated with a lower incidence of anxiety/stress disorders (6% vs. 7%; RR 0.75, 95% CI 0.62-0.90; P=0.002). No significant association with depression was found for either comparison. CONCLUSION: These findings may challenge assumptions that conservative management is associated with fewer psychiatric diagnoses than surgery for AIS. Surgical modalities showed lower depressive and anxiety rates than observation, while bracing modestly reduced anxiety. These risk profiles warrant further evaluation to understand the association of psychiatric diagnoses in patients with AIS. LEVEL OF EVIDENCE: Level III-retrospective cohort/observational study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43146751/",
+      "score": 65,
+      "score_reasoning": "Comparative cohort study examining knee stability and return-to-sport after revision versus primary ACLR with objective laxity measurement, identifying generalized joint hyperlaxity as a key risk factor relevant to surgical planning and counseling.",
+      "bullets": [
+        "In adolescents with idiopathic scoliosis and no prior psychiatric history, those who underwent surgery had lower rates of depression and anxiety at five years compared to those managed with observation alone.",
+        "Bracing provided a modest reduction in anxiety disorders compared to observation, but showed no significant difference in depression rates versus surgery or observation.",
+        "For orthopaedic surgeons counseling families, these findings suggest surgical correction is not associated with worse psychiatric outcomes than conservative management, and may carry a protective effect."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-09T17:35:43.563234-07:00"
+}
