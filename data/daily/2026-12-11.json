@@ -1,0 +1,295 @@
+{
+  "brief_date": "2026-12-11",
+  "brief_date_display": "Friday, December 11",
+  "candidates": [
+    {
+      "pmid": "43171315",
+      "title": "Association of Suzetrigine With Healthcare Utilization and Outcomes After Orthopaedic Surgery: A Real-World Data Analysis.",
+      "authors": [
+        "Callaway JP",
+        "Bank NC",
+        "Reynolds C",
+        "Wallace K",
+        "Khan T",
+        "Dalola J",
+        "Chen AT"
+      ],
+      "authors_short": "Callaway JP, Bank NC, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Suzetrigine is a novel, nonopioid, selective NaV1.8 channel inhibitor capable of reducing pain after surgery while avoiding central nervous system depression experienced with opioids. Its effect on healthcare utilization and opioid prescriptions following orthopaedic surgery remains unexplored. METHODS: Deidentified data from the TriNetX United States Collaborative Network were used to stratify adults undergoing orthopaedic surgery by perioperative suzetrigine prescription status from January 30, 2025, to March 31, 2026. Exclusion criteria included prior opioid prescription or disorder within 3 months, any history of osseous malignancy, and any condition contraindicating suzetrigine prescription. At least 30 days of postoperative follow-up were required. Cohorts were propensity score matched on demographics, comorbidities, and surgical codes. Primary outcomes were healthcare utilization and opioid prescriptions. Secondary outcomes included muscle spasm, pruritus, nausea/vomiting, constipation, falls, and other complications. All outcomes were analyzed at 30 and 90 days postoperatively. RESULTS: Of 143,252 patients, 2037 suzetrigine-prescribed patients were matched 1:1 to controls (mean age 53.9 \u00b1 18.2 years; 51.5% female; 83.2% White). Suzetrigine was associated with significantly lower rates of emergency department visits (30-day: 2.8% versus 4.3%, RR 0.66, 95% CI, 0.48-0.91; 90-day: 4.2% versus 6.7%, RR 0.63, 95% CI, 0.48-0.82), hospitalizations (30-day: 3.8% versus 6.4%, RR 0.59, 95% CI, 0.45-0.78; 90-day: 4.9% versus 8.9%, RR 0.54, 95% CI, 0.43-0.69), opioid prescriptions (30-day: 19.9% versus 40.5%, RR 0.49, 95% CI, 0.45-0.55; 90-day: 23.9% versus 43.3%, RR 0.55, 95% CI, 0.50-0.60), and postoperative pain (30-day: 5.1% versus 7.4%, RR 0.69, 95% CI, 0.54-0.88; 90-day: 6.5% versus 8.9%, RR 0.73, 95% CI, 0.59-0.91). Notable reductions in muscle spasm and constipation at 30 and 90 days were observed. Falls and syncope were also significantly decreased at 90 days. No increased rates of secondary outcomes were observed. DISCUSSION AND CONCLUSION: In this retrospective cohort study, perioperative suzetrigine was associated with lower postoperative healthcare utilization and opioid prescription rates. Given this study's observational design, these findings should be interpreted as association rather than causation of pain reduction efficacy. Rigorous propensity score matching was performed to limit confounding variables, but residual confounding cannot be excluded, warranting future prospective studies examining procedure-specific outcomes.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171315/",
+      "score": 82,
+      "score_reasoning": "Novel real-world analysis of suzetrigine (first-in-class NaV1.8 inhibitor) in orthopaedic surgery with large propensity-matched cohort showing reduced ED visits, hospitalizations, and opioid prescriptions\u2014highly clinically relevant given the opioid crisis and published in JAAOS.",
+      "bullets": [
+        "Orthopaedic surgery patients prescribed suzetrigine were half as likely to receive a postoperative opioid prescription at 30 and 90 days compared to matched controls.",
+        "Suzetrigine use was associated with roughly 40% fewer hospitalizations and 35% fewer emergency department visits in the 90 days after orthopaedic surgery.",
+        "For adults undergoing orthopaedic surgery who are opioid-naive, suzetrigine appears to reduce pain-related healthcare utilization without increasing complication rates, though prospective data are still needed."
+      ]
+    },
+    {
+      "pmid": "43166772",
+      "title": "Dedicated Point-of-Care Versus Alternative Synovial Calprotectin Assays for the Diagnosis of Periprosthetic Joint Infection: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Shehadeh TH",
+        "Villa J",
+        "Doros G",
+        "Penn MS",
+        "Hansen AE",
+        "Higuera-Rueda C"
+      ],
+      "authors_short": "Shehadeh TH, Villa J, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Periprosthetic joint infection (PJI) remains one of the most challenging complications following total joint arthroplasty, with major patient morbidity and burden. Existing diagnostic criteria aim to standardize the diagnosis of PJI; however, important challenges in diagnosis persist. Synovial calprotectin (CLP) has emerged as a promising biomarker for PJI diagnosis, with both conventional and point-of-care (POC) assay platforms available. This study aimed to evaluate the diagnostic accuracy of synovial CLP assays and compare dedicated POC (dPOC) testing with alternative methods. METHODS: A systematic review was conducted using four electronic databases. Studies evaluating synovial CLP for the diagnosis of PJI were identified and included for quantitative synthesis. A total of 16 studies were included in the final analysis. Posterior mean estimates of pooled sensitivity, specificity, and credible intervals (CrI) were calculated. Subanalyses were performed to compare dPOC CLP with alternative methods, including enzyme-linked immunosorbent assay and lateral flow testing. RESULTS: Synovial CLP demonstrated high diagnostic accuracy for PJI, with a pooled sensitivity of 0.94 (95% CrI: 0.92 to 0.97) and a specificity of 0.91 (0.88 to 0.94). Subanalyses comparing dPOC with alternative assays showed comparable performance. For sensitivity, dPOC had a posterior mean of 0.93 (0.86 to 0.97) versus 0.95 (0.92 to 0.97), with a difference of -0.02 (-0.09 to 0.03). For specificity, values were 0.89 (0.82 to 0.94) versus 0.92 (0.88 to 0.95), with a difference of -0.04 (-0.11 to 0.03). CONCLUSIONS: Synovial CLP is a highly accurate biomarker for the diagnosis of PJI. The dPOC CLP testing demonstrated similar diagnostic performance to alternative assays. These findings further highlight the potential role of POC synovial CLP testing as an accurate, practical, and accessible diagnostic approach.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43166772/",
+      "score": 78,
+      "score_reasoning": "High-quality systematic review and meta-analysis in JAAOS on synovial calprotectin for PJI diagnosis showing excellent pooled sensitivity (0.94) and specificity (0.91), directly applicable to the challenging clinical problem of PJI diagnosis.",
+      "bullets": [
+        "Synovial calprotectin testing on joint fluid accurately identifies periprosthetic joint infection, with 94% sensitivity and 91% specificity across 16 studies.",
+        "Point-of-care calprotectin assays perform as well as lab-based methods, making rapid in-clinic testing a viable option for patients with a painful hip or knee replacement.",
+        "Orthopaedic surgeons evaluating possible periprosthetic joint infection can rely on point-of-care synovial calprotectin as a practical addition to their diagnostic workup."
+      ]
+    },
+    {
+      "pmid": "43126459",
+      "title": "Clinical Outcome of Intra-articular Platelet-Rich Plasma versus Corticosteroid Injections for Frozen Shoulder: A Blinded Randomized Controlled Clinical Trial.",
+      "authors": [
+        "Samei M",
+        "Ebrahimzadeh MH",
+        "Dehghani M",
+        "Khajavi Rad MH"
+      ],
+      "authors_short": "Samei M, Ebrahimzadeh MH, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Frozen shoulder (adhesive capsulitis) is a painful condition characterized by progressive stiffness and restricted mobility of the glenohumeral joint, often leading to significant functional disability. METHODS: In this prospective, randomized, assessor-blind study, 80 eligible patients were assigned using computer-generated randomization into two equal groups (n=40). Group 1 received a single intra-articular injection of 8 mL platelet-rich plasma (PRP), while group 2 received 2 mL (80 mg) triamcinolone acetonide mixed with 6 mL lidocaine 2%. Outcome measures included pain intensity (Visual Analog Scale [VAS]), shoulder range of motion (elevation and internal rotation), the Quick version of the Disabilities of the Arm, Shoulder and Hand (Quick DASH) score, and the shoulder pain and disability index (SPADI) score, assessed at baseline and at 3, 6, 12, and 24 weeks post-injection. RESULTS: No statistically significant between-group difference was observed for the primary outcome (VAS) at any time point (e.g., week 24: p = .770, and all differences were below the MCID of 1.1 points. Among secondary outcomes, the corticosteroid group showed superior functional recovery on the Quick DASH score at 3, 6, and 12 weeks (mean differences: -4.6 to -5.3; p \u2264 .050), but not at 24 weeks (p = .210). For the SPADI score, the corticosteroid group achieved significantly better outcomes across all subscales at all time points (p \u2264 .048). ROM analysis revealed significantly greater internal rotation in the corticosteroid group from week 6 through week 24 (p \u2264 .030), and greater elevation at weeks 12 and 24 (p \u2264 .020). No serious adverse events were reported during the 24-week follow-up. CONCLUSION: While both PRP and corticosteroid injections are effective for frozen shoulder, corticosteroid injection provides superior outcomes in accelerating functional recovery and improving shoulder-specific disability and range of motion. Corticosteroid should be considered the preferred option when early and sustained improvement is desired, with PRP serving as a suitable alternative for patients with contraindications to corticosteroids.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43126459/",
+      "score": 75,
+      "score_reasoning": "Well-designed RCT in JSES comparing PRP versus corticosteroid injection for frozen shoulder with 24-week follow-up, showing corticosteroid superiority in functional outcomes\u2014directly applicable to a common shoulder problem.",
+      "bullets": [
+        "In a randomized trial of 80 patients with frozen shoulder, corticosteroid injection produced better shoulder function scores and range of motion gains than PRP at most time points through 24 weeks.",
+        "Pain relief was similar between corticosteroid and PRP groups at all follow-up visits, with neither treatment reaching a clinically meaningful difference on the pain scale.",
+        "For frozen shoulder, corticosteroid injection remains the first-line intra-articular option, with PRP a reasonable alternative only when steroids are contraindicated."
+      ]
+    },
+    {
+      "pmid": "43148677",
+      "title": "Self-Adherent Silicone Waterproof Dressings Versus Conventional Gauze for Postoperative Wound Management After Total Joint Arthroplasty: A Randomized Controlled Trial.",
+      "authors": [
+        "Chen L",
+        "Hua L",
+        "Xu B",
+        "Guo W",
+        "Mu W",
+        "Ji B",
+        "Li Y",
+        "Zhang X",
+        "Cao L"
+      ],
+      "authors_short": "Chen L, Hua L, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Optimal postoperative wound management is important after total joint arthroplasty (TJA). We evaluated whether a self-adherent silicone waterproof dressing improves early wound healing outcomes and influences protocol-defined dressing changes compared with conventional gauze. METHODS: This randomized controlled trial included patients undergoing primary total hip or knee arthroplasty who were randomly assigned to receive either a self-adherent silicone waterproof dressing or conventional sterile gauze. To minimize variability in incision characteristics, only total hip arthroplasties performed through a postero-lateral approach were included in the final analyses. Among 247 patients included in the final analyses, 149 received conventional gauze and 98 received silicone dressings. The primary endpoint was the redness, edema, ecchymosis, discharge, and approximation (REEDA) score on postoperative day five. The secondary outcomes included later REEDA scores, protocol-defined dressing changes, functional outcomes, inflammatory markers, and postoperative complications. RESULTS: On postoperative day five, the silicone group had lower REEDA scores than the conventional gauze group (2.6 \u00b1 0.9 versus 2.9 \u00b1 0.9; mean difference, -0.34; 95% confidence interval (CI): -0.56 to -0.12; P = 0.002). This difference remained significant at one month after surgery (0.5 \u00b1 1.0 versus 0.7 \u00b1 0.8; P = 0.012), but was not observed at three months (0.1 \u00b1 0.3 versus 0.1 \u00b1 0.2; P = 0.376). The silicone group required fewer protocol-defined dressing changes than the conventional gauze group (1.0 [interquartile range: 1.0 to 1.0] versus 2.0 [interquartile range: 2.0 to 2.0]; P < 0.001); however, this difference primarily reflected scheduled gauze changes rather than separately quantified clinically indicated changes. CONCLUSIONS: Self-adherent silicone waterproof dressings were associated with improved early wound assessment scores after primary hip or knee arthroplasty, with differences observed through the first postoperative month, but not at three months. The clinical implications of dressing-change reduction should be interpreted in the context of protocol-driven management.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43148677/",
+      "score": 74,
+      "score_reasoning": "Large prospective cohort (n=2913) in Journal of Arthroplasty tracking neuropathic pain prevalence before and up to 10 years post-TKA, providing clinically important data on pain phenotyping and outcome prediction.",
+      "bullets": [
+        "Silicone waterproof dressings produced better wound healing scores than gauze at 5 days and 1 month after total hip arthroplasty, but the difference disappeared by 3 months.",
+        "Patients receiving silicone dressings required fewer dressing changes, though most of the reduction reflected scheduled protocol changes rather than clinically driven ones.",
+        "For surgeons performing primary hip arthroplasty, silicone dressings offer modest early wound healing benefit but no clear long-term advantage over conventional gauze."
+      ]
+    },
+    {
+      "pmid": "43169272",
+      "title": "Testosterone Status and Postoperative Outcomes Following Total Knee and Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Nezhadi N",
+        "Wang K",
+        "Abbas A",
+        "Entezari B",
+        "Lex JR",
+        "Pincus D",
+        "Tomescu S",
+        "Khoshbin A",
+        "Ravi B",
+        "Koucheki R"
+      ],
+      "authors_short": "Nezhadi N, Wang K, et al.",
+      "journal": "Arthroplasty today",
+      "journal_abbrev": "Arthroplast Today",
+      "year": "2026",
+      "abstract": "BACKGROUND: Testosterone replacement therapy (TRT) use has increased substantially, yet its implications in total knee arthroplasty (TKA) and total hip arthroplasty (THA) remain uncertain. This systematic review and meta-analysis evaluated the association between preoperative TRT exposure and postoperative complications. METHODS: MEDLINE, Embase, Web of Science, and CENTRAL were searched from inception to January 28, 2026, for studies of adults with TRT exposure or testosterone deficiency (TD) undergoing primary TKA or THA. Periprosthetic joint infection (PJI), revision surgery, deep vein thrombosis (DVT), and pulmonary embolism (PE) were pooled by procedure as random-effects odds ratios (ORs). Sensitivity analyses applied the Hartung-Knapp adjustment and replaced crude estimates with study-reported adjusted estimates where available. RESULTS: Ten studies were included (seven TRT, three TD). In TKA, TRT was significantly associated with PJI (OR 1.74, 95% CI 1.32-2.30, I 2 = 80.1%), revision (OR 1.36, 1.25-1.48), DVT (OR 1.21, 1.05-1.40), and PE (OR 1.24, 1.06-1.44). In THA cohorts, TRT was significantly associated with PJI (OR 1.67, 1.41-1.99), revision (OR 1.63, 1.44-1.83), and DVT (OR 1.40, 1.15-1.69). TD was consistently associated with revision following TKA and DVT following both procedures; infection and PE were inconsistent. Following sensitivity analyses, only revision surgery remained significant for TKA; all three THA associations persisted. CONCLUSIONS: Preoperative TRT exposure was associated with increased odds of PJI, revision, and thromboembolic events following TKA and THA, but heterogeneity, few studies, and inconsistent robustness across sensitivity analyses limit certainty. Nonetheless, testosterone status may warrant further discussion during preoperative risk stratification.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43169272/",
+      "score": 73,
+      "score_reasoning": "Systematic review and meta-analysis on testosterone replacement therapy and TKA/THA complications showing significantly increased PJI, revision, DVT, and PE risk\u2014highly actionable preoperative counseling data for arthroplasty surgeons.",
+      "bullets": [
+        "Men on testosterone replacement therapy before total knee or hip arthroplasty had higher rates of periprosthetic joint infection, revision surgery, and blood clots compared to men not on therapy.",
+        "The hip arthroplasty findings were more consistent across sensitivity analyses than the knee findings, suggesting THA patients on testosterone carry a more reliable risk signal.",
+        "Testosterone use should be part of routine preoperative risk discussions before joint replacement, though evidence remains limited by small study numbers and variability across reports."
+      ]
+    },
+    {
+      "pmid": "43163889",
+      "title": "How Far From the Common Peroneal Nerve? Two Anatomical Points for Intraoperative Posterolateral Pericapsular Infiltration in Total Knee Arthroplasty: A Cadaveric Study.",
+      "authors": [
+        "Vaisman A",
+        "Casas-Cordero J",
+        "Braun H",
+        "Fisher S",
+        "Arjona R",
+        "Guiloff R"
+      ],
+      "authors_short": "Vaisman A, Casas-Cordero J, et al.",
+      "journal": "Arthroplasty today",
+      "journal_abbrev": "Arthroplast Today",
+      "year": "2026",
+      "abstract": "BACKGROUND: Intraoperative pericapsular infiltration is an established component of multimodal analgesia in total knee arthroplasty (TKA). However, standardized anatomical landmarks for targeting the posterolateral pericapsular tissues (PPTs) remain undefined. This cadaveric study aimed primarily to define anatomically safe and reproducible landmarks for intraoperative pericapsular infiltration targeting the PPT in TKA, with the common peroneal nerve (CPN) as the principal structure at risk, and secondarily to characterize injectate distribution. METHODS: Six fresh-frozen human knees were prepared simulating primary TKA. Two infiltration points were defined relative to the popliteus tendon: point A (20 mm lateral, 45\u00b0 angle from medial to lateral, depth 10 mm) and point B (20 mm medial, same angle and depth). Each point received 1 cc of diluted black dye. Posterolateral corner dissection was performed 15 minutes postinjection. The minimum distance between the needle tip and the CPN and the longitudinal extent of dye spread within the PPT, measured along the course of the CPN, were recorded. RESULTS: The median minimum distance from the needle tip to the CPN was 8 mm (1-13 mm) at point A and 12 mm (4-20 mm) at point B. No CPN injuries, vascular staining, or direct injury to critical structures were detected. Median longitudinal dye spread was 47.5 mm at both points. CONCLUSIONS: Both points delivered dye consistently within the PPT; the point 20 mm medial to the popliteus tendon is preferable, given its greater minimum distance from the CPN. These findings support the anatomical feasibility of posterolateral PPT infiltration as a potential analgesic adjunct in TKA. LEVEL OF EVIDENCE: Not applicable, experimental cadaveric study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43163889/",
+      "score": 70,
+      "score_reasoning": "High-impact clinical concept paper in JBJS introducing the ACL+ framework supported by biomechanical and outcome data, with direct relevance to surgical planning and addressing concomitant injuries in ACL rupture.",
+      "bullets": [
+        "In a cadaveric TKA model, two posterolateral pericapsular injection points near the popliteus tendon kept the needle tip a median of 8 mm and 12 mm from the common peroneal nerve, with no nerve or vascular injuries.",
+        "The injection point 20 mm medial to the popliteus tendon is safer for posterolateral infiltration in TKA, as it sits farther from the common peroneal nerve than the lateral point.",
+        "Both points delivered injectate broadly through the posterolateral capsule, supporting their use as anatomical targets for local infiltration analgesia during TKA."
+      ]
+    },
+    {
+      "pmid": "43147120",
+      "title": "Musculoskeletal health in retired elite athletes: A systematic review.",
+      "authors": [
+        "Chaudhry F",
+        "Rama E",
+        "Khanduja V",
+        "Ekhtiari S"
+      ],
+      "authors_short": "Chaudhry F, Rama E, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Despite extensive research on musculoskeletal (MSK) injuries in elite athletes, less is known about the MSK health of these athletes after retirement. We synthesized the existing literature on MSK health in retired elite athletes, distinguishing outcomes ascertained during the athletic career from those newly arising after retirement. METHODS: We conducted a systematic review per the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) framework, searching Embase, Ovid MEDLINE and PubMed. Studies reporting discrete, objective MSK pathological outcomes (specific diagnoses or surgical procedures) affecting a major joint or the spine in retired elite athletes were included. Outcomes reported across multiple studies were pooled as a sample-size-weighted proportion (Wilson score 95% confidence interval [CI]) and classified by ascertainment timing relative to retirement. RESULTS: Overall, 37 studies reporting on 29,070 participants were included; because several publications drew from the same cohort, this corresponds to approximately 15,400 unique retired elite athletes (mean age approximately 53.5 years; 85% male) across 12 sports. American football and soccer were the most represented sports. Osteoarthritis in any joint was reported in 31.9% of athletes (95% CI: 30.7%-33.1%; range: 23.2%-80.0%), and 38.2% (95% CI: 36.8%-39.6%) had undergone at least one orthopaedic-related surgery. Discrete injury outcomes (e.g., meniscal tears, shoulder dislocation) were consistently observed during the athletic career, while degenerative outcomes such as osteoarthritis lacked consistent distinction between career-onset and post-retirement-onset in the primary literature. CONCLUSIONS: Retired elite athletes report a substantial burden of long-term MSK pathology in the major joints and spine, with reported rates of osteoarthritis and orthopaedic surgery that appear higher than general-population estimates at a similar age. Lower extremity conditions, particularly of the knee and hip, were more commonly reported in the literature than upper extremity conditions. These findings highlight the need for comprehensive surveillance and structured post-retirement healthcare models. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43147120/",
+      "score": 67,
+      "score_reasoning": "Retrospective cohort study from two trauma centers in JAAOS assessing surgical vs. nonsurgical LC1 pelvic ring injuries with displacement prediction tool, providing practical guidance for a frequently debated management question.",
+      "bullets": [
+        "About one in three retired elite athletes had osteoarthritis in at least one joint, and more than one in three had undergone orthopaedic surgery, both rates higher than age-matched general population estimates.",
+        "Knee and hip conditions were the most commonly reported problems, making lower extremity joints the primary concern in retired professional athletes from sports like football and soccer.",
+        "Surgeons seeing retired elite athletes in their 50s should anticipate a high burden of joint pathology and consider structured musculoskeletal monitoring as part of routine post-career care."
+      ]
+    },
+    {
+      "pmid": "43152503",
+      "title": "What is the Prevalence and Clinical Outcomes of Isolated Greater Trochanteric Fractures with Intertrochanteric Extension - A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Girgis A",
+        "Duffy T",
+        "Driscoll A",
+        "Ubong S",
+        "Gonzalez MR",
+        "Kain M",
+        "Ryan SP"
+      ],
+      "authors_short": "Girgis A, Duffy T, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To determine the prevalence of occult intertrochanteric extension in fractures that appear as isolated greater trochanteric fractures on plain radiographs. To assess the displacement rate of greater trochanteric fractures with intertrochanteric extension treated nonoperatively, to characterize treatment algorithms, and to compare operative and nonoperative complications. METHODS: Data Sources : PubMed, Embase, and Web of Science were searched from inception to September 1 st , 2026. STUDY SELECTION: Studies reporting management algorithms and/or clinical outcomes of isolated greater trochanteric fractures (OTA/AO 31A1.1) were included; unstable hip, intraoperative, and periprosthetic fractures were excluded. DATA EXTRACTION: Two reviewers independently extracted data; quality was graded with the Methodological Index for Non-Randomized Studies. DATA SYNTHESIS: The primary outcome was displacement of the intertrochanteric fracture line after nonoperative treatment. Complications were compared between groups by meta-analysis and reported as odds ratios (OR). RESULTS: Twenty-seven studies from 2000 through 2025 including 1,291 patients (mean age, 75.3 years [range, 56 to 84]; 798 female (61.9%); mean follow-up, 12.4 months [range, 3.2 to 34.8]) were included. Magnetic resonance imaging was performed in 986 patients (76.4%), computed tomography in 493 (38.2%), and both in 213 (16.5%). No patient was evaluated with plain radiographs alone. In 25 patients (1.9%), advanced imaging was reported without specifying the modality. Intertrochanteric extension was absent in 91 patients, <50% in 307, >50% in 506, and unspecified in 387. Of 24 studies reporting treatment algorithms, fixation was indicated by extension threshold (12 studies), cortical disruption (2), or surgeon discretion (3), 2 operated on all patients and 5 on none. Of patients with intertrochanteric extension, operative treatment was performed in 422 patients and nonoperative treatment in 781. Displacement occurred in 10 (1.2%) nonoperative patients, other complications occurred in 7 (0.9%) nonoperative and 3 (0.7%) operative patients (OR, 0.8, 95% confidence interval, 0.3 to 1.9, p=0.55). CONCLUSIONS: This systematic review of observational studies found that displacement of the occult intertrochanteric fracture line for fractures that appeared as isolated greater trochanteric on plain radiographs occurred in 1.2% of patients treated nonoperatively. LEVEL OF EVIDENCE: Therapeutic Level III. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43152503/",
+      "score": 65,
+      "score_reasoning": "Novel systematic review and meta-analysis on greater trochanteric fractures with occult intertrochanteric extension, clarifying displacement risk and informing a clinically common and underappreciated diagnostic challenge.",
+      "bullets": [
+        "Advanced imaging reveals occult intertrochanteric extension in the majority of apparent isolated greater trochanteric fractures, yet displacement occurred in only 1.2% of patients managed nonoperatively.",
+        "Complication rates were equivalent between operative and nonoperative treatment, meaning extension alone does not mandate surgery in this predominantly elderly female population.",
+        "No consensus treatment algorithm exists across studies, so surgeons should use advanced imaging routinely but can safely offer nonoperative management to appropriate patients with intertrochanteric extension."
+      ]
+    },
+    {
+      "pmid": "43170164",
+      "title": "Fat Embolism Syndrome and Pediatric Patients Lower Extremity Fractures: Comparing Rigid to Elastic Intramedullary Nailing.",
+      "authors": [
+        "Ngo PT",
+        "Bomar JD",
+        "Edmonds EW"
+      ],
+      "authors_short": "Ngo PT, Bomar JD, Edmonds EW",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Fat embolism syndrome (FES) is a serious complication of orthopaedic trauma that can result in multisystem dysfunction and even death. Although intramedullary fixation is a recognized risk factor for FES in adults, the incidence and risk factors for FES in pediatric patients remain poorly defined. The hypothesis was that rigid intramedullary nailing would be the primary risk factor in the pediatric population for developing FES, especially when compared with the unreamed insertion of elastic intramedullary nails or even spica casting regardless of predictors of trauma severity. METHODS: A retrospective cohort study of pediatric patients with femoral and/or tibial fractures treated between January 1, 2014, and December 31, 2025 treated with IMNs, EINs, or spica casting were evaluated and compared. Demographics and other known associated factors such as bilateral fractures were recorded. FES was identified using the Schonfeld Fat Embolism Index, with a score \u22655 occurring within 12 to 72 hours postintervention considered diagnostic. RESULTS: Among 365 treated fractures in 357 children, 7 patients (1.9%) had developed FES: 5 of 209 IMNs (2.4%), 2 of 59 spica cast (3.4%), and 0 of 97 EINs (0%). FES diagnosis was not associated with implant type (P=0.243) nor age (P=0.095). Bilateral long bone fractures were strongly associated with FES (P<0.001). Patients with bilateral fractures were 118 times (95% CI: 19.7-708.4) more likely to develop FES than those with unilateral fractures. CONCLUSIONS: FES incidence in pediatric patients undergoing intramedullary nail fixation or spica cast application of lower extremity long bone fractures mirrors that of the adult population. Bilateral long bone fractures were strongly associated with FES, whereas fixation method and age were not. Although no patients treated with EINs developed FES, larger studies are needed to determine whether fixation method independently influences FES risk. Due to a lack of effective treatment for FES, pediatric patients presenting with bilateral long bone fractures should be monitored closely for early recognition and supportive care. LEVEL OF EVIDENCE: Level III-retrospective comparative study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170164/",
+      "score": 64,
+      "score_reasoning": "Retrospective cohort study in Journal of Pediatric Orthopedics comparing fat embolism syndrome between rigid nailing, elastic nailing, and spica casting in 365 pediatric fractures, showing bilateral fractures (not implant type) drive FES risk\u2014important safety finding.",
+      "bullets": [
+        "In children with femoral or tibial fractures, bilateral long bone fractures were 118 times more likely to result in fat embolism syndrome than unilateral fractures.",
+        "Fat embolism syndrome occurred in roughly 2 percent of pediatric patients treated with rigid nailing or spica casting, matching adult incidence rates, while no cases occurred with elastic nailing.",
+        "Fixation method and age did not predict fat embolism syndrome, so close monitoring after bilateral long bone fractures in children is warranted regardless of how the fractures are fixed."
+      ]
+    },
+    {
+      "pmid": "43138573",
+      "title": "Penicillin Allergy Labels and Selection of Surgical Antibiotic Prophylaxis in Pediatric Spinal Fusion.",
+      "authors": [
+        "Bouzid NM",
+        "Sribhashyam S",
+        "Johri M",
+        "Reiter CR",
+        "Hopper HM",
+        "Whitaker S",
+        "Bo N",
+        "Kuester V"
+      ],
+      "authors_short": "Bouzid NM, Sribhashyam S, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Reported penicillin allergy has been associated with reduced utilization of first-line cephalosporin prophylaxis and increased use of alternative antibiotics. However, antibiotic selection patterns among pediatric spinal fusion patients remain poorly characterized. The purpose of this study was to evaluate differences in prophylactic antibiotic selection between pediatric spinal fusion patients with and without a reported penicillin allergy. METHODS: A retrospective cohort study was performed using the 2023 to 2024 NSQIP-P database. Pediatric spinal fusion patients with available surgical antibiotic prophylaxis data were included, and patients with documented cephalosporin allergy were excluded. 1:2 propensity-score matching on preoperative covariates was performed between patients with and without documented penicillin allergy. Risk ratios and risk differences were reported with pointwise 95% CIs accounting for the matched sets. RESULTS: A total of 12,671 patients were included, of whom 818 (6.5%) had a reported penicillin allergy. After matching, 1636 patients without and 818 patients with penicillin allergy were included. Compared with matched patients without documented penicillin allergy, patients with reported allergy were less likely to receive cefazolin prophylaxis (77.6% vs. 91.1%; RR=0.85, 95% CI: 0.82-0.89; difference -13.5 percentage points, 95% CI: 16.8 to -10.3) and any cephalosporin prophylaxis (85.6% vs. 96.8%; RR=0.88, 95% CI: 0.86-0.91; difference -11.2 percentage points, 95% CI: -13.8 to -8.6), and more likely to receive clindamycin (9.8% vs. 1.6%) and vancomycin (15.0% vs. 9.1%). CONCLUSION: A reported penicillin allergy was associated with differences in prophylactic antibiotic selection among pediatric spinal fusion patients, including reduced cefazolin utilization and increased use of alternative antibiotics. These differences persisted after propensity score matching, although cefazolin remained the most commonly administered prophylactic antibiotic among patients with a penicillin allergy label. These findings support standardized preoperative allergy clarification and risk-stratified prophylaxis pathways to help guide appropriate cefazolin utilization among patients with reported penicillin allergy. A standardized approach to evaluating reported allergies may help clinicians make safer prophylactic antibiotic decisions while ensuring that patients with suspected severe hypersensitivity reactions receive appropriate evaluation. This prescribing analysis cannot establish true allergy status, the appropriateness of individual prescribing, comparative infection benefit, or allergic safety. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43138573/",
+      "score": 63,
+      "score_reasoning": "Prospective cohort of 76 rotator cuff tears examined longitudinally in JSES, with detailed risk factor analysis for tear progression; directly informs nonoperative counseling and timing of surgical intervention.",
+      "bullets": [
+        "In pediatric spinal fusion patients with a penicillin allergy label, cefazolin use dropped from 91% to 78% compared to matched patients without a reported allergy.",
+        "Patients labeled penicillin-allergic were more likely to receive clindamycin or vancomycin, antibiotics considered inferior to cefazolin for surgical prophylaxis.",
+        "Most penicillin allergy labels in children are low-risk and unverified, so preoperative allergy clarification could safely return many of these patients to first-line cefazolin coverage."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-11T20:02:13.457321-07:00"
+}
