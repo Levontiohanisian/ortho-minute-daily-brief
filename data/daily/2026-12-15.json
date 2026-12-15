@@ -1,0 +1,312 @@
+{
+  "brief_date": "2026-12-15",
+  "brief_date_display": "Tuesday, December 15",
+  "candidates": [
+    {
+      "pmid": "43186898",
+      "title": "A Short Oral Methylprednisolone Taper Decreases Pain, Opioid Use, and Nausea After Primary Total Knee Arthroplasty: A Prospective Randomized Controlled Trial.",
+      "authors": [
+        "Pachipala K",
+        "Woelfle CA",
+        "Greene NE",
+        "Herndon CL",
+        "Sarpong NO",
+        "Neuwirth AL",
+        "Geller JA",
+        "Shah RP",
+        "Cooper HJ"
+      ],
+      "authors_short": "Pachipala K, Woelfle CA, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Many patients experience severe pain, functional limitation, and nausea after total knee arthroplasty (TKA) despite multimodal analgesia. Perioperative intravenous corticosteroids reduce pain and opioid requirements, but benefits wane after postoperative day (POD) one. This study evaluated whether a six-day oral methylprednisolone taper extends these benefits. METHODS: In this single-blind, level I randomized controlled trial, 116 patients undergoing primary TKA received multimodal analgesia with or without a six-day oral methylprednisolone taper. Daily pain (0 to 100 visual analog scale [VAS]), opioid use (morphine milligram equivalents [MME]), nausea/vomiting (VAS), and the Knee Injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS Jr.) were recorded on POD one to six; the KOOS Jr. and range of motion were reassessed at two to three and six to 10 weeks. Opioid use was verified via pill counts and prescription review, and complications were tracked through 90 days. Comparisons used t-tests, Chi-square tests, and mixed models for repeated measures. Results may be influenced by expectation bias given the nonplacebo design. RESULTS: The corticosteroid group reported lower mean pain from POD one to six (43 \u00b1 20 versus 57 \u00b1 18; P < 0.001) and reduced opioid use (17 \u00b1 18 versus 26 \u00b1 23 MME; P = 0.020), and 26.8% versus 10.3% of patients required no opioids beyond POD one. Nausea/vomiting scores were lower (4 \u00b1 11 versus 10 \u00b1 15; P = 0.023), and knee flexion improved 14\u00b0 more by six to 10 weeks. Scores on the KOOS Jr. were higher at all time points. Complications were similar, and there were no periprosthetic joint infections. CONCLUSIONS: A short oral methylprednisolone taper reduced pain, opioid use, and nausea during the first postoperative week and improved knee function and flexion at six to 10 weeks in this selected, low-risk cohort. Larger, placebo-controlled trials are needed to confirm safety.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186898/",
+      "score": 88,
+      "score_reasoning": "Level I RCT demonstrating that a 6-day oral methylprednisolone taper after primary TKA significantly reduces pain, opioid use, and nausea\u2014directly actionable findings for one of the most common orthopaedic procedures.",
+      "bullets": [
+        "A six-day oral methylprednisolone taper after primary total knee arthroplasty reduced pain scores, cut opioid use, and lowered nausea compared to standard multimodal analgesia alone during the first postoperative week.",
+        "Patients who received the steroid taper gained 14 degrees more knee flexion by six to ten weeks and scored higher on functional outcome measures at every follow-up point.",
+        "No increase in complications or infections was seen in this low-risk cohort, but a placebo-controlled trial is still needed before routine use can be recommended."
+      ]
+    },
+    {
+      "pmid": "43186903",
+      "title": "Does the Direct Anterior Approach Reduce Prosthetic Dislocation Following Hemiarthroplasty for Femoral Neck Fractures? A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Sarkar MH",
+        "Singh L",
+        "S LD",
+        "Schuh A",
+        "Tripathy SK",
+        "Goyal T"
+      ],
+      "authors_short": "Sarkar MH, Singh L, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Femoral neck fractures (FNF) cause substantial morbidity and mortality, and the optimal surgical approach for hemiarthroplasty (HA) remains controversial. This review compared the direct anterior approach (DAA) with conventional approaches for hip stability and postoperative safety in patients undergoing HA for FNF. METHODS: The review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines and was prospectively registered in the International Prospective Register of Systematic Reviews (PROSPERO) (CRD420251270460). PubMed, Scopus, and the Cochrane Library were searched from inception to December 2025 for comparative studies of DAA versus conventional approaches. The primary outcome was prosthetic dislocation. The secondary outcomes were infection, periprosthetic or intraoperative femoral fracture, venous thromboembolism (VTE), pulmonary complications, reoperation, and mortality. Data were pooled using fixed- or random-effects models. There were 42 studies involving 7,582 patients included. RESULTS: The DAA was associated with a significantly lower risk of prosthetic dislocation compared with conventional approaches (odds ratio (OR) 0.44; 95% confidence interval (CI) 0.22 to 0.87; P = 0.018). There was no evidence of statistically significant differences in postoperative infection (OR 0.93; 95% CI 0.63 to 1.38), periprosthetic or intraoperative femoral fracture (OR 0.88; 95% CI 0.60 to 1.29), VTE (OR 0.96; 95% CI 0.58 to 1.58), pulmonary complications (OR 0.88; 95% CI 0.48 to 1.61), or reoperation (OR 0.79; 95% CI 0.48 to 1.31). Mortality rates were comparable. CONCLUSIONS: For HA in patients who have FNF, the DAA was associated with a lower risk of prosthetic dislocation while demonstrating comparable complication and reoperation rates. These findings suggest that DAA may provide improved hip stability without evidence of increased adverse outcomes, although confirmation from high-quality randomized studies is warranted.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186903/",
+      "score": 85,
+      "score_reasoning": "Large systematic review and meta-analysis (42 studies, 7,582 patients) showing DAA hemiarthroplasty significantly reduces dislocation risk in femoral neck fractures, directly addressing a high-stakes clinical controversy with strong methodology.",
+      "bullets": [
+        "In over 7,500 patients undergoing hemiarthroplasty for femoral neck fracture, the direct anterior approach cut dislocation risk by more than half compared to conventional approaches.",
+        "Infection, periprosthetic fracture, VTE, pulmonary complications, reoperation, and mortality rates were all similar between the direct anterior and conventional approaches.",
+        "For elderly patients with femoral neck fractures needing hemiarthroplasty, the direct anterior approach offers better hip stability without adding complication risk."
+      ]
+    },
+    {
+      "pmid": "43171315",
+      "title": "Association of Suzetrigine With Healthcare Utilization and Outcomes After Orthopaedic Surgery: A Real-World Data Analysis.",
+      "authors": [
+        "Callaway JP",
+        "Bank NC",
+        "Reynolds C",
+        "Wallace K",
+        "Khan T",
+        "Dalola J",
+        "Chen AT"
+      ],
+      "authors_short": "Callaway JP, Bank NC, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Suzetrigine is a novel, nonopioid, selective NaV1.8 channel inhibitor capable of reducing pain after surgery while avoiding central nervous system depression experienced with opioids. Its effect on healthcare utilization and opioid prescriptions following orthopaedic surgery remains unexplored. METHODS: Deidentified data from the TriNetX United States Collaborative Network were used to stratify adults undergoing orthopaedic surgery by perioperative suzetrigine prescription status from January 30, 2025, to March 31, 2026. Exclusion criteria included prior opioid prescription or disorder within 3 months, any history of osseous malignancy, and any condition contraindicating suzetrigine prescription. At least 30 days of postoperative follow-up were required. Cohorts were propensity score matched on demographics, comorbidities, and surgical codes. Primary outcomes were healthcare utilization and opioid prescriptions. Secondary outcomes included muscle spasm, pruritus, nausea/vomiting, constipation, falls, and other complications. All outcomes were analyzed at 30 and 90 days postoperatively. RESULTS: Of 143,252 patients, 2037 suzetrigine-prescribed patients were matched 1:1 to controls (mean age 53.9 \u00b1 18.2 years; 51.5% female; 83.2% White). Suzetrigine was associated with significantly lower rates of emergency department visits (30-day: 2.8% versus 4.3%, RR 0.66, 95% CI, 0.48-0.91; 90-day: 4.2% versus 6.7%, RR 0.63, 95% CI, 0.48-0.82), hospitalizations (30-day: 3.8% versus 6.4%, RR 0.59, 95% CI, 0.45-0.78; 90-day: 4.9% versus 8.9%, RR 0.54, 95% CI, 0.43-0.69), opioid prescriptions (30-day: 19.9% versus 40.5%, RR 0.49, 95% CI, 0.45-0.55; 90-day: 23.9% versus 43.3%, RR 0.55, 95% CI, 0.50-0.60), and postoperative pain (30-day: 5.1% versus 7.4%, RR 0.69, 95% CI, 0.54-0.88; 90-day: 6.5% versus 8.9%, RR 0.73, 95% CI, 0.59-0.91). Notable reductions in muscle spasm and constipation at 30 and 90 days were observed. Falls and syncope were also significantly decreased at 90 days. No increased rates of secondary outcomes were observed. DISCUSSION AND CONCLUSION: In this retrospective cohort study, perioperative suzetrigine was associated with lower postoperative healthcare utilization and opioid prescription rates. Given this study's observational design, these findings should be interpreted as association rather than causation of pain reduction efficacy. Rigorous propensity score matching was performed to limit confounding variables, but residual confounding cannot be excluded, warranting future prospective studies examining procedure-specific outcomes.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171315/",
+      "score": 81,
+      "score_reasoning": "Real-world analysis of a novel non-opioid analgesic (suzetrigine) in orthopaedic surgery showing reduced ED visits and hospitalizations, highly timely given the opioid crisis and direct prescribing relevance.",
+      "bullets": [
+        "Orthopaedic surgery patients prescribed suzetrigine were about half as likely to receive a postoperative opioid prescription at 30 and 90 days compared to matched controls.",
+        "The same patients had meaningfully lower rates of emergency department visits and hospitalizations in the 30 to 90 days after surgery, with no increase in adverse effects.",
+        "For adult orthopaedic surgery patients without prior opioid use, perioperative suzetrigine may reduce both opioid exposure and downstream healthcare utilization, though prospective procedure-specific data are still needed."
+      ]
+    },
+    {
+      "pmid": "43169272",
+      "title": "Testosterone Status and Postoperative Outcomes Following Total Knee and Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Nezhadi N",
+        "Wang K",
+        "Abbas A",
+        "Entezari B",
+        "Lex JR",
+        "Pincus D",
+        "Tomescu S",
+        "Khoshbin A",
+        "Ravi B",
+        "Koucheki R"
+      ],
+      "authors_short": "Nezhadi N, Wang K, et al.",
+      "journal": "Arthroplasty today",
+      "journal_abbrev": "Arthroplast Today",
+      "year": "2026",
+      "abstract": "BACKGROUND: Testosterone replacement therapy (TRT) use has increased substantially, yet its implications in total knee arthroplasty (TKA) and total hip arthroplasty (THA) remain uncertain. This systematic review and meta-analysis evaluated the association between preoperative TRT exposure and postoperative complications. METHODS: MEDLINE, Embase, Web of Science, and CENTRAL were searched from inception to January 28, 2026, for studies of adults with TRT exposure or testosterone deficiency (TD) undergoing primary TKA or THA. Periprosthetic joint infection (PJI), revision surgery, deep vein thrombosis (DVT), and pulmonary embolism (PE) were pooled by procedure as random-effects odds ratios (ORs). Sensitivity analyses applied the Hartung-Knapp adjustment and replaced crude estimates with study-reported adjusted estimates where available. RESULTS: Ten studies were included (seven TRT, three TD). In TKA, TRT was significantly associated with PJI (OR 1.74, 95% CI 1.32-2.30, I 2 = 80.1%), revision (OR 1.36, 1.25-1.48), DVT (OR 1.21, 1.05-1.40), and PE (OR 1.24, 1.06-1.44). In THA cohorts, TRT was significantly associated with PJI (OR 1.67, 1.41-1.99), revision (OR 1.63, 1.44-1.83), and DVT (OR 1.40, 1.15-1.69). TD was consistently associated with revision following TKA and DVT following both procedures; infection and PE were inconsistent. Following sensitivity analyses, only revision surgery remained significant for TKA; all three THA associations persisted. CONCLUSIONS: Preoperative TRT exposure was associated with increased odds of PJI, revision, and thromboembolic events following TKA and THA, but heterogeneity, few studies, and inconsistent robustness across sensitivity analyses limit certainty. Nonetheless, testosterone status may warrant further discussion during preoperative risk stratification.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43169272/",
+      "score": 74,
+      "score_reasoning": "Large prospective cohort (2,913 patients) tracking neuropathic pain prevalence before and up to 10 years after TKA, revealing that ~6% develop new postoperative neuropathic pain\u2014important for preoperative counseling and outcome prediction.",
+      "bullets": [
+        "Men on testosterone replacement therapy before total knee or hip arthroplasty have roughly 1.4 to 1.7 times higher odds of periprosthetic joint infection, revision surgery, and blood clots compared to men not on therapy.",
+        "The association was more consistent for total hip arthroplasty, where infection, revision, and DVT findings held up on sensitivity analysis, while most total knee arthroplasty findings weakened except for revision risk.",
+        "Testosterone use and testosterone deficiency should be documented and discussed during preoperative risk stratification for patients scheduled for total joint arthroplasty."
+      ]
+    },
+    {
+      "pmid": "43184035",
+      "title": "Low-Dose Aspirin Is Associated with Favorable Venous Thromboembolism Outcomes After Hip Fracture Surgery in High-Risk Patients.",
+      "authors": [
+        "Poursalehian M",
+        "Dinesh A",
+        "Patterson B",
+        "Padubidri A",
+        "Cereijo C",
+        "Peirish R",
+        "Billow D",
+        "Vallier HA"
+      ],
+      "authors_short": "Poursalehian M, Dinesh A, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To compare effectiveness and safety of low-dose aspirin versus other anticoagulant prophylaxis strategies after hip fracture surgery, stratified by baseline venous thromboembolism (VTE) risk. METHODS: Design: Retrospective cohort study with propensity score matching. SETTING: United States multicenter electronic health record network. PATIENT SELECTION CRITERIA: Inclusion criteria were adults undergoing operative management of hip fracture (OTA/AO 31A, 31B, 31C; 2010 to 2026) who received postoperative chemoprophylaxis within 30 days. Exclusion criteria were receipt of both aspirin and an anticoagulant and polytrauma diagnoses. Patients were classified as high VTE risk if any of an expanded panel of preoperative VTE risk factors drawn from published risk assessment models, including atrial fibrillation and impaired ambulatory status, was present, and as low VTE risk if none were present. The exposure of interest was low-dose aspirin (81 mg). Comparators were low-molecular-weight heparin (LMWH), direct factor Xa inhibitors, and other anticoagulant strategies. OUTCOME MEASURES AND COMPARISONS: Primary outcomes, ascertained from diagnosis codes within 90 days after surgery, were deep vein thrombosis (DVT), pulmonary embolism (PE), and mortality. Secondary outcomes included readmission, emergency department (ED) visits, and bleeding events. RESULTS: After 1:1 matching with standardized differences <0.1, each matched pair consisted of one aspirin patient and one comparator patient. Aspirin versus LMWH included 3,360 pairs at low VTE risk and 5,105 pairs at high VTE risk; aspirin versus factor Xa inhibitors, 1,445 and 2,683 pairs; and aspirin versus other anticoagulants (a pooled group of LMWH, factor Xa inhibitors, warfarin, and direct thrombin inhibitors), 3,341 and 5,253 pairs. Across matched comparisons, aspirin patients had a mean age of 76.6 to 78.9 years and were 64.9% to 72.0% female, versus 76.5 to 78.7 years and 66.2% to 73.3% female for comparators (all p > 0.05). Among patients at low VTE risk, DVT and mortality were similar between aspirin and each comparator (LMWH, factor Xa inhibitors, and other anticoagulants), and PE was similar versus LMWH and other anticoagulants (PE was suppressed versus factor Xa inhibitors). Among patients at high VTE risk, aspirin was associated with lower DVT than the pooled other-anticoagulants group (2.70% vs 3.98%; OR 0.671; p < 0.001), with no significant difference versus LMWH (2.74% vs 2.70%; p = 0.903) or factor Xa inhibitors (3.35% vs 4.21%; p = 0.100). PE was lower with aspirin than with other anticoagulants (1.16% vs 1.90%; OR 0.605; p = 0.002). Mortality was lower with aspirin than with LMWH (7.99% vs 9.27%; OR 0.850; p = 0.020) and other anticoagulants (7.98% vs 9.10%; OR 0.866; p = 0.039), with no difference versus factor Xa inhibitors (7.64% vs 7.42%; p = 0.756). Gastrointestinal bleeding and hemorrhage/hematoma did not differ across matched analyses. CONCLUSIONS: Among patients at low VTE risk undergoing hip fracture surgery, low-dose aspirin demonstrated similar 90-day DVT, PE, and mortality compared with LMWH, direct factor Xa inhibitors, and other anticoagulant strategies. Among patients at high VTE risk, low-dose aspirin was associated with lower DVT and PE compared with other anticoagulants, and with lower mortality compared with LMWH and other anticoagulants, without higher bleeding rates. LEVEL OF EVIDENCE: Therapeutic Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43184035/",
+      "score": 73,
+      "score_reasoning": "Large retrospective cohort (1,060 hips) using Bayesian modeling shows minimum joint space width does not predict HOOS JR outcomes after THA, challenging a commonly used radiographic threshold for surgical timing.",
+      "bullets": [
+        "In high-risk hip fracture patients, low-dose aspirin was associated with lower rates of DVT, PE, and mortality compared to pooled anticoagulants, with no increase in bleeding.",
+        "In low-risk hip fracture patients, aspirin performed similarly to LMWH, factor Xa inhibitors, and other anticoagulants across all 90-day outcomes including DVT, PE, and death.",
+        "For orthopaedic surgeons managing hip fractures, aspirin alone appears to be a reasonable prophylaxis choice across risk levels and may offer an advantage in higher-risk patients."
+      ]
+    },
+    {
+      "pmid": "43172538",
+      "title": "Does Concomitant Rotator Interval Release Improve Outcomes After Arthroscopic Rotator Cuff Repair? A Prospective Randomized Controlled Trial.",
+      "authors": [
+        "Castricini R",
+        "De Benedetto M",
+        "Massarini A",
+        "Colace S",
+        "Galasso O",
+        "Gasparini G",
+        "Mercurio M",
+        "Familiari F"
+      ],
+      "authors_short": "Castricini R, De Benedetto M, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Postoperative stiffness is a frequent complication after arthroscopic rotator cuff repair (ARCR). Release of the rotator interval (RI), which is implicated in capsular contracture, has been proposed to improve postoperative mobility, but its prophylactic use remains controversial. The purpose of this study was to determine whether concomitant prophylactic RI release during ARCR improves range of motion (ROM), shoulder function, and pain compared with isolated repair in patients with isolated full-thickness supraspinatus tears and preserved preoperative mobility. METHODS: In this randomized controlled trial, 90 patients undergoing ARCR of isolated full-thickness supraspinatus tears were randomized to ARCR with concomitant RI release (n = 46) or ARCR alone (n = 44). All procedures were performed by a single surgeon, with identical rehabilitation. Blinded evaluators assessed patients preoperatively and at 3, 6, and 12 months. The primary outcome was external rotation with the arm at the side (ER1) at 12 months; secondary outcomes were the other ROM parameters, the American Shoulder and Elbow Surgeons (ASES) score, Constant-Murley Score (CMS), and pain (VAS). Between-group differences were compared with published minimal clinically important differences (MCIDs). RESULTS: ER1 at 12 months did not differ between the RI release and control groups (78\u00b0 \u00b1 6\u00b0 vs. 78\u00b0 \u00b1 6\u00b0; mean difference, 1\u00b0 [95% confidence interval (CI), -2\u00b0 to 3\u00b0]; P = .569). Forward elevation (148\u00b0 vs. 147\u00b0; P = .353), external rotation at 90\u00b0 of abduction (78\u00b0 vs. 77\u00b0; P = .433), and internal rotation (P = .128) were also similar at 12 months. ASES improved from 54 to 83 and from 50 to 86 points (P = .077 at 12 months), CMS from 71 to 85 and from 67 to 86 points (P = .544), and VAS decreased from 5.2 to 0.9 and from 5.5 to 0.7 (P = .217) in the RI release and control groups, respectively. No between-group difference was significant after Benjamini-Hochberg adjustment, and all 95% CIs for ASES, CMS, and VAS excluded the MCIDs. No complications, reoperations, or postoperative stiffness occurred. CONCLUSION: In patients with isolated full-thickness supraspinatus tears and preserved preoperative mobility, concomitant prophylactic RI release did not improve ROM, function, or pain compared with ARCR alone at any time point up to 12 months. Routine prophylactic RI release during ARCR is therefore not supported in this population.",
+      "pub_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43172538/",
+      "score": 72,
+      "score_reasoning": "Prospective study of 240 primary TKA patients demonstrating that achieving 90\u00b0 flexion at 2 weeks is the strongest predictor of full ROM at 6 weeks, providing a practical early benchmark to guide rehabilitation intensity.",
+      "bullets": [
+        "Adding a rotator interval release during rotator cuff repair did not improve range of motion, function, or pain at 12 months compared with repair alone.",
+        "This applies to patients with isolated full-thickness supraspinatus tears and normal preoperative shoulder motion.",
+        "Routine prophylactic rotator interval release at the time of arthroscopic rotator cuff repair is not supported in this population."
+      ]
+    },
+    {
+      "pmid": "43179539",
+      "title": "Medial meniscus repair survivorship is improved by concomitant lateral extra-articular procedures: 10-year outcomes in 1613 anterior cruciate ligament reconstructions from the SANTI Study Group.",
+      "authors": [
+        "Santamaria F",
+        "Philpott A",
+        "Corti J",
+        "Wehbe H",
+        "Ayata M",
+        "Pioger C",
+        "Campos JP",
+        "Vieira TD",
+        "Sonnery-Cottet B"
+      ],
+      "authors_short": "Santamaria F, Philpott A, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To evaluate the long-term rate of secondary medial meniscectomy after medial meniscus (MM) posterior horn repair during primary anterior cruciate ligament reconstruction (ACLR), and whether MM repair survivorship is associated with the suture technique or with a concomitant lateral extra-articular procedure (LEAP). It was hypothesized that an LEAP, rather than the suture technique, would improve MM survivorship. METHODS: This retrospective cohort study included consecutive patients aged 18-35 years undergoing primary ACLR between January 2003 and December 2023 at a single centre. Knees with a repaired posterior horn MM tear were allocated to four groups defined by repair technique (posteromedial suture-hook vs. all-inside) and a concomitant LEAP. The primary outcome was secondary (partial) medial meniscectomy within 10 years of surgery. Analyses used Kaplan-Meier estimates, the log-rank test and a multivariable Cox model including repair technique, LEAP and their interaction, adjusted for age, sex and graft type. RESULTS: A total of 1613 MM posterior horn repairs were included. The overall 10-year rate of secondary medial meniscectomy was 9.1%. Among suture-hook repairs, the 10-year rate was 7.3% with LEAP versus 13.7% without LEAP. Corresponding rates for all-inside repairs were 6.4% and 11.2%, respectively (global log-rank p\u2009=\u20090.0017). In multivariable analysis, the absence of LEAP was independently associated with a significantly higher hazard of secondary medial meniscectomy (hazard ratio, 2.06; 95% confidence interval, 1.35-3.14; p\u2009=\u20090.0008), whereas repair technique was not independently associated with MM repair survivorship (p\u2009=\u20090.46). CONCLUSIONS: Concomitant LEAP was significantly associated with improved long-term MM repair survivorship during primary ACLR, whereas the repair technique itself was not. These findings suggest an additional benefit of lateral extra-articular stabilization beyond ACL graft protection and support, considering concomitant LEAP as part of a comprehensive strategy for long-term medial meniscal preservation. LEVEL OF EVIDENCE: Level III retrospective cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43179539/",
+      "score": 71,
+      "score_reasoning": "Prospective RCT (90 patients) demonstrating that concomitant prophylactic rotator interval release during arthroscopic rotator cuff repair provides no meaningful improvement in ROM or functional outcomes, directly discouraging an additional operative step.",
+      "bullets": [
+        "In over 1600 ACL reconstructions with medial meniscus posterior horn repairs, adding a lateral extra-articular procedure cut the 10-year re-meniscectomy rate roughly in half.",
+        "The benefit was tied to the lateral extra-articular procedure, not the repair technique used, as suture-hook and all-inside repairs performed equally well when a lateral extra-articular procedure was added.",
+        "For young adults undergoing ACL reconstruction with a medial meniscus repair, surgeons should consider adding a lateral extra-articular procedure to improve long-term meniscal preservation."
+      ]
+    },
+    {
+      "pmid": "43148697",
+      "title": "Tear Progression of Symptomatic Rotator Cuff Tear: A Prospective Study with a Mean 5-Year Follow-up.",
+      "authors": [
+        "Yamamoto N",
+        "Arino A",
+        "Kimura R",
+        "Sano H",
+        "Aizawa T",
+        "Itoi E"
+      ],
+      "authors_short": "Yamamoto N, Arino A, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: It is important to know the natural course of cuff tear progression when either nonoperative management or surgery is to be chosen. However, it still remains unclear when and how rotator cuff tears progress, and what risk factors are associated with tear progression. PURPOSE: The purpose of this study was to prospectively investigate the rate of tear propagation and the risk factors for tear progression in symptomatic rotator cuff tears treated conservatively. METHODS: Two hundred twenty-five consecutive patients with symptomatic rotator cuff tears referred to our institute or affiliated hospitals between 2009 and 2015 were prospectively enrolled. Finally, 76 shoulders in 75 patients with a mean age of 66 years who met the inclusion criteria were included in the analysis. The mean follow-up period was 63 months. MRI examinations were performed every six months for two years and every year thereafter. An increase in tear size was defined as positive when the increase was \u2265 5 mm. Pain was evaluated using the visual analog scale. RESULTS: Forty-nine shoulders (64%) showed a tear progression, whereas the tear size remained unchanged in 27 (36 %) shoulders. The tear size progressed by an average 8.2 mm in length and 4.6 mm in width. The mean duration between the first visit and a start of tear progression was 37 months. In the progression group, pain increased in 26 shoulders (54%) but remained unaltered in 23 shoulders (46%) at the final follow-up. CONCLUSIONS: The size of symptomatic rotator cuff tears progressed in 64% of the patients during five years. The tear progression started three years after the first visit. In the progression group, pain increased in 54% and remained unaltered in 46% of patients; both were satisfied with conservative treatment with relatively mild symptoms.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43148697/",
+      "score": 70,
+      "score_reasoning": "Prospective 5-year study of 76 shoulders showing 64% of symptomatic rotator cuff tears progress over mean 63 months with identifiable risk factors, providing important natural history data for surgical decision-making counseling.",
+      "bullets": [
+        "In patients with symptomatic rotator cuff tears managed conservatively, 64% showed measurable tear progression over 5 years, with progression beginning on average 3 years after initial presentation.",
+        "Among tears that did progress, nearly half of patients reported no increase in pain, and both painful and painless progressors reported satisfaction with conservative management.",
+        "For the average 66-year-old patient with a symptomatic rotator cuff tear, surgeons can counsel that tear growth is common but does not reliably worsen symptoms, supporting a trial of nonoperative care with serial imaging."
+      ]
+    },
+    {
+      "pmid": "43165627",
+      "title": "ACL+: A Grade-3 Lachman Test and Explosive Pivot Shift Signal More Than an Anterior Cruciate Ligament Injury.",
+      "authors": [
+        "Murray IR",
+        "Super JT",
+        "LaPrade CM",
+        "Tollefson LV",
+        "Moatshe G",
+        "LaPrade RF"
+      ],
+      "authors_short": "Murray IR, Super JT, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "\u27a2 Most anterior cruciate ligament (ACL) ruptures are not isolated injuries. A higher-grade Lachman test or an explosive pivot shift signals injury to load-sharing structures around the knee, including the meniscus, capsule, and osteochondral structures, that must be sought, recognized, and addressed in order to optimize outcomes. We describe this pattern as ACL+.\u27a2 The ACL+ concept is supported by accumulating biomechanical, imaging, and outcome data showing that fewer than one-third of ACL ruptures occur in true isolation.\u27a2 Associated meniscal, capsular, osteochondral, and ligamentous injuries occur in recognizable patterns of structural failure that follow the injury mechanism and materially influence tibiofemoral stability, graft loading, and long-term joint health.\u27a2 Failure to recognize injuries to, and restore the function of, these secondary stabilizers can result in persistent instability, increase the risk of graft reinjury, and accelerate the progression of posttraumatic osteoarthritis.\u27a2 Clinicians should actively evaluate for these concomitant injuries when examining and treating patients with ACL rupture, particularly those with clinical signs of higher-grade laxity.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43165627/",
+      "score": 68,
+      "score_reasoning": "ACL+ concept paper from JBJS presenting compelling synthesis of biomechanical and clinical evidence that high-grade Lachman/explosive pivot shift signals concomitant structural injuries requiring active management to optimize outcomes.",
+      "bullets": [
+        "Fewer than one-third of ACL ruptures are truly isolated injuries, with most involving concomitant meniscal, capsular, osteochondral, or ligamentous damage.",
+        "A grade-3 Lachman test or explosive pivot shift on exam should prompt surgeons to actively look for and address these secondary stabilizer injuries, not just reconstruct the ACL.",
+        "Missing and leaving untreated these concomitant injuries increases graft failure risk, causes persistent instability, and accelerates post-traumatic osteoarthritis."
+      ]
+    },
+    {
+      "pmid": "43179537",
+      "title": "Patient-specific focal knee resurfacing provides durable clinical improvement with low revision rates at minimum 5-year follow-up.",
+      "authors": [
+        "de Caro F",
+        "Spalding T",
+        "Verdonk P",
+        "Emans P",
+        "K\u00f6sters C",
+        "Konradsen L",
+        "Eriksson K",
+        "H\u00f6gstr\u00f6m M",
+        "Lind M",
+        "Holz J"
+      ],
+      "authors_short": "de Caro F, Spalding T, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Mini-metal implants provide an option for focal resurfacing in the knee for the management of focal cartilage lesions unsuitable for biological repair or who have failed prior cartilage repair surgery. This study reports the midterm clinical and functional outcomes in patients treated with individualised mini-metal implants for isolated focal chondral defects in the knee. METHODS: Analysis of minimum 5-year outcomes of a consecutive series of 80 patients undergoing knee reconstruction with the Episealer\u00ae implant, who were previously reported on at minimum 2 years, in an open-label, multicentre, nonrandomised, noncomparative retrospective observational analysis of prospectively collected clinical data. Outcome data included Knee injury and Osteoarthritis Outcome Score (KOOS) and visual analogue scale (VAS) scores, recorded preoperatively and at 3 months, 1 year, 2 years and 5 years postoperatively. RESULTS: A total of eighty patients were included, mean age was 48.1\u2009\u00b1\u20098.3 years and mean body mass index was 28.1\u2009\u00b1\u20094.9\u2009kg/m2 (mean\u2009\u00b1\u2009standard deviation [SD]). Eleven patients (13.75%) required implant removal and revision between 15 and 60 months after surgery. KOOS4 improved from 33.8 preoperatively to 57.8 at 2 years and 62.2 at 5 years, with sustained improvements across KOOS domains and VAS pain. Patients without prior cartilage repair achieved significantly greater improvements in KOOS4, pain and sports function (p\u2009<\u20090.05). Younger age and larger lesions showed nonsignificant trends towards greater improvement, while outcomes did not differ between Solo and Twin implants. Overall, patient-specific focal knee resurfacing provided durable improvements in pain and function through 5 years, although the study was underpowered for subgroup analyses. CONCLUSION: Patient-specific focal metal resurfacing with the Episealer\u00ae implant provided sustained improvements in pain, knee function and quality of life at minimum 5-year follow-up. Better outcomes were observed in patients without previous cartilage repair, although the study was not powered to identify predictive factors. These findings support focal resurfacing as a joint-preserving option for appropriately selected middle-aged patients with focal osteochondral lesions. LEVEL OF EVIDENCE: Level IV.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43179537/",
+      "score": 67,
+      "score_reasoning": "Large retrospective cohort (1,613 medial meniscus repairs over 10 years) showing concomitant lateral extra-articular procedures significantly improve medial meniscus repair survivorship after ACLR, with direct surgical planning implications.",
+      "bullets": [
+        "Patient-specific focal metal knee resurfacing maintained meaningful pain and function gains at 5 years in middle-aged adults with isolated cartilage defects not suitable for biological repair.",
+        "Revision rate was 14%, with all implant removals occurring between 15 and 60 months post-surgery.",
+        "Patients with no prior cartilage repair surgery had significantly better outcomes, making this a stronger option as a first intervention rather than a salvage procedure."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-15T00:19:04.570604-07:00"
+}
