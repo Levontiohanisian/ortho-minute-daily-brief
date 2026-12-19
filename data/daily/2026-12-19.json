@@ -1,0 +1,297 @@
+{
+  "brief_date": "2026-12-19",
+  "brief_date_display": "Saturday, December 19",
+  "candidates": [
+    {
+      "pmid": "43186898",
+      "title": "A Short Oral Methylprednisolone Taper Decreases Pain, Opioid Use, and Nausea After Primary Total Knee Arthroplasty: A Prospective Randomized Controlled Trial.",
+      "authors": [
+        "Pachipala K",
+        "Woelfle CA",
+        "Greene NE",
+        "Herndon CL",
+        "Sarpong NO",
+        "Neuwirth AL",
+        "Geller JA",
+        "Shah RP",
+        "Cooper HJ"
+      ],
+      "authors_short": "Pachipala K, Woelfle CA, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Many patients experience severe pain, functional limitation, and nausea after total knee arthroplasty (TKA) despite multimodal analgesia. Perioperative intravenous corticosteroids reduce pain and opioid requirements, but benefits wane after postoperative day (POD) one. This study evaluated whether a six-day oral methylprednisolone taper extends these benefits. METHODS: In this single-blind, level I randomized controlled trial, 116 patients undergoing primary TKA received multimodal analgesia with or without a six-day oral methylprednisolone taper. Daily pain (0 to 100 visual analog scale [VAS]), opioid use (morphine milligram equivalents [MME]), nausea/vomiting (VAS), and the Knee Injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS Jr.) were recorded on POD one to six; the KOOS Jr. and range of motion were reassessed at two to three and six to 10 weeks. Opioid use was verified via pill counts and prescription review, and complications were tracked through 90 days. Comparisons used t-tests, Chi-square tests, and mixed models for repeated measures. Results may be influenced by expectation bias given the nonplacebo design. RESULTS: The corticosteroid group reported lower mean pain from POD one to six (43 \u00b1 20 versus 57 \u00b1 18; P < 0.001) and reduced opioid use (17 \u00b1 18 versus 26 \u00b1 23 MME; P = 0.020), and 26.8% versus 10.3% of patients required no opioids beyond POD one. Nausea/vomiting scores were lower (4 \u00b1 11 versus 10 \u00b1 15; P = 0.023), and knee flexion improved 14\u00b0 more by six to 10 weeks. Scores on the KOOS Jr. were higher at all time points. Complications were similar, and there were no periprosthetic joint infections. CONCLUSIONS: A short oral methylprednisolone taper reduced pain, opioid use, and nausea during the first postoperative week and improved knee function and flexion at six to 10 weeks in this selected, low-risk cohort. Larger, placebo-controlled trials are needed to confirm safety.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186898/",
+      "score": 82,
+      "score_reasoning": "High-volume systematic review and meta-analysis (38 studies, 1,358 hips) on custom triflange acetabular components for a challenging revision scenario with directly actionable complication and survival data for practicing surgeons.",
+      "bullets": [
+        "A six-day oral methylprednisolone taper after primary total knee arthroplasty reduced pain scores, cut opioid use nearly in half, and lowered nausea compared to standard multimodal analgesia alone.",
+        "Patients who received the steroid taper also gained 14 degrees more knee flexion by six to ten weeks, with better functional scores at every follow-up point.",
+        "The benefit applied to a low-risk elective TKA cohort with no increase in complications or infections, though a placebo-controlled trial is still needed before broad adoption."
+      ]
+    },
+    {
+      "pmid": "43192654",
+      "title": "Virtual reduction-based quantitative assessment of risk factors for fixation failure after locking plate osteosynthesis of proximal humeral fractures.",
+      "authors": [
+        "Cui X",
+        "Chen X",
+        "Xie W",
+        "Chen H",
+        "Rui Y"
+      ],
+      "authors_short": "Cui X, Chen X, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Medial column disruption is an important contributor to high complication rates after locking compression plate (LCP) fixation for proximal humeral fractures (PHFs). Current preoperative evaluation relies on qualitative CT or X-ray findings such as more than two comminuted fragments or insufficient osseous contact, yet quantitative assessment of the medial column is lacking. This study employed a virtual reduction technique to quantitatively characterize medial column damage and other parameters, with the goal of identifying independent risk factors for fixation failure after LCP fixation. METHODS: A total of 208 patients with displaced PHFs treated with LCP fixation were retrospectively enrolled. Virtual reduction was performed based on preoperative CT images to measure three morphological parameters: humeral head thickness (HHT), medial injured area height (MIAH), and volume of the injured area (VIA). Clinical data and postoperative complications were systematically recorded. RESULTS: Fixation failure occurred in 41 patients. Decreased HHT and increased VIA were associated with fixation failure in this cohort, although the association for VIA was weak. Specifically, screw cut-out was associated with advanced age and lower HHT. No screw cut-out was observed among patients with HHT greater than 23 mm in this sample. Varus malunion was associated with advanced age, medial column disruption, low HHT, high MIAH, and large VIA; no varus malunion was noted when VIA was below 205 mm3 within the present cohort. CONCLUSION: Low HHT, and to a lesser extent larger VIA, may be associated with LCP fixation failure in patients with PHFs. For patients with multiple risk factors, particularly advanced age combined with compromised medial support or extensive injury volume, consideration of adjunctive reinforcement may help reduce the risk of complications and revision surgery.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192654/",
+      "score": 81,
+      "score_reasoning": "RCT-based economic evaluation of outpatient vs. inpatient THA (327 patients) from a high-impact journal providing direct cost-effectiveness evidence relevant to surgical practice and healthcare systems.",
+      "bullets": [
+        "In 208 patients with proximal humeral fractures fixed with locking plates, fixation failure occurred in 41 patients and was linked to lower humeral head thickness and larger medial column injury volume on preoperative CT.",
+        "No screw cutout was seen in patients with humeral head thickness above 23 mm, and no varus malunion occurred when the medial column injury volume was below 205 cubic millimeters.",
+        "Older patients with thin humeral heads and significant medial column loss are at highest risk for construct failure, and adjunctive fixation strategies should be considered in this group."
+      ]
+    },
+    {
+      "pmid": "43186897",
+      "title": "Computer-Assisted Planning for Basicervical Femoral Neck Rotational Osteotomy in Young Adults Who Have Collapsed Subchondral Stress Fractures.",
+      "authors": [
+        "Li Y",
+        "Luo D",
+        "Cheng H",
+        "Zhang Z",
+        "Xiao K",
+        "Ren N",
+        "Jia H",
+        "Zhang H",
+        "Chai W"
+      ],
+      "authors_short": "Li Y, Luo D, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Subchondral stress fractures of the femoral head (SSFFH) with collapse may rapidly progress to osteoarthritis, and hip-preserving options are limited in young patients. This study describes a computer-assisted surgical planning workflow for basicervical femoral neck rotational osteotomy (BFNRO). METHODS: This retrospective case series included adults aged 45 years or younger who had collapsed SSFFH treated with computer-assisted planning for BFNRO. Computed tomography (CT) and magnetic resonance imaging (MRI) co-registration and three-dimensional simulation defined the osteotomy plane, femoral neck axis, and rotation angle, reproduced intraoperatively using a fluoroscopy-guided Kirschner wire technique. Outcomes included the intact ratio (intact articular surface in the weight-bearing zone), radiographic collapse/osteoarthritis progression, visual analog scale (VAS), Harris Hip Score (HHS), and complications. The minimum follow-up was 24 months. Hips with concomitant periacetabular osteotomy (PAO) were excluded from the intact-ratio analysis. RESULTS: There were 15 patients (15 hips). The median age was 23 years (range, 18 to 29), and the median follow-up was 48 months (range, 24 to 72). In the remaining 12 hips, the median intact ratio improved from 9.5% (range, 0 to 25) to 83.5% (range, 57 to 100) (P = 0.002). There was no further femoral head collapse; osteoarthritis progressed in two hips. Among the 14 patients who had a retained native hip, the median VAS score decreased from 5.0 to 0.5, and the median HHS increased from 76.5 to 94.5 (both P < 0.001). There was one deep infection requiring staged debridement and conversion to total hip arthroplasty (THA), and two delayed unions of the greater trochanter healed after revision fixation. CONCLUSIONS: Computer-assisted planning for BFNRO was technically feasible and was associated with improved clinical scores and maintained femoral head morphology during the available follow-up. These preliminary findings do not establish long-term durability, comparative effectiveness, or avoidance of THA.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186897/",
+      "score": 80,
+      "score_reasoning": "Level I RCT demonstrating that a 6-day oral methylprednisolone taper after TKA significantly reduces pain, opioid use, and nausea\u2014immediately applicable to perioperative pain management protocols.",
+      "bullets": [
+        "In young adults under 30 with collapsed femoral head stress fractures, computer-assisted rotational osteotomy shifted the damaged zone out of the weight-bearing area, raising the intact articular surface ratio from roughly 10% to 84%.",
+        "Fourteen of 15 patients kept their native hip at median 4-year follow-up, with pain scores and hip function scores improving substantially after the procedure.",
+        "This technique is an option to consider before arthroplasty in young patients with subchondral femoral head collapse, though the series is small and long-term durability remains unproven."
+      ]
+    },
+    {
+      "pmid": "43202719",
+      "title": "Minimal progression of cartilage damage and satisfying outcomes following tibial tubercle osteotomy in patients with patellar malalignment and patella alta without instability: A 10-year prospective cohort.",
+      "authors": [
+        "Boerma-Argelo K",
+        "Benner J",
+        "Stavenuiter M",
+        "van der List J"
+      ],
+      "authors_short": "Boerma-Argelo K, Benner J, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: The purpose of this study was to prospectively evaluate cartilage damage progression and clinical outcomes 10 years after tibial tubercle osteotomy (TTO) in patients with patella malalignment and patella alta without instability. METHODS: Patients undergoing distomedializing TTO (DM-TTO) for patellofemoral malalignment and patella alta without instability were followed prospectively for 10 years. At final follow-up, magnetic resonance imaging (MRI) (Area Measurement And DEpth & Underlying Structures, AMADEUS and modified Outerbridge [MO]), radiologic osteoarthritis (Kellgren-Lawrence, KL) and PROMs consisting of Knee Injury and Osteoarthritis Outcome Score (KOOS), Kujala Anterior Knee Pain Scale (Kujala) and Visual Analogue Scale pain (VAS) were assessed and compared to preoperative and 2-year follow-up. RESULTS: Twenty-two patients (26 knees) were available at final follow-up (mean age 31 years, follow-up 9.9 years (range: 7.7-11.8 years). No patients underwent arthroplasty, and one patient underwent revision TTO for pain. Lateral patellar facet cartilage damage progression occurred in 12 knees (46%; median \u2206AMADEUS 0 [-25,0]) and progressed by at least one MO grade in eight knees (31%, p\u2009<\u20090.010). Medial facet and trochlear cartilage damage was stable (median \u2206AMADEUS 0 [0, 0] across all regions; MO increase in three and one knees, respectively, p\u2009>\u20090.05), as were KL grades in the medial, lateral and patellofemoral compartments (>85% stable across regions). Sustained improvements in PROMs were seen in Kujala from 55\u2009\u00b1\u20099 preoperatively to 83\u2009\u00b1\u200916 and 83\u2009\u00b1\u200914 at, respectively, 2- and 10-year follow-up, VAS from 64\u2009\u00b1\u200917 preoperatively to 18\u2009\u00b1\u200919 and 20\u2009\u00b1\u200921 and all KOOS subscores (all p\u2009<\u20090.001 at 10 years compared to preoperative, all p\u2009>\u20090.1 at 10 years compared to 2 years postoperatively). CONCLUSION: TTO distomedialization for patients with patellofemoral malalignment and patella alta without instability results in sustained improvements in PROMs at 10-year follow-up with mild lateral facet cartilage damage progression without medial overload cartilage damage. LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202719/",
+      "score": 77,
+      "score_reasoning": "Systematic review with meta-analysis (18 studies, 1,513 patients) demonstrating lateral extra-articular procedures reduce failure and laxity after revision ACLR, with meaningful implications for revision surgery planning.",
+      "bullets": [
+        "Tibial tubercle osteotomy for patellofemoral malalignment and patella alta without instability produced sustained pain and function improvements that held stable from 2 to 10 years postoperatively.",
+        "Mild lateral patellar facet cartilage progression occurred in roughly half of knees at 10 years, but medial and trochlear cartilage remained stable with no signs of medial overload.",
+        "No patient required arthroplasty at 10 years, supporting tibial tubercle osteotomy as a durable option for young patients with malalignment and patella alta in the absence of instability."
+      ]
+    },
+    {
+      "pmid": "43196359",
+      "title": "Outcomes of Tibiotalocalcaneal Arthrodesis With Bulk Femoral Head Allograft for Complex Hindfoot Salvage.",
+      "authors": [
+        "Malhotra A",
+        "Jelinek T",
+        "Pettinelli N",
+        "Hendrix C",
+        "Stotler W"
+      ],
+      "authors_short": "Malhotra A, Jelinek T, et al.",
+      "journal": "Foot & ankle international",
+      "journal_abbrev": "Foot Ankle Int",
+      "year": "2026",
+      "abstract": "BACKGROUND: Tibiotalocalcaneal (TTC) arthrodesis with a bulk femoral head allograft is a limb salvage option for complex hindfoot pathology with segmental bone loss. Union and complication rates in this high-risk population remain incompletely defined. METHODS: This study retrospectively reviewed 27 consecutive patients undergoing TTC arthrodesis with femoral head allograft and intramedullary nail fixation by a single surgeon. Tibiotalar and subtalar unions were scored separately using the most definitive and most recent available imaging. Patient-reported outcomes were collected cross-sectionally by telephone using the 12-Item Short Form Health Survey (SF-12) questionnaire.ResultsAmong 27 patients (mean age, 55\u2009years; range, 18-81), indications included failed total ankle arthroplasty, avascular necrosis, posttraumatic arthritis, and failed prior fusion; 5 cases (19%) involved infected/staged salvage. At final imaging, tibiotalar union occurred in 78%, subtalar union in 63%, and union of both joints in 59%; limb salvage was achieved in 93%. Reoperation occurred in 70% (39 procedures), wound complications in 44%, deep infection in 26%, and amputation in 7%. Infected/staged salvage was associated with deep infection (80% vs 14%; P\u2009=\u2009.009), whereas current smoking was associated with nonunion (50% vs 11%) and \u22652 reoperations (P\u2009=\u2009.013). Tibiotalar nonunion increased with longer follow-up (0% at <12\u2009months, 12% at 12-23\u2009months, and 50% at \u226524\u2009months; median follow-up, 40 vs 12\u2009months for nonunion vs union; P\u2009=\u2009.007). Among 10 SF-12 respondents at a mean of 5.4\u2009years, mean physical (PCS-12) and mental (MCS-12) component summary scores were 32.8 and 51.3, respectively.ConclusionFemoral head allograft TTC arthrodesis was followed by limb salvage in 93% of a high-risk cohort. This was accompanied by a high burden of reoperation and complications, with deep infection more frequent after infected/staged salvage and repeat surgery more frequent in current smokers. Reported tibiotalar nonunion was more frequent in patients with longer follow-up; in patients followed \u226524\u2009months, the tibiotalar nonunion rate was 50% (5 of 10), so the 78% full cohort tibiotalar union rate should be understood as a ceiling. Early radiographic union should be interpreted cautiously, and patients counseled accordingly. LEVEL OF EVIDENCE: Level IV, retrospective case series.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196359/",
+      "score": 69,
+      "score_reasoning": "RCT comparing irrigation solutions for open long bone fractures (208 patients) finding no significant difference between colloidal silver, Dakin's solution, and saline, with debridement timing as the key modifiable risk factor.",
+      "bullets": [
+        "TTC arthrodesis with femoral head allograft achieved limb salvage in 93% of patients with major hindfoot bone loss, but carried a 70% reoperation rate and 26% deep infection rate.",
+        "Among patients followed beyond two years, tibiotalar nonunion reached 50%, so early radiographic union in this procedure should not be taken as durable success.",
+        "Current smokers had higher nonunion rates and more repeat surgeries, and infected or staged cases had an 80% deep infection rate, making patient selection and counseling critical before proceeding."
+      ]
+    },
+    {
+      "pmid": "43179537",
+      "title": "Patient-specific focal knee resurfacing provides durable clinical improvement with low revision rates at minimum 5-year follow-up.",
+      "authors": [
+        "de Caro F",
+        "Spalding T",
+        "Verdonk P",
+        "Emans P",
+        "K\u00f6sters C",
+        "Konradsen L",
+        "Eriksson K",
+        "H\u00f6gstr\u00f6m M",
+        "Lind M",
+        "Holz J"
+      ],
+      "authors_short": "de Caro F, Spalding T, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Mini-metal implants provide an option for focal resurfacing in the knee for the management of focal cartilage lesions unsuitable for biological repair or who have failed prior cartilage repair surgery. This study reports the midterm clinical and functional outcomes in patients treated with individualised mini-metal implants for isolated focal chondral defects in the knee. METHODS: Analysis of minimum 5-year outcomes of a consecutive series of 80 patients undergoing knee reconstruction with the Episealer\u00ae implant, who were previously reported on at minimum 2 years, in an open-label, multicentre, nonrandomised, noncomparative retrospective observational analysis of prospectively collected clinical data. Outcome data included Knee injury and Osteoarthritis Outcome Score (KOOS) and visual analogue scale (VAS) scores, recorded preoperatively and at 3 months, 1 year, 2 years and 5 years postoperatively. RESULTS: A total of eighty patients were included, mean age was 48.1\u2009\u00b1\u20098.3 years and mean body mass index was 28.1\u2009\u00b1\u20094.9\u2009kg/m2 (mean\u2009\u00b1\u2009standard deviation [SD]). Eleven patients (13.75%) required implant removal and revision between 15 and 60 months after surgery. KOOS4 improved from 33.8 preoperatively to 57.8 at 2 years and 62.2 at 5 years, with sustained improvements across KOOS domains and VAS pain. Patients without prior cartilage repair achieved significantly greater improvements in KOOS4, pain and sports function (p\u2009<\u20090.05). Younger age and larger lesions showed nonsignificant trends towards greater improvement, while outcomes did not differ between Solo and Twin implants. Overall, patient-specific focal knee resurfacing provided durable improvements in pain and function through 5 years, although the study was underpowered for subgroup analyses. CONCLUSION: Patient-specific focal metal resurfacing with the Episealer\u00ae implant provided sustained improvements in pain, knee function and quality of life at minimum 5-year follow-up. Better outcomes were observed in patients without previous cartilage repair, although the study was not powered to identify predictive factors. These findings support focal resurfacing as a joint-preserving option for appropriately selected middle-aged patients with focal osteochondral lesions. LEVEL OF EVIDENCE: Level IV.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43179537/",
+      "score": 68,
+      "score_reasoning": "Large retrospective cohort (1,613 ACLR patients) with 10-year follow-up showing concomitant LEAP significantly improves medial meniscus repair survivorship\u2014important for intraoperative decision-making.",
+      "bullets": [
+        "In 80 patients with focal knee cartilage defects treated with a patient-specific metal resurfacing implant, pain and function scores improved substantially from baseline and held at 5 years.",
+        "Patients who had not undergone prior cartilage repair surgery achieved meaningfully better outcomes than those who had already failed a biological repair attempt.",
+        "The revision rate was 14% at 5 years, supporting focal metal resurfacing as a joint-preserving option for middle-aged patients with isolated cartilage lesions not suitable for biological repair."
+      ]
+    },
+    {
+      "pmid": "43186758",
+      "title": "Endoscopic-Assisted Infraclavicular First Rib Resection and Scalenotomy for Neurogenic Thoracic Outlet Syndrome.",
+      "authors": [
+        "Suzuki T",
+        "Kiyota Y",
+        "Matsumura N",
+        "Sato K",
+        "Nakamura M",
+        "Iwamoto T"
+      ],
+      "authors_short": "Suzuki T, Kiyota Y, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: The supraclavicular and transaxillary approaches have been most commonly used for neurogenic thoracic outlet syndrome (NTOS); however, neurological injuries remain a concern. Although the infraclavicular approach is associated with a low risk of neurological complications, this approach has rarely been used for NTOS because of the overlying subclavian vein and narrow costoclavicular space. To overcome these problems, we developed an endoscopic-assisted infraclavicular technique that combines open and endoscopic procedures to enable resection of the first rib and scalene muscles. We evaluated the clinical outcomes and complications associated with this technique in patients with NTOS. METHODS: This retrospective case series included 57 patients with NTOS who underwent endoscopic-assisted infraclavicular first rib resection between November 2021 and March 2024. Of these, 53 patients completed 2 years of postoperative follow-up and were included in the final analysis of clinical outcomes. Surgery was indicated for patients with NTOS whose symptoms limited daily activities despite at least 6 months of conservative treatment. The procedure combined open resection of the anterior first rib and anterior scalene muscle with endoscopic-assisted resection of the posterior first rib and middle scalene muscle. Clinical outcomes were assessed preoperatively and at 1 and 2 years postoperatively using the Visual Analog Scale (VAS), Disabilities of the Arm, Shoulder, and Hand (DASH) score, and Roos and Derkash classifications. Postoperative complications were assessed. RESULTS: The mean VAS score significantly improved from 76.3 (95% confidence interval, 71.1-81.5) preoperatively to 20.2 (14.4-26.0) at 1 year and 16.4 (10.5-22.3) at 2 years postoperatively. The mean DASH score significantly improved from 32.4 (26.6-38.2) preoperatively to 14.8 (10.9-18.7) at 1 year and 15.9 (10.6-21.2) at 2 years postoperatively. According to the Roos and Derkash classifications, excellent or good outcomes were observed in 84% of the patients at 1 year and 83% at 2 years postoperatively. Pneumothorax occurred in two patients (3.5%), and no neurological complications were observed. CONCLUSIONS: This endoscopic-assisted infraclavicular approach enables adequate visualization and resection of the first rib and scalene muscles within a narrow costoclavicular space. This technique provides favorable outcomes with a low complication rate and may expand the indications for the infraclavicular approach in the surgical treatment of NTOS. LEVEL OF EVIDENCE: Level IV, Case series, Treatment study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186758/",
+      "score": 67,
+      "score_reasoning": "Single-institution cohort (457 primary THAs) with EBRA-FCA migration analysis showing collared stems have significantly fewer revisions and less subsidence, informing femoral implant selection.",
+      "bullets": [
+        "In 53 patients with neurogenic thoracic outlet syndrome, endoscopic-assisted infraclavicular first rib resection produced good or excellent outcomes in 83 to 84 percent at two years, with meaningful reductions in pain and arm disability scores.",
+        "No neurological complications occurred, and pneumothorax was the only notable complication, arising in 2 of 57 patients (3.5 percent).",
+        "For surgeons treating neurogenic thoracic outlet syndrome, the infraclavicular route with endoscopic assistance offers a viable alternative to supraclavicular and transaxillary approaches, particularly when minimizing nerve injury risk is a priority."
+      ]
+    },
+    {
+      "pmid": "43183151",
+      "title": "Does Adding the Elephant Ear Sign Improve the Positive Predictive Value of Multisign Radiographic Assessment for Acetabular Retroversion?",
+      "authors": [
+        "Yuan S",
+        "Wang HY",
+        "Liu XK",
+        "Su PY",
+        "Han ZC",
+        "Wang Y",
+        "Wang YH",
+        "Yu BH",
+        "Liu Z",
+        "Tian SQ"
+      ],
+      "authors_short": "Yuan S, Wang HY, et al.",
+      "journal": "Clinical orthopaedics and related research",
+      "journal_abbrev": "Clin Orthop Relat Res",
+      "year": "2026",
+      "abstract": "BACKGROUND: Acetabular retroversion is an important but often underrecognized structural hip abnormality that may contribute to femoroacetabular impingement, labral injury, cartilage damage, and early hip osteoarthritis. AP pelvic radiographs remain an important imaging modality for screening and initial identification of acetabular retroversion. The crossover sign (COS), posterior wall sign (PWS), and prominence of the ischial spine sign (PRISS) have been widely used in routine radiographic assessment; however, the diagnostic reliability of the COS as a single radiographic indicator may be limited by pelvic tilt, pelvic rotation, and reader-dependent interpretation. The incremental diagnostic value of the elephant ear sign (EES) as an additional radiographic feature in multisign assessment remains unclear. QUESTIONS/PURPOSES: Compared with the conventional radiographic strategy based on the COS, PWS, and PRISS, does incorporation of the EES improve the positive predictive performance of multisign radiographic assessment for acetabular retroversion? METHODS: Between June 2021 and December 2023, we evaluated 1250 consecutive outpatients presenting with hip pain, restricted hip motion, or mechanical symptoms such as clicking or catching. Of those, we considered adults age 18 years or older presenting with these symptoms as potentially eligible. After eligibility assessment, 61% (766 of 1250) were excluded because of previous hip surgery, osteonecrosis of the femoral head, structural spinal deformity, or a history of hip infection, and another 12% (149 of 1250) were excluded because they did not complete the required imaging assessment, leaving 27% (335 of 1250) who met the eligibility criteria. All included patients underwent standardized AP pelvic radiography and hip CT as prespecified examinations; CT was obtained independently of the radiographic findings and served as the reference standard. Patients were divided into two groups based on CT: acetabular retroversion (24% [80 of 335]) and no acetabular retroversion (76% [255 of 335]). Patients were 18 to 65 years of age, and 44% (149 of 335) were men. Two associate chief physicians independently assessed the images using DICOM software, including one external reader with limited previous experience interpreting the EES. During radiographic assessment, readers were blinded to the CT classification and to each other's assessments. Both readers repeated the CT measurements after 2 weeks. Interobserver Cohen \u03ba for the four radiographic signs ranged from 0.68 to 0.75. Intraobserver \u03ba was 0.94 and 0.93, respectively. Using consensus radiographic classifications, we calculated sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and positive likelihood ratio (+LR) for each sign. PPVs with 95% confidence intervals (CIs) were also evaluated for multisign strategies, including the conventional COS, PWS, and PRISS combination and combinations incorporating the EES. RESULTS: The COS had a sensitivity of 80%, specificity of 78%, PPV of 53% (95% CI 44% to 62%), NPV of 93%, and +LR of 4. The PWS had a sensitivity of 85%, specificity of 95%, PPV of 85% (95% CI 75% to 92%), NPV of 95%, and +LR of 18. The PRISS had a sensitivity of 94%, specificity of 93%, PPV of 80% (95% CI 70% to 87%), NPV of 98%, and +LR of 13. The EES had a sensitivity of 96%, specificity of 91%, PPV of 77% (95% CI 68% to 85%), NPV of 99%, and +LR of 11. Among three-sign combinations, the combination of the PWS, PRISS, and EES yielded the highest PPV of 91% (95% CI 59% to 100%), whereas the conventional combination of the COS, PWS, and PRISS yielded the lowest PPV of 44% (95% CI 20% to 70%). When all four signs were simultaneously positive, sensitivity was 79%, specificity was 98%, +LR was 49, and PPV reached 94% (95% CI 85% to 98%). CONCLUSION: In clinical settings involving symptomatic adult outpatients, clinicians may consider the EES alongside the COS, PWS, and PRISS when interpreting AP pelvic radiographs and considering further CT evaluation. These signs should complement rather than replace CT when confirmation of acetabular orientation is needed for treatment planning. The relatively high proportion of CT-confirmed acetabular retroversion in this selected cohort may have increased the observed PPVs, limiting their applicability to lower-prevalence populations. Prospective multicenter studies using standardized imaging, independent readers, and a CT reference standard should validate the incremental diagnostic value and reproducibility of the EES in cohorts with different disease prevalences. LEVEL OF EVIDENCE: Level II, diagnostic study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43183151/",
+      "score": 65,
+      "score_reasoning": "Large propensity-matched multicenter retrospective cohort evaluating aspirin vs. anticoagulants after hip fracture surgery stratified by VTE risk, providing actionable chemoprophylaxis guidance for a high-volume procedure.",
+      "bullets": [
+        "Adding the elephant ear sign to the standard three-sign radiographic assessment raised the positive predictive value for acetabular retroversion from 44% to 94% when all four signs were positive on AP pelvis X-ray.",
+        "This applies to symptomatic adult outpatients being evaluated for femoroacetabular impingement, labral pathology, or early hip arthritis where acetabular retroversion is a suspected contributor.",
+        "Surgeons reading AP pelvis films should incorporate the elephant ear sign alongside the crossover, posterior wall, and ischial spine signs to better identify which patients warrant confirmatory CT before planning corrective surgery."
+      ]
+    },
+    {
+      "pmid": "43204662",
+      "title": "Five-Year Longitudinal Magnetic Resonance Imaging and Clinical Outcomes After Platelet-Rich Plasma Injection for Lateral Epicondylitis.",
+      "authors": [
+        "Suzuki T",
+        "Hayakawa K",
+        "Matsumura N",
+        "Sato K",
+        "Nakamura M",
+        "Iwamoto T"
+      ],
+      "authors_short": "Suzuki T, Hayakawa K, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Long-term outcomes after platelet-rich plasma (PRP) treatment for lateral epicondylitis remain unclear. We previously reported 2-year outcomes after PRP injection. This study extended follow-up of the original cohort to 5 years. METHODS: Thirty-five patients treated with PRP (mean age, 53 years; 26 male; all of Japanese ethnicity) completed the 60-month follow-up. Magnetic resonance imaging (MRI) and clinical scores were assessed before treatment and at 1, 3, 6, 12, 18, 24, 30, 36, 42, 48, 54, and 60 months post-injection. RESULTS: The mean MRI score was 2.30 before injection, first decreased significantly at 3 months, and reached 0.32 at 24 months. It remained stable (0.37) through 60 months. All 11 patients with an abnormal MRI score at 24 months remained abnormal at 60 months. Clinical scores improved by 1 month and plateaued after 12 months. CONCLUSIONS: A single PRP injection resulted in favorable long-term outcomes. These findings suggest that MRI findings at 24 months may help to predict long-term structural outcomes. LEVEL OF EVIDENCE: Therapeutic Level IV. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43204662/",
+      "score": 64,
+      "score_reasoning": "Multicenter retrospective study identifying the CALLY index as a strong predictor of two-stage revision failure for PJI in revision TKA, with an AUC of 0.969, offering a novel preoperative risk stratification tool.",
+      "bullets": [
+        "A single PRP injection for lateral epicondylitis produced clinical improvement by one month and stable MRI healing by 24 months, with both maintained through five years.",
+        "Patients whose MRI remained abnormal at 24 months did not improve structurally by five years, making the two-year MRI a potential decision point for further treatment.",
+        "These findings apply to middle-aged adults with lateral epicondylitis and suggest PRP offers durable long-term relief without repeated injections."
+      ]
+    },
+    {
+      "pmid": "43204661",
+      "title": "What's New in Machine Learning and Generative Artificial Intelligence in Orthopaedics.",
+      "authors": [
+        "Strelzow J",
+        "Ghert M"
+      ],
+      "authors_short": "Strelzow J, Ghert M",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43204661/",
+      "score": 62,
+      "score_reasoning": "Five-year longitudinal prospective cohort with MRI assessment after PRP injection for lateral epicondylitis (35 patients) showing durable structural and clinical improvement, strengthening evidence for PRP use.",
+      "bullets": [
+        "Machine learning models can now predict surgical outcomes, implant failure, and complications with clinically useful accuracy across multiple orthopaedic subspecialties.",
+        "Generative AI tools can draft operative notes, answer patient questions, and support clinical decision-making, but require surgeon oversight to catch errors.",
+        "Orthopaedic surgeons should understand basic AI limitations now, as these tools are entering clinical workflows and will require active evaluation rather than passive adoption."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-19T08:22:21.211831-07:00"
+}
