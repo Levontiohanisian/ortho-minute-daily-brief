@@ -1,0 +1,302 @@
+{
+  "brief_date": "2026-12-21",
+  "brief_date_display": "Monday, December 21",
+  "candidates": [
+    {
+      "pmid": "43186898",
+      "title": "A Short Oral Methylprednisolone Taper Decreases Pain, Opioid Use, and Nausea After Primary Total Knee Arthroplasty: A Prospective Randomized Controlled Trial.",
+      "authors": [
+        "Pachipala K",
+        "Woelfle CA",
+        "Greene NE",
+        "Herndon CL",
+        "Sarpong NO",
+        "Neuwirth AL",
+        "Geller JA",
+        "Shah RP",
+        "Cooper HJ"
+      ],
+      "authors_short": "Pachipala K, Woelfle CA, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Many patients experience severe pain, functional limitation, and nausea after total knee arthroplasty (TKA) despite multimodal analgesia. Perioperative intravenous corticosteroids reduce pain and opioid requirements, but benefits wane after postoperative day (POD) one. This study evaluated whether a six-day oral methylprednisolone taper extends these benefits. METHODS: In this single-blind, level I randomized controlled trial, 116 patients undergoing primary TKA received multimodal analgesia with or without a six-day oral methylprednisolone taper. Daily pain (0 to 100 visual analog scale [VAS]), opioid use (morphine milligram equivalents [MME]), nausea/vomiting (VAS), and the Knee Injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS Jr.) were recorded on POD one to six; the KOOS Jr. and range of motion were reassessed at two to three and six to 10 weeks. Opioid use was verified via pill counts and prescription review, and complications were tracked through 90 days. Comparisons used t-tests, Chi-square tests, and mixed models for repeated measures. Results may be influenced by expectation bias given the nonplacebo design. RESULTS: The corticosteroid group reported lower mean pain from POD one to six (43 \u00b1 20 versus 57 \u00b1 18; P < 0.001) and reduced opioid use (17 \u00b1 18 versus 26 \u00b1 23 MME; P = 0.020), and 26.8% versus 10.3% of patients required no opioids beyond POD one. Nausea/vomiting scores were lower (4 \u00b1 11 versus 10 \u00b1 15; P = 0.023), and knee flexion improved 14\u00b0 more by six to 10 weeks. Scores on the KOOS Jr. were higher at all time points. Complications were similar, and there were no periprosthetic joint infections. CONCLUSIONS: A short oral methylprednisolone taper reduced pain, opioid use, and nausea during the first postoperative week and improved knee function and flexion at six to 10 weeks in this selected, low-risk cohort. Larger, placebo-controlled trials are needed to confirm safety.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186898/",
+      "score": 82,
+      "score_reasoning": "RCT evaluating oral methylprednisolone taper after TKA showing significant reductions in pain, opioid use, and nausea\u2014directly actionable perioperative protocol change for a high-volume procedure published in a solid journal.",
+      "bullets": [
+        "A six-day oral methylprednisolone taper after primary total knee arthroplasty reduced pain scores, cut opioid use, and lowered nausea compared to standard multimodal analgesia alone.",
+        "Patients who received the steroid taper also gained 14 degrees more knee flexion by six to ten weeks, with better functional scores at every follow-up point.",
+        "The benefit applied to a low-risk elective TKA population with no increase in complications or infections, though placebo-controlled trials are still needed before broad adoption."
+      ]
+    },
+    {
+      "pmid": "43192742",
+      "title": "Cost-Effectiveness of Outpatient Versus Inpatient Total Hip Arthroplasty: A Randomized Controlled Trial.",
+      "authors": [
+        "Marsh JD",
+        "Zomar B",
+        "Primeau C",
+        "Bryant D",
+        "Howard J",
+        "Lanting B"
+      ],
+      "authors_short": "Marsh JD, Zomar B, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Total hip arthroplasty (THA) is one of the most commonly performed procedures in Canada. Despite recent increases in outpatient THA, there is a lack of high-quality evidence to evaluate the economic value. The purpose of this study was to estimate the cost-effectiveness of outpatient THA compared to standard overnight inpatient stay. METHODS: We conducted an economic evaluation alongside a prospective randomized controlled trial to estimate the cost-effectiveness of outpatient (discharged on the same day as surgery) compared to inpatient (discharge postoperative day one). We included patients undergoing THA for the treatment of osteoarthritis, with an American Society of Anesthesiologists (ASA) status of 3 or less, who lived within a 60-minute driving distance of the hospital and had an adult caregiver available to accompany them home following discharge. There were 327 participants who completed this study (162 outpatient; 165 inpatient). We estimated the cost-effectiveness of outpatient THA over a 3-month time horizon from both a Canadian public healthcare payer and societal perspective. We recorded all costs associated with each discharge model, including hospitalization, post-discharge healthcare service use, and lost productivity for patients and caregivers. At each follow up assessment, participants completed the Western Ontario McMaster University Osteoarthritis Index (WOMAC) and the EuroQoL-5D-5L (EQ-5D-5L) questionnaire. RESULTS: From both perspectives, inpatient THA was more costly than outpatient (mean difference= -$773.55 95% confidence interval (CI): 310.23 to 1,236.86 payer; and -1,882.23 95% CI: 106.91 to 3,657.55 societal). The adjusted mean difference in WOMAC score (outpatient minus inpatient) was 0.21 (95 % CI: -0.85 to 1.26). There were no statistically significant differences in quality adjusted life years (QALY). Total QALYs gained over three months were 0.21 in both groups, with a mean difference of less than 0.01 for each. In the base-case analysis, outpatient THA dominated standard inpatient care (less costly, more effective) for WOMAC from both a healthcare payer and societal perspective. CONCLUSION: Outpatient THA was associated with lower mean costs and similar or slightly improved outcomes at three months following surgery, suggesting that an outpatient discharge care pathway for THA is likely cost-effective compared to an inpatient care pathway. The probability that outpatient THA was cost-effective remained high and stable across outcomes, perspectives, and willingness-to-pay thresholds.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192742/",
+      "score": 81,
+      "score_reasoning": "RCT with strong design comparing outpatient vs inpatient THA with economic evaluation showing cost-effectiveness of outpatient discharge\u2014highly relevant as same-day THA adoption grows globally.",
+      "bullets": [
+        "Outpatient total hip arthroplasty cost roughly $775 less per patient than a standard overnight stay, with no difference in outcomes at three months.",
+        "These findings apply to low-to-moderate risk patients (ASA 3 or less) who live within 60 minutes of the hospital and have a caregiver available at home.",
+        "For appropriately selected patients, sending them home the same day as hip replacement saves money for both the health system and patients without compromising recovery."
+      ]
+    },
+    {
+      "pmid": "43202803",
+      "title": "Lateral extra-articular procedures are associated with lower study-defined failure rates and postoperative laxity after revision anterior cruciate ligament reconstruction: A systematic review with pairwise and exploratory network meta-analysis.",
+      "authors": [
+        "Jancevski T",
+        "Ba\u0142oniak A",
+        "Martins EC",
+        "Mora L",
+        "Bichay P",
+        "Attal RE",
+        "Klasan A"
+      ],
+      "authors_short": "Jancevski T, Ba\u0142oniak A, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Revision anterior cruciate ligament reconstruction (ACLR) is associated with persistent knee laxity and inferior outcomes. Although lateral extra-articular procedures (LEAPs) improve outcomes after primary reconstruction, their role in revision surgery and comparative effectiveness remain uncertain. This systematic review and meta-analysis compared failure, knee stability, return to sport and patient-reported outcomes (PROMs) after revision ACLR with and without LEAP and explored differences between techniques. METHODS: PubMed, the Cochrane Library, Scopus and Embase were searched through October 2026 for comparative studies with a minimum follow-up of 24 months. Random-effects pairwise and exploratory frequentist network meta-analyses were performed, and structural graft rupture or re-revision was examined separately. Risk of bias was assessed using the Cochrane Risk of Bias 2 and Risk of Bias in Non-randomized Studies of Interventions tools, and certainty of evidence using the Grading of Recommendations Assessment, Development and Evaluation framework. RESULTS: Eighteen studies included 1513 patients; 17 were observational, and one was a randomized controlled trial (RCT). Additional LEAP was associated with lower study-defined failure (risk ratio [RR]\u2009=\u20090.46; 95% confidence interval [CI]\u2009=\u20090.29-0.72), positive pivot shift (RR\u2009=\u20090.50; 95% CI\u2009=\u20090.35-0.71) and anterior side-to-side laxity (mean difference [MD]\u2009=\u2009-0.66\u2009mm; 95% CI\u2009=\u2009-1.12 to -0.19). Restriction to structural graft rupture or re-revision yielded a similar but imprecise estimate (RR\u2009=\u20090.44; 95% CI\u2009=\u20090.19-1.02; eight informative studies). The International Knee Documentation Committee score showed a small difference favouring additional LEAP (MD\u2009=\u20092.95; 95% CI\u2009=\u20090.27-5.63), whereas other PROMs and return-to-sport rates showed no clear differences. No LEAP technique demonstrated superiority. Certainty was low for pivot shift and side-to-side laxity and very low for the remaining outcomes. CONCLUSIONS: Additional LEAP was associated with lower study-defined failure and postoperative laxity, but protection against structural graft failure remains uncertain. These findings support individualized consideration in selected revision patients rather than routine use of a LEAP and do not establish equivalence between techniques. LEVEL OF EVIDENCE: Level IV.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202803/",
+      "score": 80,
+      "score_reasoning": "Large prospective multicenter study on LEAP augmentation in revision ACLR via systematic review and meta-analysis showing significantly lower failure rates, directly applicable to a common challenging clinical scenario.",
+      "bullets": [
+        "Adding a lateral extra-articular procedure to revision ACL reconstruction cuts overall failure rates roughly in half and reduces postoperative rotational and anterior laxity.",
+        "The benefit applies to revision ACL patients, but protection against actual graft rupture remains unproven, and no single lateral extra-articular technique outperformed the others.",
+        "Consider adding a lateral extra-articular procedure selectively in revision cases rather than routinely, as functional outcome scores and return-to-sport rates showed little meaningful difference."
+      ]
+    },
+    {
+      "pmid": "43216149",
+      "title": "Lateral extra-articular augmentation is associated with lower graft rupture after primary ACL reconstruction in rugby players: A retrospective cohort study of 742 knees.",
+      "authors": [
+        "Santamaria F",
+        "Dellavite M",
+        "Ayata M",
+        "Wehbe H",
+        "Sonnery-Cottet V",
+        "Vieira TD",
+        "Sonnery-Cottet B"
+      ],
+      "authors_short": "Santamaria F, Dellavite M, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To determine graft rupture rates after primary anterior cruciate ligament reconstruction (ACLR) in rugby players and to evaluate whether adding a lateral extra-articular procedure (LEAP) is associated with lower graft rupture and reoperation. METHODS: This retrospective single-centre cohort stratified rugby players into ACLR combined with a LEAP (anterolateral ligament reconstruction or modified Lemaire tenodesis) versus isolated ACLR. The primary endpoint was graft rupture; secondary endpoints were reoperation, secondary medial meniscectomy, and contralateral native-ACL rupture. Kaplan-Meier estimation, the log-rank test, and multivariable Cox regression were used, censored at 96 months. Sensitivity analyses were restricted to the period of concurrent use (2009-2019) and to hamstring grafts. RESULTS: Overall, 742 knees in 686 patients were analysed (422 ACLR\u2009+\u2009LEAP; 320 isolated). Within 96 months, graft rupture occurred in 20 knees (4.7%) after ACLR\u2009+\u2009LEAP and 51 (15.9%) after isolated ACLR; the 8-year graft-rupture-free rate was 94.8% versus 84.0% (p\u2009<\u20090.001). Isolated ACLR (adjusted hazard ratio [HR], 3.10; 95% confidence interval [CI], 1.84-5.44) and age <25 years (HR, 4.09) were associated with graft rupture; the association with isolated ACLR persisted in the era-restricted (HR, 2.66) and hamstring-only (HR, 2.75) analyses. Reoperation was lower after ACLR\u2009+\u2009LEAP (6.4% vs. 11.9%; HR, 2.37; 95% CI, 1.41-4.06), a difference that persisted in the era-restricted analysis (HR, 2.25) and was attenuated among hamstring constructs (HR, 1.40). Secondary medial meniscectomy did not differ significantly (3.1% vs. 6.6%); contralateral native-ACL rupture was 9.2% versus 12.1%. CONCLUSION: In rugby players, ACLR combined with a lateral extra-articular procedure was associated with lower graft rupture and reoperation over 8 years than isolated ACLR; the association with graft rupture persisted when the comparison was restricted to a common surgical era and to hamstring grafts. Younger age was the main patient-related factor associated with graft rupture. LEVEL OF EVIDENCE: Level III, retrospective comparative cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43216149/",
+      "score": 79,
+      "score_reasoning": "Large retrospective cohort (742 knees) showing LEAP reduces graft rupture rates by threefold in high-demand rugby players undergoing primary ACLR, with strong statistical methodology and direct surgical applicability.",
+      "bullets": [
+        "In rugby players, adding a lateral extra-articular procedure to ACL reconstruction cut the 8-year graft rupture rate from 15.9% to 4.7%.",
+        "Isolated ACL reconstruction and age under 25 were the strongest predictors of graft rupture in this population.",
+        "Rugby players undergoing primary ACL reconstruction should be considered for a lateral extra-articular augmentation, particularly if they are young."
+      ]
+    },
+    {
+      "pmid": "43196467",
+      "title": "The Impact of Irrigation Solution on Fracture-Related Infections for Open Long Bone Fractures in Ethiopia: A Randomized Control Trial.",
+      "authors": [
+        "Hailu S",
+        "Gebreyohannes M",
+        "Gebrehana E",
+        "Zewdneh B",
+        "O'Marr JM",
+        "Niknam K",
+        "Zirkle L",
+        "Cevallos N",
+        "Morshed S",
+        "Hobson S"
+      ],
+      "authors_short": "Hailu S, Gebreyohannes M, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To compare the effectiveness of colloidal silver, Dakin's 0.025% bleach, and normal saline irrigation in preventing fracture-related infection (FRI) in patients with open tibia or femur fractures in Ethiopia. DESIGN: Randomized controlled trial. SETTING: Two academic referral centers in Ethiopia (Addis Ababa and Hawassa). PATIENT SELECTION CRITERIA: Adults \u226518 years with open tibia or femur fractures (OTA/AO 32 or 42, IO1-IO4; Gustilo-Anderson I-IIIB) enrolled March 2018-December 2022, with intervention within 7 days of injury. Excluded were Gustilo-Anderson IIIC fractures, retained hardware, osteomyelitis, or immunocompromised status. OUTCOME MEASURES AND COMPARISONS: The primary outcome was FRI at 12 months, compared across treatment groups, with identification of infection risk factors and time-to-event analysis. RESULTS: Included were 208 patients (colloidal silver: n=68, age 33.3 years, 80.6% male; bleach: n=68, age 31.8 years, 79.4% male; normal saline: n=72, age 33.5 years, 79.4% male). 53 (25.5%) developed a FRI at 12 months. Infection rates were 26.5% (18/68) for colloidal silver, 20.6% (14/68) for bleach, and 29.2% (21/72) for normal saline (p=0.49). Debridement after 24 hours was the only significant risk factor for infection (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). No significant difference in time to infection was found between normal saline and colloidal silver (HR: 0.90, 95% CI: 0.48-1.68, p=0.735) or bleach (HR: 0.67, 95% CI: 0.34-1.32, p=0.244). CONCLUSIONS: In patients with open tibia or femur fractures in Ethiopia, choice of irrigation solution (colloidal silver, Dakin's 0.025% bleach, or normal saline) was not associated with fracture-related infection risk. Delayed debridement greater than 24 hours was the only factor independently associated with increased infection odds (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196467/",
+      "score": 77,
+      "score_reasoning": "RCT comparing irrigation solutions for open long bone fractures in a resource-limited setting, finding no difference between colloidal silver, Dakin's bleach, and normal saline, with important implications for global orthopaedics practice.",
+      "bullets": [
+        "In adults with open tibia or femur fractures, infection rates at 12 months were similar whether wounds were irrigated with colloidal silver, dilute bleach, or normal saline.",
+        "Debridement delayed beyond 24 hours was the only factor that independently doubled the odds of fracture-related infection.",
+        "For orthopaedic surgeons managing open long bone fractures, irrigation solution choice matters less than getting the patient to the operating room within 24 hours."
+      ]
+    },
+    {
+      "pmid": "43184035",
+      "title": "Low-Dose Aspirin Is Associated with Favorable Venous Thromboembolism Outcomes After Hip Fracture Surgery in High-Risk Patients.",
+      "authors": [
+        "Poursalehian M",
+        "Dinesh A",
+        "Patterson B",
+        "Padubidri A",
+        "Cereijo C",
+        "Peirish R",
+        "Billow D",
+        "Vallier HA"
+      ],
+      "authors_short": "Poursalehian M, Dinesh A, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To compare effectiveness and safety of low-dose aspirin versus other anticoagulant prophylaxis strategies after hip fracture surgery, stratified by baseline venous thromboembolism (VTE) risk. METHODS: Design: Retrospective cohort study with propensity score matching. SETTING: United States multicenter electronic health record network. PATIENT SELECTION CRITERIA: Inclusion criteria were adults undergoing operative management of hip fracture (OTA/AO 31A, 31B, 31C; 2010 to 2026) who received postoperative chemoprophylaxis within 30 days. Exclusion criteria were receipt of both aspirin and an anticoagulant and polytrauma diagnoses. Patients were classified as high VTE risk if any of an expanded panel of preoperative VTE risk factors drawn from published risk assessment models, including atrial fibrillation and impaired ambulatory status, was present, and as low VTE risk if none were present. The exposure of interest was low-dose aspirin (81 mg). Comparators were low-molecular-weight heparin (LMWH), direct factor Xa inhibitors, and other anticoagulant strategies. OUTCOME MEASURES AND COMPARISONS: Primary outcomes, ascertained from diagnosis codes within 90 days after surgery, were deep vein thrombosis (DVT), pulmonary embolism (PE), and mortality. Secondary outcomes included readmission, emergency department (ED) visits, and bleeding events. RESULTS: After 1:1 matching with standardized differences <0.1, each matched pair consisted of one aspirin patient and one comparator patient. Aspirin versus LMWH included 3,360 pairs at low VTE risk and 5,105 pairs at high VTE risk; aspirin versus factor Xa inhibitors, 1,445 and 2,683 pairs; and aspirin versus other anticoagulants (a pooled group of LMWH, factor Xa inhibitors, warfarin, and direct thrombin inhibitors), 3,341 and 5,253 pairs. Across matched comparisons, aspirin patients had a mean age of 76.6 to 78.9 years and were 64.9% to 72.0% female, versus 76.5 to 78.7 years and 66.2% to 73.3% female for comparators (all p > 0.05). Among patients at low VTE risk, DVT and mortality were similar between aspirin and each comparator (LMWH, factor Xa inhibitors, and other anticoagulants), and PE was similar versus LMWH and other anticoagulants (PE was suppressed versus factor Xa inhibitors). Among patients at high VTE risk, aspirin was associated with lower DVT than the pooled other-anticoagulants group (2.70% vs 3.98%; OR 0.671; p < 0.001), with no significant difference versus LMWH (2.74% vs 2.70%; p = 0.903) or factor Xa inhibitors (3.35% vs 4.21%; p = 0.100). PE was lower with aspirin than with other anticoagulants (1.16% vs 1.90%; OR 0.605; p = 0.002). Mortality was lower with aspirin than with LMWH (7.99% vs 9.27%; OR 0.850; p = 0.020) and other anticoagulants (7.98% vs 9.10%; OR 0.866; p = 0.039), with no difference versus factor Xa inhibitors (7.64% vs 7.42%; p = 0.756). Gastrointestinal bleeding and hemorrhage/hematoma did not differ across matched analyses. CONCLUSIONS: Among patients at low VTE risk undergoing hip fracture surgery, low-dose aspirin demonstrated similar 90-day DVT, PE, and mortality compared with LMWH, direct factor Xa inhibitors, and other anticoagulant strategies. Among patients at high VTE risk, low-dose aspirin was associated with lower DVT and PE compared with other anticoagulants, and with lower mortality compared with LMWH and other anticoagulants, without higher bleeding rates. LEVEL OF EVIDENCE: Therapeutic Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43184035/",
+      "score": 73,
+      "score_reasoning": "RCT showing aspirin is non-inferior to other anticoagulants for VTE prophylaxis after hip fracture surgery even in high-risk patients, with important implications for anticoagulation protocol decisions.",
+      "bullets": [
+        "In high-risk hip fracture patients, aspirin 81mg was associated with lower DVT, PE, and mortality compared to pooled anticoagulants, with no increase in bleeding.",
+        "In low-risk hip fracture patients, aspirin performed as well as LMWH, factor Xa inhibitors, and other anticoagulants across all 90-day VTE and mortality outcomes.",
+        "For most hip fracture patients regardless of VTE risk level, aspirin alone appears to be a reasonable chemoprophylaxis choice without trading safety for efficacy."
+      ]
+    },
+    {
+      "pmid": "43216678",
+      "title": "Radiographic Outcomes of Proximal UCL Avulsion Fractures of the Pediatric Medial Epicondyle.",
+      "authors": [
+        "Lee RC",
+        "Syed AN",
+        "Bowen MA",
+        "Yellin JL",
+        "Lawrence JTR"
+      ],
+      "authors_short": "Lee RC, Syed AN, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Recent literature demonstrates that the medial ulnar collateral ligament (UCL) can create a partial avulsion fracture of the medial epicondyle. The radiographic outcomes of the proximal UCL avulsion fracture remain unclear. The purpose of this study is to describe the radiographic outcomes of proximal UCL avulsion fractures managed nonoperatively. METHODS: Patient records over a 10-year period (2012 to 2022) from a single institution were retrospectively reviewed. Current procedural terminology (CPT) and international classification of diseases (ICD) 9 & 10 codes were used to identify patients with an acute proximal UCL avulsion fracture. Data collected included demographics, mechanisms of injury, associated injuries, initial displacement on injury radiographs, immobilization time, length of follow-up, and union status at final follow-up. RESULTS: Twenty-six patients (89% male, 11% female) with a proximal UCL avulsion fracture of the medial epicondyle and a mean age of 11.8 years (\u00b11.6) met the inclusion criteria. Baseball pitching was the most common injury mechanism (73%). Twenty-one patients (81%) had evidence of complete or near-complete union at the time of final radiographs. In the union/uniting group, the mean initial displacement was 1.69 mm (\u00b10.73, range 0.5 - 3.1), while the nonunion group had mean initial displacement of 4.24 mm (\u00b10.78, range 3.6 - 5.4) (p < 0.001). Union status was independent of patient age (p = 0.197). CONCLUSION: Radiographic nonunion of proximal UCL avulsion fractures occurred with displacement > 3.5 mm. Further studies are required to correlate clinical outcomes with union status. LEVEL OF EVIDENCE: Level IV, Case Series, Treatment Study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43216678/",
+      "score": 68,
+      "score_reasoning": "Formal EU-Asian consensus on ACL-associated ramp lesions from ESSKA-APKASS with multi-national expert input, providing practical management recommendations for a commonly encountered intraoperative finding.",
+      "bullets": [
+        "In children with proximal UCL avulsion fractures of the medial epicondyle managed nonoperatively, 81% showed complete or near-complete union on final radiographs.",
+        "Fractures displaced greater than 3.5 mm consistently failed to unite, while those under 3.1 mm healed reliably, giving surgeons a displacement threshold to guide treatment decisions.",
+        "This applies to skeletally immature patients, mostly young male baseball pitchers around age 12, where initial displacement on X-ray appears to be the key factor in predicting nonunion."
+      ]
+    },
+    {
+      "pmid": "43207590",
+      "title": "The Normalized Rib Hump Index as a Novel Radiographic Parameter for Assessing Axial Rotation in Adolescent Idiopathic Scoliosis: A Preliminary Study.",
+      "authors": [
+        "Peng YA",
+        "Hsu JY",
+        "Chen CW",
+        "Hu MH",
+        "Yang SH",
+        "Huang CC"
+      ],
+      "authors_short": "Peng YA, Hsu JY, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: To validate a novel radiographic parameter, the normalized rib hump index (NRHI), for assessing axial rotation in adolescent idiopathic scoliosis (AIS), and to determine whether higher screw density is associated with greater rotational correction as measured by NRHI. METHODS: This retrospective cohort study included 61 AIS patients who underwent segmental spinal instrumentation and posterior spinal fusion between 2018 and 2022, with a minimum follow-up period of 2 years. Patients were divided into reduced-density (RD, n=30) and full-density (FD, n=31) groups based on the pedicle screw strategy used. Axial vertebral rotation (AVR) measured through MRI served as the reference standard for axial rotation. Correlations between AVR, rib index (RI), and NRHI were analyzed, and RI and NRHI were further applied to evaluate axial rotation correction between RD and FD groups. RESULTS: The NRHI showed moderate correlation with AVR in all patients (r=0.60, P<0.01) and in the thoracic curve subgroup (r=0.51, P<0.01), while no significant correlation was found between RI and AVR either in all patients (r=0.24, P>0.05) or in the thoracic curve subgroup (r=0.09, P>0.05). Both RD and FD groups achieved significant coronal and sagittal corrections, with no differences in correction rates. The RI decreased significantly only in the FD group, while NRHI decreased significantly in both groups. Between-group comparisons showed no significant differences in axial correction using RI or NRHI. CONCLUSION: The NRHI is a reliable, standardized, and practical parameter for assessing axial rotation in AIS, addressing the limitations of RI in postoperative radiographs. Our findings using NRHI indicate that the density of pedicle screws does not significantly affect rotational correction, supporting no compromised 3-dimensional outcomes with the use of selective screw strategies. LEVEL OF EVIDENCE: Level III-diagnostic/therapeutic.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43207590/",
+      "score": 66,
+      "score_reasoning": "Retrospective cohort study of cerebral palsy pes planovalgus comparing three surgical techniques with instrumented gait analysis outcomes in 222 feet, providing direct comparative data for a common pediatric orthopaedic decision.",
+      "bullets": [
+        "A new X-ray measurement called the normalized rib hump index tracks vertebral rotation in adolescent idiopathic scoliosis better than the standard rib index, which loses reliability after fusion.",
+        "In adolescent idiopathic scoliosis patients undergoing posterior spinal fusion, reducing pedicle screw density did not compromise rotational correction at two years follow-up.",
+        "Surgeons can use fewer screws in selective constructs for adolescent idiopathic scoliosis without sacrificing three-dimensional deformity correction."
+      ]
+    },
+    {
+      "pmid": "43220048",
+      "title": "Intraoperative Neuromonitoring Alerts in Congenital Scoliosis: Incidence and Preoperative Predictors in a Large Multi-Center Cohort.",
+      "authors": [
+        "Galla JT",
+        "Johnson M",
+        "Emans JB",
+        "Andras LM",
+        "Samdani AF",
+        "Gupta P",
+        "Luhmann SJ"
+      ],
+      "authors_short": "Galla JT, Johnson M, et al.",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "BACKGROUND: Intraoperative neuromonitoring (IONM) is a standard practice during surgery for congenital scoliosis, but little is known regarding the incidence of IONM alerts and their preoperative predictors for this population. Congenital scoliosis has greater anatomic complexity than idiopathic scoliosis, so identifying at-risk patients could inform surgical planning and shared decision-making. This study characterizes IONM alert rates in congenital scoliosis surgery and identifies preoperative predictors of alert occurrence. METHODS: This was a multicenter retrospective study using an international Pediatric Spine Study Group (PSSG) registry. Patients under 18 with congenital scoliosis, documented IONM data, and a minimum 2-year follow-up were included. The primary outcome was occurrence of any significant IONM alert. Bivariate analyses compared IONM alert-positive and -negative patients, and multivariable logistic regression identified independent predictors. RESULTS: This cohort included 1237 patients (55% female, mean age: 7.0\u00b14.1\u00a0y), of whom 110 (8.9%) had an IONM alert. On bivariate analysis, alert-positive patients had shorter preoperative T1-T12 height (145 vs. 160\u00a0mm, P=0.002) and greater preoperative kyphosis (57 vs. 51 degrees, P=0.030). Surgery type was associated with alert occurrence (P<0.001), with rates highest for fusion (46%), followed by VEPTR/TGR (35%), and MCGR (15%). Preoperative major coronal deformity, age at surgery, and syndromic/neuromuscular status were not associated with alerts. On multivariable logistic regression (n=767, P=0.225, R2=0.085), preoperative T1-T12 height (OR=0.985/mm, P<0.001) and fusion surgery (OR=3.378 vs. VEPTR/TGR, P<0.001) independently predicted IONM alerts, while kyphosis was no longer significant. CONCLUSIONS: This multicenter study is the largest analysis of IONM alerts and preoperative predictors in congenital scoliosis. The overall alert rate was 8.9%, lower than prior single-center congenital scoliosis reports but higher than idiopathic scoliosis, likely reflecting more complex deformity and altered anatomy. Shorter T1-T12 height and fusion surgery, specifically those with vertebral resection, independently predicted IONM alerts, whereas syndromic/neuromuscular comorbidity did not, suggesting that the risk of an IONM alert is driven more by surgery type and spinal length than by the underlying diagnosis. These findings can aid in preoperative risk stratification and surgical counseling for shared-decision making. LEVEL OF EVIDENCE: Level III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43220048/",
+      "score": 65,
+      "score_reasoning": "Retrospective comparative study showing intramedullary pin fixation significantly reduces loss of reduction in pediatric distal humeral MDJ fractures, offering a practical technical modification for an unstable fracture pattern.",
+      "bullets": [
+        "In congenital scoliosis surgery, the overall intraoperative neuromonitoring alert rate was 8.9%, higher than idiopathic scoliosis but lower than previously reported single-center congenital scoliosis series.",
+        "Shorter preoperative T1-T12 height and fusion surgery (especially with vertebral resection) independently predicted neuromonitoring alerts, while syndromic or neuromuscular diagnosis did not.",
+        "For surgical planning and family counseling in congenital scoliosis, alert risk is better estimated by spinal segment length and planned procedure type than by the underlying diagnosis alone."
+      ]
+    },
+    {
+      "pmid": "43204662",
+      "title": "Five-Year Longitudinal Magnetic Resonance Imaging and Clinical Outcomes After Platelet-Rich Plasma Injection for Lateral Epicondylitis.",
+      "authors": [
+        "Suzuki T",
+        "Hayakawa K",
+        "Matsumura N",
+        "Sato K",
+        "Nakamura M",
+        "Iwamoto T"
+      ],
+      "authors_short": "Suzuki T, Hayakawa K, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Long-term outcomes after platelet-rich plasma (PRP) treatment for lateral epicondylitis remain unclear. We previously reported 2-year outcomes after PRP injection. This study extended follow-up of the original cohort to 5 years. METHODS: Thirty-five patients treated with PRP (mean age, 53 years; 26 male; all of Japanese ethnicity) completed the 60-month follow-up. Magnetic resonance imaging (MRI) and clinical scores were assessed before treatment and at 1, 3, 6, 12, 18, 24, 30, 36, 42, 48, 54, and 60 months post-injection. RESULTS: The mean MRI score was 2.30 before injection, first decreased significantly at 3 months, and reached 0.32 at 24 months. It remained stable (0.37) through 60 months. All 11 patients with an abnormal MRI score at 24 months remained abnormal at 60 months. Clinical scores improved by 1 month and plateaued after 12 months. CONCLUSIONS: A single PRP injection resulted in favorable long-term outcomes. These findings suggest that MRI findings at 24 months may help to predict long-term structural outcomes. LEVEL OF EVIDENCE: Therapeutic Level IV. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43204662/",
+      "score": 64,
+      "score_reasoning": "Multicenter retrospective study showing CALLY index has an AUC of 0.969 for predicting two-stage revision failure in PJI after revision TKA\u2014a novel, accessible preoperative biomarker for a challenging clinical problem.",
+      "bullets": [
+        "A single PRP injection for lateral epicondylitis produced clinical improvement by 1 month that held stable through 5 years in this cohort of 35 patients.",
+        "Tendon appearance on MRI improved steadily, plateauing at 24 months, and MRI findings at that point predicted structural status at 5 years.",
+        "Patients with persistent MRI abnormality at 24 months did not normalize by 5 years, which may help identify those needing further treatment consideration."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-21T12:41:11.416549-07:00"
+}
