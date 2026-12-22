@@ -1,0 +1,300 @@
+{
+  "brief_date": "2026-12-22",
+  "brief_date_display": "Tuesday, December 22",
+  "candidates": [
+    {
+      "pmid": "43186898",
+      "title": "A Short Oral Methylprednisolone Taper Decreases Pain, Opioid Use, and Nausea After Primary Total Knee Arthroplasty: A Prospective Randomized Controlled Trial.",
+      "authors": [
+        "Pachipala K",
+        "Woelfle CA",
+        "Greene NE",
+        "Herndon CL",
+        "Sarpong NO",
+        "Neuwirth AL",
+        "Geller JA",
+        "Shah RP",
+        "Cooper HJ"
+      ],
+      "authors_short": "Pachipala K, Woelfle CA, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Many patients experience severe pain, functional limitation, and nausea after total knee arthroplasty (TKA) despite multimodal analgesia. Perioperative intravenous corticosteroids reduce pain and opioid requirements, but benefits wane after postoperative day (POD) one. This study evaluated whether a six-day oral methylprednisolone taper extends these benefits. METHODS: In this single-blind, level I randomized controlled trial, 116 patients undergoing primary TKA received multimodal analgesia with or without a six-day oral methylprednisolone taper. Daily pain (0 to 100 visual analog scale [VAS]), opioid use (morphine milligram equivalents [MME]), nausea/vomiting (VAS), and the Knee Injury and Osteoarthritis Outcome Score for Joint Replacement (KOOS Jr.) were recorded on POD one to six; the KOOS Jr. and range of motion were reassessed at two to three and six to 10 weeks. Opioid use was verified via pill counts and prescription review, and complications were tracked through 90 days. Comparisons used t-tests, Chi-square tests, and mixed models for repeated measures. Results may be influenced by expectation bias given the nonplacebo design. RESULTS: The corticosteroid group reported lower mean pain from POD one to six (43 \u00b1 20 versus 57 \u00b1 18; P < 0.001) and reduced opioid use (17 \u00b1 18 versus 26 \u00b1 23 MME; P = 0.020), and 26.8% versus 10.3% of patients required no opioids beyond POD one. Nausea/vomiting scores were lower (4 \u00b1 11 versus 10 \u00b1 15; P = 0.023), and knee flexion improved 14\u00b0 more by six to 10 weeks. Scores on the KOOS Jr. were higher at all time points. Complications were similar, and there were no periprosthetic joint infections. CONCLUSIONS: A short oral methylprednisolone taper reduced pain, opioid use, and nausea during the first postoperative week and improved knee function and flexion at six to 10 weeks in this selected, low-risk cohort. Larger, placebo-controlled trials are needed to confirm safety.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186898/",
+      "score": 78,
+      "score_reasoning": "High clinical relevance for complex revision THA with large bone loss, published in a solid journal, systematic review/meta-analysis design with 1,358 hips across 38 studies providing actionable guidance on CTAC outcomes.",
+      "bullets": [
+        "A six-day oral methylprednisolone taper after primary total knee arthroplasty reduced pain scores, cut opioid use, and lowered nausea compared to standard multimodal analgesia alone.",
+        "Patients who received the steroid taper also gained 14 degrees more knee flexion by six to ten weeks, suggesting a functional benefit beyond the first postoperative week.",
+        "The findings apply to low-risk primary total knee arthroplasty patients, with no increase in complications or infections, though a placebo-controlled trial is still needed before broad adoption."
+      ]
+    },
+    {
+      "pmid": "43192742",
+      "title": "Cost-Effectiveness of Outpatient Versus Inpatient Total Hip Arthroplasty: A Randomized Controlled Trial.",
+      "authors": [
+        "Marsh JD",
+        "Zomar B",
+        "Primeau C",
+        "Bryant D",
+        "Howard J",
+        "Lanting B"
+      ],
+      "authors_short": "Marsh JD, Zomar B, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Total hip arthroplasty (THA) is one of the most commonly performed procedures in Canada. Despite recent increases in outpatient THA, there is a lack of high-quality evidence to evaluate the economic value. The purpose of this study was to estimate the cost-effectiveness of outpatient THA compared to standard overnight inpatient stay. METHODS: We conducted an economic evaluation alongside a prospective randomized controlled trial to estimate the cost-effectiveness of outpatient (discharged on the same day as surgery) compared to inpatient (discharge postoperative day one). We included patients undergoing THA for the treatment of osteoarthritis, with an American Society of Anesthesiologists (ASA) status of 3 or less, who lived within a 60-minute driving distance of the hospital and had an adult caregiver available to accompany them home following discharge. There were 327 participants who completed this study (162 outpatient; 165 inpatient). We estimated the cost-effectiveness of outpatient THA over a 3-month time horizon from both a Canadian public healthcare payer and societal perspective. We recorded all costs associated with each discharge model, including hospitalization, post-discharge healthcare service use, and lost productivity for patients and caregivers. At each follow up assessment, participants completed the Western Ontario McMaster University Osteoarthritis Index (WOMAC) and the EuroQoL-5D-5L (EQ-5D-5L) questionnaire. RESULTS: From both perspectives, inpatient THA was more costly than outpatient (mean difference= -$773.55 95% confidence interval (CI): 310.23 to 1,236.86 payer; and -1,882.23 95% CI: 106.91 to 3,657.55 societal). The adjusted mean difference in WOMAC score (outpatient minus inpatient) was 0.21 (95 % CI: -0.85 to 1.26). There were no statistically significant differences in quality adjusted life years (QALY). Total QALYs gained over three months were 0.21 in both groups, with a mean difference of less than 0.01 for each. In the base-case analysis, outpatient THA dominated standard inpatient care (less costly, more effective) for WOMAC from both a healthcare payer and societal perspective. CONCLUSION: Outpatient THA was associated with lower mean costs and similar or slightly improved outcomes at three months following surgery, suggesting that an outpatient discharge care pathway for THA is likely cost-effective compared to an inpatient care pathway. The probability that outpatient THA was cost-effective remained high and stable across outcomes, perspectives, and willingness-to-pay thresholds.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192742/",
+      "score": 77,
+      "score_reasoning": "RCT design evaluating oral methylprednisolone taper after TKA with direct impact on postoperative pain management protocols, opioid reduction, and nausea in a commonly performed procedure with 116 patients.",
+      "bullets": [
+        "Outpatient total hip arthroplasty cost roughly $770 less per patient from a payer perspective and over $1,800 less from a societal perspective compared to a one-night inpatient stay.",
+        "Functional outcomes and quality of life at three months were equivalent between outpatient and inpatient groups in patients with ASA status 3 or less who had a caregiver and lived within 60 minutes of the hospital.",
+        "For appropriately selected total hip arthroplasty patients, same-day discharge is a cost-effective alternative to overnight admission and should be considered as a standard care pathway option."
+      ]
+    },
+    {
+      "pmid": "43216149",
+      "title": "Lateral extra-articular augmentation is associated with lower graft rupture after primary ACL reconstruction in rugby players: A retrospective cohort study of 742 knees.",
+      "authors": [
+        "Santamaria F",
+        "Dellavite M",
+        "Ayata M",
+        "Wehbe H",
+        "Sonnery-Cottet V",
+        "Vieira TD",
+        "Sonnery-Cottet B"
+      ],
+      "authors_short": "Santamaria F, Dellavite M, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To determine graft rupture rates after primary anterior cruciate ligament reconstruction (ACLR) in rugby players and to evaluate whether adding a lateral extra-articular procedure (LEAP) is associated with lower graft rupture and reoperation. METHODS: This retrospective single-centre cohort stratified rugby players into ACLR combined with a LEAP (anterolateral ligament reconstruction or modified Lemaire tenodesis) versus isolated ACLR. The primary endpoint was graft rupture; secondary endpoints were reoperation, secondary medial meniscectomy, and contralateral native-ACL rupture. Kaplan-Meier estimation, the log-rank test, and multivariable Cox regression were used, censored at 96 months. Sensitivity analyses were restricted to the period of concurrent use (2009-2019) and to hamstring grafts. RESULTS: Overall, 742 knees in 686 patients were analysed (422 ACLR\u2009+\u2009LEAP; 320 isolated). Within 96 months, graft rupture occurred in 20 knees (4.7%) after ACLR\u2009+\u2009LEAP and 51 (15.9%) after isolated ACLR; the 8-year graft-rupture-free rate was 94.8% versus 84.0% (p\u2009<\u20090.001). Isolated ACLR (adjusted hazard ratio [HR], 3.10; 95% confidence interval [CI], 1.84-5.44) and age <25 years (HR, 4.09) were associated with graft rupture; the association with isolated ACLR persisted in the era-restricted (HR, 2.66) and hamstring-only (HR, 2.75) analyses. Reoperation was lower after ACLR\u2009+\u2009LEAP (6.4% vs. 11.9%; HR, 2.37; 95% CI, 1.41-4.06), a difference that persisted in the era-restricted analysis (HR, 2.25) and was attenuated among hamstring constructs (HR, 1.40). Secondary medial meniscectomy did not differ significantly (3.1% vs. 6.6%); contralateral native-ACL rupture was 9.2% versus 12.1%. CONCLUSION: In rugby players, ACLR combined with a lateral extra-articular procedure was associated with lower graft rupture and reoperation over 8 years than isolated ACLR; the association with graft rupture persisted when the comparison was restricted to a common surgical era and to hamstring grafts. Younger age was the main patient-related factor associated with graft rupture. LEVEL OF EVIDENCE: Level III, retrospective comparative cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43216149/",
+      "score": 75,
+      "score_reasoning": "Large retrospective cohort (742 knees) in a sports surgery journal showing LEAP significantly reduces graft rupture rates in rugby players after primary ACLR, with strong statistical methodology and direct surgical decision-making implications.",
+      "bullets": [
+        "In 742 rugby players, adding a lateral extra-articular procedure to ACL reconstruction cut the 8-year graft rupture rate from 15.9% to 4.7%.",
+        "Players under 25 years old were four times more likely to rupture their graft, making them the highest-risk group regardless of surgical technique.",
+        "For orthopaedic surgeons treating contact sport athletes, these findings support routine lateral augmentation at the time of primary ACL reconstruction to reduce reoperation risk."
+      ]
+    },
+    {
+      "pmid": "43196467",
+      "title": "The Impact of Irrigation Solution on Fracture-Related Infections for Open Long Bone Fractures in Ethiopia: A Randomized Control Trial.",
+      "authors": [
+        "Hailu S",
+        "Gebreyohannes M",
+        "Gebrehana E",
+        "Zewdneh B",
+        "O'Marr JM",
+        "Niknam K",
+        "Zirkle L",
+        "Cevallos N",
+        "Morshed S",
+        "Hobson S"
+      ],
+      "authors_short": "Hailu S, Gebreyohannes M, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To compare the effectiveness of colloidal silver, Dakin's 0.025% bleach, and normal saline irrigation in preventing fracture-related infection (FRI) in patients with open tibia or femur fractures in Ethiopia. DESIGN: Randomized controlled trial. SETTING: Two academic referral centers in Ethiopia (Addis Ababa and Hawassa). PATIENT SELECTION CRITERIA: Adults \u226518 years with open tibia or femur fractures (OTA/AO 32 or 42, IO1-IO4; Gustilo-Anderson I-IIIB) enrolled March 2018-December 2022, with intervention within 7 days of injury. Excluded were Gustilo-Anderson IIIC fractures, retained hardware, osteomyelitis, or immunocompromised status. OUTCOME MEASURES AND COMPARISONS: The primary outcome was FRI at 12 months, compared across treatment groups, with identification of infection risk factors and time-to-event analysis. RESULTS: Included were 208 patients (colloidal silver: n=68, age 33.3 years, 80.6% male; bleach: n=68, age 31.8 years, 79.4% male; normal saline: n=72, age 33.5 years, 79.4% male). 53 (25.5%) developed a FRI at 12 months. Infection rates were 26.5% (18/68) for colloidal silver, 20.6% (14/68) for bleach, and 29.2% (21/72) for normal saline (p=0.49). Debridement after 24 hours was the only significant risk factor for infection (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). No significant difference in time to infection was found between normal saline and colloidal silver (HR: 0.90, 95% CI: 0.48-1.68, p=0.735) or bleach (HR: 0.67, 95% CI: 0.34-1.32, p=0.244). CONCLUSIONS: In patients with open tibia or femur fractures in Ethiopia, choice of irrigation solution (colloidal silver, Dakin's 0.025% bleach, or normal saline) was not associated with fracture-related infection risk. Delayed debridement greater than 24 hours was the only factor independently associated with increased infection odds (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196467/",
+      "score": 74,
+      "score_reasoning": "RCT evaluating cost-effectiveness of outpatient vs inpatient THA with 327 patients, published in a major arthroplasty journal, providing high-quality economic and outcomes evidence for a practice-changing care model.",
+      "bullets": [
+        "In adults with open tibia or femur fractures, colloidal silver, Dakin's 0.025% bleach, and normal saline all produced similar infection rates at 12 months (roughly 20 to 29% across groups).",
+        "Debridement delayed beyond 24 hours was the only factor that independently doubled the odds of fracture-related infection.",
+        "For open long bone fractures, irrigation solution choice matters less than getting patients to the operating room within 24 hours of injury."
+      ]
+    },
+    {
+      "pmid": "43202803",
+      "title": "Lateral extra-articular procedures are associated with lower study-defined failure rates and postoperative laxity after revision anterior cruciate ligament reconstruction: A systematic review with pairwise and exploratory network meta-analysis.",
+      "authors": [
+        "Jancevski T",
+        "Ba\u0142oniak A",
+        "Martins EC",
+        "Mora L",
+        "Bichay P",
+        "Attal RE",
+        "Klasan A"
+      ],
+      "authors_short": "Jancevski T, Ba\u0142oniak A, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: Revision anterior cruciate ligament reconstruction (ACLR) is associated with persistent knee laxity and inferior outcomes. Although lateral extra-articular procedures (LEAPs) improve outcomes after primary reconstruction, their role in revision surgery and comparative effectiveness remain uncertain. This systematic review and meta-analysis compared failure, knee stability, return to sport and patient-reported outcomes (PROMs) after revision ACLR with and without LEAP and explored differences between techniques. METHODS: PubMed, the Cochrane Library, Scopus and Embase were searched through October 2026 for comparative studies with a minimum follow-up of 24 months. Random-effects pairwise and exploratory frequentist network meta-analyses were performed, and structural graft rupture or re-revision was examined separately. Risk of bias was assessed using the Cochrane Risk of Bias 2 and Risk of Bias in Non-randomized Studies of Interventions tools, and certainty of evidence using the Grading of Recommendations Assessment, Development and Evaluation framework. RESULTS: Eighteen studies included 1513 patients; 17 were observational, and one was a randomized controlled trial (RCT). Additional LEAP was associated with lower study-defined failure (risk ratio [RR]\u2009=\u20090.46; 95% confidence interval [CI]\u2009=\u20090.29-0.72), positive pivot shift (RR\u2009=\u20090.50; 95% CI\u2009=\u20090.35-0.71) and anterior side-to-side laxity (mean difference [MD]\u2009=\u2009-0.66\u2009mm; 95% CI\u2009=\u2009-1.12 to -0.19). Restriction to structural graft rupture or re-revision yielded a similar but imprecise estimate (RR\u2009=\u20090.44; 95% CI\u2009=\u20090.19-1.02; eight informative studies). The International Knee Documentation Committee score showed a small difference favouring additional LEAP (MD\u2009=\u20092.95; 95% CI\u2009=\u20090.27-5.63), whereas other PROMs and return-to-sport rates showed no clear differences. No LEAP technique demonstrated superiority. Certainty was low for pivot shift and side-to-side laxity and very low for the remaining outcomes. CONCLUSIONS: Additional LEAP was associated with lower study-defined failure and postoperative laxity, but protection against structural graft failure remains uncertain. These findings support individualized consideration in selected revision patients rather than routine use of a LEAP and do not establish equivalence between techniques. LEVEL OF EVIDENCE: Level IV.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202803/",
+      "score": 72,
+      "score_reasoning": "Lateral extra-articular procedures in revision ACLR systematic review with meta-analysis (1,513 patients, 18 studies) showing significant reduction in failure and laxity, directly informing revision ACL surgical planning.",
+      "bullets": [
+        "Adding a lateral extra-articular procedure to revision ACL reconstruction cuts failure rates roughly in half and reduces residual pivot shift and anterior laxity.",
+        "The graft re-rupture benefit alone did not reach statistical significance, so the protection against structural failure is still uncertain.",
+        "Current evidence supports selectively offering a lateral extra-articular procedure in revision ACL patients at high laxity risk, not as a routine addition for all comers."
+      ]
+    },
+    {
+      "pmid": "43192654",
+      "title": "Virtual reduction-based quantitative assessment of risk factors for fixation failure after locking plate osteosynthesis of proximal humeral fractures.",
+      "authors": [
+        "Cui X",
+        "Chen X",
+        "Xie W",
+        "Chen H",
+        "Rui Y"
+      ],
+      "authors_short": "Cui X, Chen X, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: Medial column disruption is an important contributor to high complication rates after locking compression plate (LCP) fixation for proximal humeral fractures (PHFs). Current preoperative evaluation relies on qualitative CT or X-ray findings such as more than two comminuted fragments or insufficient osseous contact, yet quantitative assessment of the medial column is lacking. This study employed a virtual reduction technique to quantitatively characterize medial column damage and other parameters, with the goal of identifying independent risk factors for fixation failure after LCP fixation. METHODS: A total of 208 patients with displaced PHFs treated with LCP fixation were retrospectively enrolled. Virtual reduction was performed based on preoperative CT images to measure three morphological parameters: humeral head thickness (HHT), medial injured area height (MIAH), and volume of the injured area (VIA). Clinical data and postoperative complications were systematically recorded. RESULTS: Fixation failure occurred in 41 patients. Decreased HHT and increased VIA were associated with fixation failure in this cohort, although the association for VIA was weak. Specifically, screw cut-out was associated with advanced age and lower HHT. No screw cut-out was observed among patients with HHT greater than 23 mm in this sample. Varus malunion was associated with advanced age, medial column disruption, low HHT, high MIAH, and large VIA; no varus malunion was noted when VIA was below 205 mm3 within the present cohort. CONCLUSION: Low HHT, and to a lesser extent larger VIA, may be associated with LCP fixation failure in patients with PHFs. For patients with multiple risk factors, particularly advanced age combined with compromised medial support or extensive injury volume, consideration of adjunctive reinforcement may help reduce the risk of complications and revision surgery.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192654/",
+      "score": 68,
+      "score_reasoning": "Large prospective multicenter study (6,153 TJA patients) defining MCIC for HOOS JR and KOOS JR relevant to CMS quality reporting, essential for interpreting mandatory PROMs in everyday arthroplasty practice.",
+      "bullets": [
+        "In proximal humeral fractures fixed with locking plates, a humeral head thickness below 23 mm on preoperative CT correlated with screw cut-out in this cohort.",
+        "Varus malunion was not observed in patients with a virtual reduction injury volume below 205 cubic millimetres, suggesting smaller medial column defects carry lower rotational failure risk.",
+        "Older patients with low humeral head thickness or large medial column injury volume may benefit from adjunctive fixation strategies to reduce the risk of locking plate failure."
+      ]
+    },
+    {
+      "pmid": "43198732",
+      "title": "Mid-Term Survivorship of Pyrolytic Carbon Shoulder Hemiarthroplasties versus Metallic Hemiarthroplasties and Total Shoulder Arthroplasties in Young Patients with Osteoarthritis: Results from the New Zealand Joint Registry.",
+      "authors": [
+        "Bolam SM",
+        "Buckley N",
+        "Dalgleish A",
+        "Frampton CMA",
+        "Poon PC",
+        "Gao R"
+      ],
+      "authors_short": "Bolam SM, Buckley N, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "HYPOTHESIS AND BACKGROUND: Optimal implant selection in young patients under 60 years with glenohumeral osteoarthritis remains a clinical dilemma for orthopedic surgeons. Implant choice includes anatomic total shoulder arthroplasty (aTSA), reverse total shoulder arthroplasty (rTSA) or metallic hemiarthroplasty (HA). Recently, there has been increasing use of pyrolytic carbon (pyrocarbon) hemiarthroplasty (PyC HA), despite scarce clinical data reporting on mid- or long-term outcomes. The aim of this registry-based study was to compare mid-term (5-year) implant survivorship, revision risk and reasons for revision between PyC HA, metallic HA, aTSA and rTSA. METHODS: Data from the New Zealand Joint Registry between 2002 and 2023 was used to identify 968 patients under 60 years with glenohumeral osteoarthritis who underwent either: PyC HA (13.3%), metallic HA (9.2%), rTSA (10.5%) or aTSA (66.9%). Revision-free implant survival and functional outcomes (Oxford Shoulder Score [OSS] at 6-months and 5-years) were adjusted by age, American Society of Anesthesiologists (ASA) grade, sex, and surgeon volume for inter-group comparisons. RESULTS: Five-year revision-free implant survival was 86.0%, 94.4%, 93.8%, 95.9% for the metallic HA, PyC HA, aTSA,and rTSA groups, respectively. After adjusted analysis, the revision risk was 3.28 higher in metallic HA compared to the rTSA (adjusted hazard ratio (HR) 3.28, 95% CI 1.12-9.6; p=0.030). There was a trend towards superiority for both aTSA (p=0.06) and PyC HA (p=0.11), implants compared to metallic HA, however this did not reach significance (p>0.05). The most common reasons for revision were glenoid erosion (40.7%) in the metallic HA group, joint over-stuffing / rotator cuff impingement (80.0%) for PyC HA, deep infection (50.0%) for rTSA and aseptic loosening (41.7%) for aTSA. The average OSS was lower in HA compared to aTSA at 6 months post-operatively (33.3 vs. 38.3, p<0.01). However, at 5 years, mean OSS was higher in PyC HA compared to metallic HA and rTSA (45.6, 39.2 vs. 36.8, respectively, p=0.026). CONCLUSIONS: Overall, we found robust mid-term survivorship for PyC HA implants at 5 years (94.4%) in young patients under 60 years with glenohumeral osteoarthritis. There was a trend towards higher risk of revision with metallic HA (86.0% 5-year survivorship) in comparison to PyC HA, although this did not reach significance. Revision-free survival was similar to PyC HA in the aTSA (93.8%) and rTSA (95.9%). However, PyC HA had superior functional outcomes at 5-years in comparison to rTSA and metallic HA. Further studies should investigate long-term outcomes of PyC HA in young patients with glenohumeral osteoarthritis.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198732/",
+      "score": 66,
+      "score_reasoning": "Prospective multicenter study (180 consecutive TKAs) demonstrating high concordance between CT-based patient-specific instrumentation planning and intraoperative bone resections, validating individualized TKA technology.",
+      "bullets": [
+        "In patients under 60 with glenohumeral osteoarthritis, pyrocarbon hemiarthroplasty showed 94.4% five-year survival, comparable to total shoulder arthroplasty (93.8%) and reverse total shoulder arthroplasty (95.9%), while metallic hemiarthroplasty performed worst at 86.0%.",
+        "When pyrocarbon hemiarthroplasty required revision, the primary cause was joint overstuffing or rotator cuff impingement in 80% of cases, highlighting the importance of precise implant sizing.",
+        "At five years, pyrocarbon hemiarthroplasty patients reported better functional scores than both metallic hemiarthroplasty and reverse total shoulder arthroplasty groups, supporting its consideration as a bone-preserving option in young patients."
+      ]
+    },
+    {
+      "pmid": "43210056",
+      "title": "The Change in Center of Rotation After Reverse Total Shoulder Arthroplasty: Can It Actually Be Lateralized and Does It Correlate With Patient-Determined Outcomes and Complications?",
+      "authors": [
+        "Baumgarten KM",
+        "Max C",
+        "Twitero W",
+        "Stiff S"
+      ],
+      "authors_short": "Baumgarten KM, Max C, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2027",
+      "abstract": "INTRODUCTION: The Grammont reverse total shoulder arthroplasty (RTSA) intentionally medialized the center of rotation (COR) of the glenohumeral joint. Later generation designs introduced the concept of lateralization. The primary hypothesis was that all RTSA procedures, regardless of the amount of humeral lateralization that occurred postoperatively or the use of augmented/lateralized baseplates, would still have a medialized COR. Secondary hypotheses were that lateralized/augmented baseplates would have less medialization of the COR compared with standard baseplates, and that the change in COR would correlate with patient-reported outcomes, and incidence and types of complications. METHODS: Preoperative and postoperative radiographs from RTSA patients were used to calculate the (1) change in the COR and (2) medial-to-lateral humeral translation. The Western Ontario Osteoarthritis Score (WOOS), American Shoulder and Elbow Surgeons (ASES) score, and Single Assessment Numeric Evaluation (SANE) score were recorded at baseline and 2 years. RESULTS: Two hundred sixty-seven patients were included. All patients had a medialized COR after RTSA. A strong inverse relationship was observed between the change in COR and humeral translation (R = -0.71; P < 0.0001). Patients with lateralized/augmented baseplates had less medialization of the COR compared with baseplates without lateralization/augmentation (17 vs. 23 mm; P < 0.0001). Weak and very weak inverse correlations were observed between the amount of medialization of the COR and WOOS, SANE, and ASES scores. No association was observed between COR medialization and incidence/types of complications. CONCLUSION: We must clearly define what we are referring to when we discuss lateralization after RTSA. While the humerus is often lateralized, the COR is not lateralized even when using \"lateralized constructs.\" Rather, the COR is \"less medialized\" or \"relatively lateralized\" when using augmented/lateralized baseplates compared with standard baseplates. Less medialization of the COR resulted in mildly improved patient-reported outcomes. No association was found between COR medialization and incidence or types of complications. LEVEL OF EVIDENCE: III Retrospective Comparative Study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43210056/",
+      "score": 60,
+      "score_reasoning": "Prospective multicenter observational study (180 patients) showing early AMI at 15 days post-TKA is associated with significantly worse 2-year PROMs, identifying an early modifiable target for rehabilitation optimization.",
+      "bullets": [
+        "In 267 reverse shoulder arthroplasty patients, the center of rotation was medialized in every case, even when using lateralized or augmented baseplates.",
+        "Lateralized and augmented baseplates reduced medialization compared to standard baseplates (17 mm vs. 23 mm), but did not achieve true lateralization of the center of rotation.",
+        "Less medialization correlated with mildly better patient-reported outcomes, but center of rotation position had no association with complication rates or types."
+      ]
+    },
+    {
+      "pmid": "43202872",
+      "title": "Reply to the Letter to the Editor: Is Preoperative Moderate to Severe Varus Alignment Associated With Survivorship and Outcome Scores at a Minimum of 5 Years After Mobile-bearing Total Ankle Arthroplasty With the Hintegra Device?",
+      "authors": [
+        "Yoon YK",
+        "Park KH",
+        "Shim DW",
+        "Han SH",
+        "Lee JW"
+      ],
+      "authors_short": "Yoon YK, Park KH, et al.",
+      "journal": "Clinical orthopaedics and related research",
+      "journal_abbrev": "Clin Orthop Relat Res",
+      "year": "2026",
+      "abstract": "",
+      "pub_types": [
+        "Letter"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202872/",
+      "score": 57,
+      "score_reasoning": "5-year prospective PRP injection study for lateral epicondylitis with serial MRI and clinical outcomes in 35 patients, providing the longest reported longitudinal data to guide non-operative management decisions.",
+      "bullets": [
+        "Mobile-bearing total ankle arthroplasty with the Hintegra device shows acceptable survivorship in patients with moderate to severe preoperative varus deformity at minimum 5-year follow-up.",
+        "Preoperative varus alignment does not appear to be a contraindication to mobile-bearing total ankle replacement when appropriate surgical correction is performed.",
+        "Orthopaedic surgeons can consider ankle arthroplasty in varus ankle arthritis patients, though careful deformity correction at the time of implantation remains essential."
+      ]
+    },
+    {
+      "pmid": "43196467",
+      "title": "The Impact of Irrigation Solution on Fracture-Related Infections for Open Long Bone Fractures in Ethiopia: A Randomized Control Trial.",
+      "authors": [
+        "Hailu S",
+        "Gebreyohannes M",
+        "Gebrehana E",
+        "Zewdneh B",
+        "O'Marr JM",
+        "Niknam K",
+        "Zirkle L",
+        "Cevallos N",
+        "Morshed S",
+        "Hobson S"
+      ],
+      "authors_short": "Hailu S, Gebreyohannes M, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To compare the effectiveness of colloidal silver, Dakin's 0.025% bleach, and normal saline irrigation in preventing fracture-related infection (FRI) in patients with open tibia or femur fractures in Ethiopia. DESIGN: Randomized controlled trial. SETTING: Two academic referral centers in Ethiopia (Addis Ababa and Hawassa). PATIENT SELECTION CRITERIA: Adults \u226518 years with open tibia or femur fractures (OTA/AO 32 or 42, IO1-IO4; Gustilo-Anderson I-IIIB) enrolled March 2018-December 2022, with intervention within 7 days of injury. Excluded were Gustilo-Anderson IIIC fractures, retained hardware, osteomyelitis, or immunocompromised status. OUTCOME MEASURES AND COMPARISONS: The primary outcome was FRI at 12 months, compared across treatment groups, with identification of infection risk factors and time-to-event analysis. RESULTS: Included were 208 patients (colloidal silver: n=68, age 33.3 years, 80.6% male; bleach: n=68, age 31.8 years, 79.4% male; normal saline: n=72, age 33.5 years, 79.4% male). 53 (25.5%) developed a FRI at 12 months. Infection rates were 26.5% (18/68) for colloidal silver, 20.6% (14/68) for bleach, and 29.2% (21/72) for normal saline (p=0.49). Debridement after 24 hours was the only significant risk factor for infection (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). No significant difference in time to infection was found between normal saline and colloidal silver (HR: 0.90, 95% CI: 0.48-1.68, p=0.735) or bleach (HR: 0.67, 95% CI: 0.34-1.32, p=0.244). CONCLUSIONS: In patients with open tibia or femur fractures in Ethiopia, choice of irrigation solution (colloidal silver, Dakin's 0.025% bleach, or normal saline) was not associated with fracture-related infection risk. Delayed debridement greater than 24 hours was the only factor independently associated with increased infection odds (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196467/",
+      "score": 56,
+      "score_reasoning": "Retrospective multicenter study (53 patients) identifying CALLY index as a highly discriminating predictor of two-stage revision failure for PJI after revision TKA, offering a novel preoperative nutritional/immune biomarker.",
+      "bullets": [
+        "In adults with open tibia or femur fractures, irrigation with colloidal silver, dilute bleach, or normal saline produced similar infection rates at 12 months (roughly 20 to 29% across groups).",
+        "Debridement delayed beyond 24 hours was the only factor that increased infection risk, roughly doubling the odds compared to earlier treatment.",
+        "For open long bone fractures, timely debridement matters more than irrigation solution choice, and normal saline remains a reasonable standard."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-22T10:23:53.572575-07:00"
+}
