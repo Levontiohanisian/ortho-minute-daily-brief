@@ -1,0 +1,300 @@
+{
+  "brief_date": "2026-12-23",
+  "brief_date_display": "Wednesday, December 23",
+  "candidates": [
+    {
+      "pmid": "43228011",
+      "title": "Clinical, Radiological, and Quality of Life Outcomes of Robotic-Assisted Functional Alignment Versus Conventional Mechanical Alignment in Total Knee Arthroplasty: A Prospective Randomized Trial With Two-Year Follow-Up.",
+      "authors": [
+        "Valls OB",
+        "Salas JR",
+        "Martinez XL",
+        "Jim\u00e9nez DR",
+        "Mora Guix JM",
+        "Alonso-Rodr\u00edguez Piedra J"
+      ],
+      "authors_short": "Valls OB, Salas JR, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Robotic-assisted total knee arthroplasty (TKA) enables individualized functional alignment with high radiographic precision. However, controversy persists as to whether these technical advantages translate into superior clinical outcomes compared with conventional mechanical alignment. The aim of this study was to compare clinical, radiographic, and quality-of-life outcomes between both techniques at two-year follow-up. METHODS: A prospective, randomized clinical trial was conducted between November 24, 2021, and October 24, 2022. A total of 100 patients who had primary knee osteoarthritis and were undergoing TKA were randomized in a 1:1 allocation ratio to robotic-assisted functional alignment TKA (FA-TKA; n = 52) or conventional mechanical alignment TKA (MA-TKA; n = 48). The primary outcome was the Knee Society Score (KSS) at two-year follow-up. The secondary outcomes included the International Knee Documentation Committee (IKDC) score and Short Form-12 (SF-12) at one and two years, operative times, complications (Clavien-Dindo classification), postoperative hip-knee-ankle (HKA) alignment, and radiographic signs of loosening. Statistical significance was set at P \u2264 0.05. RESULTS: Both groups demonstrated significant improvement in KSS, IKDC, and SF-12 scores at two years (P < 0.05), with no statistically significant differences between groups in final outcomes or magnitude of improvement. Robotic-assisted TKA required longer operative time (113.9 \u00b1 2.3 versus 101.7 \u00b1 3.1 minutes; P = 0.002). A higher rate of Grade I complications was observed in the FA-TKA group (P = 0.039), with no differences in major complications or prosthetic loosening. The MA-TKA group achieved alignment closer to neutral (177.9 versus 176.5\u00b0; P = 0.015). There were no statistically significant differences found in alignment precision or the proportion of outliers within 6\u00b0 of varus and 3\u00b0 grades of valgus. CONCLUSIONS: Robotic-assisted functional alignment in TKA did not demonstrate superior clinical or quality-of-life outcomes compared with conventional mechanical alignment at two-year follow-up. Although robotic assistance enables individualized alignment with high precision, these technical advantages did not translate into improved two-year clinical outcomes.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43228011/",
+      "score": 82,
+      "score_reasoning": "High-quality RCT comparing robotic-assisted functional alignment vs conventional mechanical alignment TKA with 2-year follow-up, directly relevant to a major ongoing controversy in arthroplasty practice, published in a reputable journal.",
+      "bullets": [
+        "At two years, robotic-assisted functional alignment TKA and conventional mechanical alignment TKA produced equivalent knee scores and quality of life in patients with primary knee osteoarthritis.",
+        "Robotic cases took about 12 minutes longer and had a higher rate of minor complications, with no difference in major complications or implant loosening.",
+        "For surgeons considering robotic functional alignment, the precision benefit does not translate into measurable clinical gains over standard mechanical alignment at two years."
+      ]
+    },
+    {
+      "pmid": "43228012",
+      "title": "Single- Versus Full-Component Revision for Isolated Aseptic Tibial or Femoral Loosening Following Primary Total Knee Arthroplasty: An Analysis From the National Joint Registry.",
+      "authors": [
+        "Tyas B",
+        "Hewitt C",
+        "Deehan D",
+        "Baker P"
+      ],
+      "authors_short": "Tyas B, Hewitt C, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: This study compared patient-relevant outcomes associated with single- versus full-component revision for isolated aseptic tibial or femoral loosening following primary total knee arthroplasty (pTKA) and identified factors associated with early re-revision following single-component revision. METHODS: This retrospective cohort study used national joint registry data linked to hospital administrative records and patient-reported outcome measures. Patients who underwent first-time revision of a pTKA for isolated tibial or femoral aseptic loosening between January 1, 2009, and September 30, 2023, were included. The primary outcome was 10-year cumulative incidence of re-revision. The secondary outcomes included patient-reported outcomes; 90-day mortality rates and medical complications; and lengths of stay (LOS). Re-revision risk was estimated using competing risk models, with death as a competing event. After exclusions, 4,428 cases were analyzed. RESULTS: Compared with full-component revision, isolated tibial-component revision (subdistribution hazard ratio 1.42 (95% confidence interval [CI]: 1.07 to 1.90); P = 0.017) and isolated femoral-component revision (subdistribution hazard ratio 3.38 (95% CI: 2.01 to 5.66); P < 0.001) were associated with increased re-revision risk in the first three years. Beyond three years, there were no statistically significant differences in re-revision risk. Absence of intramedullary stem fixation was associated with increased risk of early re-revision following single-component revision (subdistribution hazard ratio 2.92 (95% CI, 1.53 to 5.58); P = 0.001). Patients who were younger and those who underwent early revision also had a higher re-revision risk. There were no statistically significant differences in patient-reported outcomes, 90-day mortality rates, or medical complications. Patients who underwent single-component revision had shorter LOS (median: four versus five days; P < 0.001). CONCLUSIONS: Compared with full-component revision, single-component revision was associated with increased early re-revision risk and similar patient-reported outcomes and 90-day medical complications. Absence of intramedullary stem fixation was associated with an almost threefold higher risk of early re-revision following single-component revision.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43228012/",
+      "score": 80,
+      "score_reasoning": "Large national registry study (n=4,428) with strong design comparing single vs full-component revision for isolated aseptic loosening after TKA with 10-year re-revision data, providing highly actionable guidance for revision arthroplasty decisions.",
+      "bullets": [
+        "In over 4,000 revision TKAs done for isolated aseptic loosening, single-component revision carried a higher re-revision risk than full-component revision, but only within the first three years.",
+        "When single-component revision was performed without intramedullary stem fixation, the risk of early re-revision was nearly three times higher, making stem use a key intraoperative decision.",
+        "Single-component revision showed no difference in patient-reported outcomes or 90-day complications compared to full revision, but did result in one less day in hospital."
+      ]
+    },
+    {
+      "pmid": "43196467",
+      "title": "The Impact of Irrigation Solution on Fracture-Related Infections for Open Long Bone Fractures in Ethiopia: A Randomized Control Trial.",
+      "authors": [
+        "Hailu S",
+        "Gebreyohannes M",
+        "Gebrehana E",
+        "Zewdneh B",
+        "O'Marr JM",
+        "Niknam K",
+        "Zirkle L",
+        "Cevallos N",
+        "Morshed S",
+        "Hobson S"
+      ],
+      "authors_short": "Hailu S, Gebreyohannes M, et al.",
+      "journal": "Journal of orthopaedic trauma",
+      "journal_abbrev": "J Orthop Trauma",
+      "year": "2026",
+      "abstract": "OBJECTIVES: To compare the effectiveness of colloidal silver, Dakin's 0.025% bleach, and normal saline irrigation in preventing fracture-related infection (FRI) in patients with open tibia or femur fractures in Ethiopia. DESIGN: Randomized controlled trial. SETTING: Two academic referral centers in Ethiopia (Addis Ababa and Hawassa). PATIENT SELECTION CRITERIA: Adults \u226518 years with open tibia or femur fractures (OTA/AO 32 or 42, IO1-IO4; Gustilo-Anderson I-IIIB) enrolled March 2018-December 2022, with intervention within 7 days of injury. Excluded were Gustilo-Anderson IIIC fractures, retained hardware, osteomyelitis, or immunocompromised status. OUTCOME MEASURES AND COMPARISONS: The primary outcome was FRI at 12 months, compared across treatment groups, with identification of infection risk factors and time-to-event analysis. RESULTS: Included were 208 patients (colloidal silver: n=68, age 33.3 years, 80.6% male; bleach: n=68, age 31.8 years, 79.4% male; normal saline: n=72, age 33.5 years, 79.4% male). 53 (25.5%) developed a FRI at 12 months. Infection rates were 26.5% (18/68) for colloidal silver, 20.6% (14/68) for bleach, and 29.2% (21/72) for normal saline (p=0.49). Debridement after 24 hours was the only significant risk factor for infection (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). No significant difference in time to infection was found between normal saline and colloidal silver (HR: 0.90, 95% CI: 0.48-1.68, p=0.735) or bleach (HR: 0.67, 95% CI: 0.34-1.32, p=0.244). CONCLUSIONS: In patients with open tibia or femur fractures in Ethiopia, choice of irrigation solution (colloidal silver, Dakin's 0.025% bleach, or normal saline) was not associated with fracture-related infection risk. Delayed debridement greater than 24 hours was the only factor independently associated with increased infection odds (OR: 2.15, 95% CI: 1.06-4.35, p=0.034). LEVEL OF EVIDENCE: Level II.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196467/",
+      "score": 79,
+      "score_reasoning": "Well-designed RCT comparing irrigation solutions for open fracture infection prevention in a resource-limited setting, addressing a clinically important question with 208 patients and 12-month follow-up in a high-impact trauma journal.",
+      "bullets": [
+        "In adults with open tibia or femur fractures, irrigation with colloidal silver, dilute bleach, or normal saline produced similar infection rates at 12 months.",
+        "Debridement delayed beyond 24 hours was the only factor that independently doubled the odds of fracture-related infection.",
+        "For open long bone fractures, timely debridement matters more than irrigation solution choice when trying to prevent infection."
+      ]
+    },
+    {
+      "pmid": "43216149",
+      "title": "Lateral extra-articular augmentation is associated with lower graft rupture after primary ACL reconstruction in rugby players: A retrospective cohort study of 742 knees.",
+      "authors": [
+        "Santamaria F",
+        "Dellavite M",
+        "Ayata M",
+        "Wehbe H",
+        "Sonnery-Cottet V",
+        "Vieira TD",
+        "Sonnery-Cottet B"
+      ],
+      "authors_short": "Santamaria F, Dellavite M, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To determine graft rupture rates after primary anterior cruciate ligament reconstruction (ACLR) in rugby players and to evaluate whether adding a lateral extra-articular procedure (LEAP) is associated with lower graft rupture and reoperation. METHODS: This retrospective single-centre cohort stratified rugby players into ACLR combined with a LEAP (anterolateral ligament reconstruction or modified Lemaire tenodesis) versus isolated ACLR. The primary endpoint was graft rupture; secondary endpoints were reoperation, secondary medial meniscectomy, and contralateral native-ACL rupture. Kaplan-Meier estimation, the log-rank test, and multivariable Cox regression were used, censored at 96 months. Sensitivity analyses were restricted to the period of concurrent use (2009-2019) and to hamstring grafts. RESULTS: Overall, 742 knees in 686 patients were analysed (422 ACLR\u2009+\u2009LEAP; 320 isolated). Within 96 months, graft rupture occurred in 20 knees (4.7%) after ACLR\u2009+\u2009LEAP and 51 (15.9%) after isolated ACLR; the 8-year graft-rupture-free rate was 94.8% versus 84.0% (p\u2009<\u20090.001). Isolated ACLR (adjusted hazard ratio [HR], 3.10; 95% confidence interval [CI], 1.84-5.44) and age <25 years (HR, 4.09) were associated with graft rupture; the association with isolated ACLR persisted in the era-restricted (HR, 2.66) and hamstring-only (HR, 2.75) analyses. Reoperation was lower after ACLR\u2009+\u2009LEAP (6.4% vs. 11.9%; HR, 2.37; 95% CI, 1.41-4.06), a difference that persisted in the era-restricted analysis (HR, 2.25) and was attenuated among hamstring constructs (HR, 1.40). Secondary medial meniscectomy did not differ significantly (3.1% vs. 6.6%); contralateral native-ACL rupture was 9.2% versus 12.1%. CONCLUSION: In rugby players, ACLR combined with a lateral extra-articular procedure was associated with lower graft rupture and reoperation over 8 years than isolated ACLR; the association with graft rupture persisted when the comparison was restricted to a common surgical era and to hamstring grafts. Younger age was the main patient-related factor associated with graft rupture. LEVEL OF EVIDENCE: Level III, retrospective comparative cohort study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43216149/",
+      "score": 77,
+      "score_reasoning": "Large retrospective cohort study (n=742) demonstrating significantly lower graft rupture rates with lateral extra-articular augmentation after primary ACLR in rugby players, with Kaplan-Meier analysis up to 96 months providing strong sport-specific evidence.",
+      "bullets": [
+        "In rugby players, adding a lateral extra-articular procedure to ACL reconstruction cut the 8-year graft rupture rate from 15.9% to 4.7%.",
+        "Players under 25 years old had four times the graft rupture risk regardless of surgical technique, making them the highest-priority group for augmentation.",
+        "Reoperation rates were also lower with the combined procedure, supporting routine lateral augmentation in this high-demand collision sport population."
+      ]
+    },
+    {
+      "pmid": "43230929",
+      "title": "Low graft rerupture and revision rates at mid- to long-term follow-up after combined anterior cruciate ligament reconstruction and lateral extra-articular tenodesis in athletes: A systematic review and meta-analysis.",
+      "authors": [
+        "Ade-Conde M",
+        "Kamel L",
+        "Khandor A",
+        "Sritharan P",
+        "Hali K",
+        "Macciacchera M",
+        "Daud A",
+        "Abouali J"
+      ],
+      "authors_short": "Ade-Conde M, Kamel L, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: To evaluate mid- to long-term clinical outcomes and sport participation after primary anterior cruciate ligament reconstruction (ACLR) with lateral extra-articular tenodesis (LET) in athletic populations. METHODS: MEDLINE, PubMed and Embase were searched from inception to 6 October 2026. Studies reporting outcomes at a mean or median follow-up of \u22655 years after primary ACLR with LET in explicitly identified athletic or pivoting-sport populations were included. Graft rerupture, revision ACLR, residual Grade\u2009\u2265\u20092 pivot shift and anterior laxity were pooled using random-effects meta-analysis. Comparative graft failure was summarized using risk ratios (RRs) and patient-reported outcomes were summarized using sample-size-weighted means. RESULTS: Nineteen studies were included, with a weighted mean follow-up of 7.1 years (range: 5.0-24.0). Weighted mean age was 23.6 years, and 80.9% of patients were male. Across five studies, pooled graft rerupture was 4.0% (95% confidence interval [CI]: 2.7%-5.7%) at a weighted follow-up of 9.7 years. Across nine studies, pooled revision ACLR was 5.0% (95% CI, 2.8%-9.0%) at a weighted follow-up of 9.1 years. Residual Grade \u22652 pivot shift was 1.6% (95% CI: 0.5%-4.8%), and weighted mean side-to-side anterior laxity was 1.4\u2009mm (range: 0.2-2.2\u2009mm). Weighted mean postoperative Lysholm, subjective International Knee Documentation Commitee and Tegner Activity Scale scores were 92.2, 88.3 and 6.4, respectively. No statistically significant difference in study-defined clinical graft failure was observed between ACLR with LET and isolated ACLR (RR: 0.32, 95% CI: 0.04-2.70; I2\u2009=\u200962.1%). CONCLUSION: Primary ACLR with LET demonstrated pooled graft rerupture and revision rates of 4.0% and 5.0% at weighted follow-ups of 9.7 and 9.1 years, respectively, alongside favourable knee stability and functional outcomes in athletes. These findings provide useful long-term outcome estimates to guide patient counselling and surgical decision making in athletic populations. However, comparative evidence remains inconclusive regarding whether LET reduces long-term graft failure relative to isolated ACLR. LEVEL OF EVIDENCE: Level IV.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43230929/",
+      "score": 76,
+      "score_reasoning": "Rigorous ESSKA-AFAS formal consensus on Achilles tendon rupture management involving 36 international experts with structured Delphi methodology, providing practical Grade A-D recommendations directly applicable to general orthopaedic surgeons.",
+      "bullets": [
+        "In athletes undergoing ACL reconstruction with lateral extra-articular tenodesis, graft rerupture rate was 4% and revision rate was 5% at roughly 9 years follow-up.",
+        "Knee stability was well maintained, with residual grade 2 or higher pivot shift in only 1.6% of patients and mean side-to-side laxity of 1.4 mm.",
+        "Whether adding a lateral tenodesis actually reduces long-term graft failure compared to isolated ACL reconstruction remains unproven, so counselling should reflect that uncertainty."
+      ]
+    },
+    {
+      "pmid": "43228128",
+      "title": "Reverse Shoulder Arthroplasty for Massive Rotator Cuff Tear without Arthritis: Mid-Term Outcomes and Predictors of Clinically Significant Improvement.",
+      "authors": [
+        "Schmidt RC",
+        "Hung VT",
+        "Kucharik MP",
+        "Konapala A",
+        "Likine E",
+        "Ranson WA",
+        "Christmas KN",
+        "Simon P",
+        "Frankle MA"
+      ],
+      "authors_short": "Schmidt RC, Hung VT, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "BACKGROUND: While reverse shoulder arthroplasty (rTSA) is a common treatment option for patients with irreparable massive rotator cuff tears without glenohumeral osteoarthritis (MCT), predicting which patients derive substantial benefit can be difficult when compared to other indications. The purpose of our study was to define mid-term outcomes after rTSA for MCT and use clinically significant outcome thresholds to determine factors that make patients more likely to achieve an excellent outcome. METHODS: All rTSA done by a single surgeon from 2009-2022 for MCT (Hamada 1-3) with a minimum follow-up of 24 months were included. Implants were the Enovis Reverse\u00ae Shoulder Prosthesis from 2009-2017 and the AltiVate Reverse\u00ae from 2017-2022. American Shoulder and Elbow Surgeons (ASES) scores and other outcomes were collected preoperatively and at each postoperative visit. This data was analyzed to establish outcomes in this cohort. Using patient satisfaction (0-10) as an external anchor, we derived substantial clinical benefit (SCB) and patient acceptable symptom state (PASS) thresholds by anchor-based receiver operating characteristic (ROC) analysis of ASES scores. Univariate and multivariate analyses were conducted to identify preoperative predictors of SCB and PASS. RESULTS: A total of 195 rTSA for MCT were included. Mean follow up was 75.0 \u00b1 36.2 months. The cohort experienced improvements in ASES score (p<0.001) with a mean final ASES of 69.3 \u00b1 22.3. In our cohort, 18.4% of patients reported low satisfaction (1-5 on a 10-point scale) at final follow up. SCB threshold was an improvement of 29.2 in ASES score, which was achieved by 53.6%. When comparing those who met SCB threshold to those who did not, univariable and multivariable regression identified those with low preoperative ASES score (p = 0.02) and low preoperative external rotation (p = 0.03) as more likely to achieve SCB. No other preoperative demographics, comorbidities, imaging characteristics, or ranges of motion were significant on both analyses. CONCLUSION: At midterm follow-up of rTSA for MCT using the Enovis reverse shoulder platform, low preoperative ASES was associated with higher chance of attaining SCB, suggesting that patients with greater preoperative disability are the most likely to greatly benefit from surgery. Final ASES scores and satisfaction were inferior to previously published data after rTSA for this indication. This adds to the growing evidence that rTSA performed for MCT achieves less predictable final outcomes than GHOA or CTA. Preoperative ASES score could be a helpful metric for counseling patients with high preoperative function and MCT on their reduced likelihood to be highly satisfied with their result after rTSA.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43228128/",
+      "score": 70,
+      "score_reasoning": "Large retrospective cohort (n=195) defining mid-term outcomes and clinically significant improvement thresholds (SCB and PASS) for reverse shoulder arthroplasty in massive rotator cuff tears, with anchor-based ROC methodology for outcome interpretation.",
+      "bullets": [
+        "At mid-term follow-up, reverse shoulder arthroplasty for massive rotator cuff tear without arthritis left nearly one in five patients with low satisfaction, and only half achieved a meaningful improvement in shoulder scores.",
+        "Patients with worse preoperative shoulder function and lower preoperative external rotation were most likely to gain substantial benefit from surgery.",
+        "Patients with high preoperative function and a massive cuff tear should be counseled that reverse shoulder arthroplasty is less likely to leave them highly satisfied compared to those undergoing the procedure for arthritis or cuff tear arthropathy."
+      ]
+    },
+    {
+      "pmid": "43210160",
+      "title": "The Use of Electrodiagnostic Studies to Refine Indications and Assess Outcomes of Supercharged End-to-Side Anterior Interosseous-to-Ulnar Nerve Transfer for Advanced Nontraumatic Ulnar Neuropathy: When Is It Too Late?",
+      "authors": [
+        "Castanov V",
+        "Mansouri J",
+        "Wong N",
+        "Bateman EA",
+        "Ross D",
+        "Miller T",
+        "Larocerie-Salgado J",
+        "Pripotnev S"
+      ],
+      "authors_short": "Castanov V, Mansouri J, et al.",
+      "journal": "The Journal of hand surgery",
+      "journal_abbrev": "J Hand Surg Am",
+      "year": "2026",
+      "abstract": "PURPOSE: We aimed to determine whether electromyography (EMG) can provide objective evidence of donor nerve contribution after supercharged end-to-side (SETS) anterior interosseous nerve (AIN) to ulnar motor nerve transfer, and to identify electrodiagnostic testing (EDX) parameters that predict meaningful ulnar-innervated hand intrinsic muscle reinnervation. METHODS: We performed a retrospective cohort study of patients who underwent SETS AIN-to-ulnar motor nerve transfer for advanced nontraumatic ulnar neuropathy at a tertiary referral center between 2014 and 2024. Inclusion required preoperative and postoperative EDX and at least 6 months of postoperative follow-up. Outcomes included ulnar-innervated hand intrinsic muscle strength, compound muscle action potential amplitudes of first dorsal interosseous and abductor digiti minimi, and EMG evidence of nascent motor unit recruitment. In addition to conventional EMG, testing during resisted forearm pronation was used to preferentially activate the donor AIN. Associations between preoperative EDX findings and postoperative reinnervation were evaluated. RESULTS: Ninety-three patients (mean age, 62.6 years) were included, with a mean follow-up of 16.4 months. Mean time to recovery of Medical Research Council grade \u22653 strength in ulnar-innervated intrinsic muscles was 10-11 months. Compound muscle action potential amplitudes showed modest postoperative improvement. Postoperative nascent motor unit potentials were identified in 78% of patients. Seventy-three percent of patients demonstrated increased recruitment during resisted pronation, supporting donor nerve contribution. Preoperative fibrillation potentials and positive sharp waves were associated with a higher likelihood of postoperative nascent motor unit recruitment, whereas diabetes mellitus and polyneuropathy were associated with reduced electrophysiologic recovery. CONCLUSIONS: Preoperative EDX findings may help identify muscles that retain reinnervation potential and refine patient selection for SETS AIN-to-ulnar motor nerve transfer. Dynamic EMG during donor-activating maneuvers may provide supportive evidence of donor AIN participation; however, the relative contributions of donor and native ulnar axons cannot be determined with certainty using current clinical electrodiagnostic methods. This ongoing controversy warrants further prospective investigation. TYPE OF STUDY/LEVEL OF EVIDENCE: Therapeutic IV.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43210160/",
+      "score": 66,
+      "score_reasoning": "Novel biomechanical cadaveric study defining critical posterior glenoid defect size at the anatomically correct 8 o'clock position for posterior shoulder instability, directly informing surgical decision-making for bone grafting thresholds.",
+      "bullets": [
+        "In patients with advanced ulnar neuropathy treated with supercharged end-to-side nerve transfer, 78% showed electrical signs of reinnervation and most regained functional hand intrinsic strength by 10 to 11 months postoperatively.",
+        "Preoperative fibrillation potentials and positive sharp waves predicted better reinnervation, while diabetes and polyneuropathy were associated with worse electrical recovery, helping refine patient selection.",
+        "EMG during resisted forearm pronation can support donor nerve contribution in about 73% of cases, giving surgeons an objective tool to assess whether the transferred nerve is working."
+      ]
+    },
+    {
+      "pmid": "43198732",
+      "title": "Mid-Term Survivorship of Pyrolytic Carbon Shoulder Hemiarthroplasties versus Metallic Hemiarthroplasties and Total Shoulder Arthroplasties in Young Patients with Osteoarthritis: Results from the New Zealand Joint Registry.",
+      "authors": [
+        "Bolam SM",
+        "Buckley N",
+        "Dalgleish A",
+        "Frampton CMA",
+        "Poon PC",
+        "Gao R"
+      ],
+      "authors_short": "Bolam SM, Buckley N, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "HYPOTHESIS AND BACKGROUND: Optimal implant selection in young patients under 60 years with glenohumeral osteoarthritis remains a clinical dilemma for orthopedic surgeons. Implant choice includes anatomic total shoulder arthroplasty (aTSA), reverse total shoulder arthroplasty (rTSA) or metallic hemiarthroplasty (HA). Recently, there has been increasing use of pyrolytic carbon (pyrocarbon) hemiarthroplasty (PyC HA), despite scarce clinical data reporting on mid- or long-term outcomes. The aim of this registry-based study was to compare mid-term (5-year) implant survivorship, revision risk and reasons for revision between PyC HA, metallic HA, aTSA and rTSA. METHODS: Data from the New Zealand Joint Registry between 2002 and 2023 was used to identify 968 patients under 60 years with glenohumeral osteoarthritis who underwent either: PyC HA (13.3%), metallic HA (9.2%), rTSA (10.5%) or aTSA (66.9%). Revision-free implant survival and functional outcomes (Oxford Shoulder Score [OSS] at 6-months and 5-years) were adjusted by age, American Society of Anesthesiologists (ASA) grade, sex, and surgeon volume for inter-group comparisons. RESULTS: Five-year revision-free implant survival was 86.0%, 94.4%, 93.8%, 95.9% for the metallic HA, PyC HA, aTSA,and rTSA groups, respectively. After adjusted analysis, the revision risk was 3.28 higher in metallic HA compared to the rTSA (adjusted hazard ratio (HR) 3.28, 95% CI 1.12-9.6; p=0.030). There was a trend towards superiority for both aTSA (p=0.06) and PyC HA (p=0.11), implants compared to metallic HA, however this did not reach significance (p>0.05). The most common reasons for revision were glenoid erosion (40.7%) in the metallic HA group, joint over-stuffing / rotator cuff impingement (80.0%) for PyC HA, deep infection (50.0%) for rTSA and aseptic loosening (41.7%) for aTSA. The average OSS was lower in HA compared to aTSA at 6 months post-operatively (33.3 vs. 38.3, p<0.01). However, at 5 years, mean OSS was higher in PyC HA compared to metallic HA and rTSA (45.6, 39.2 vs. 36.8, respectively, p=0.026). CONCLUSIONS: Overall, we found robust mid-term survivorship for PyC HA implants at 5 years (94.4%) in young patients under 60 years with glenohumeral osteoarthritis. There was a trend towards higher risk of revision with metallic HA (86.0% 5-year survivorship) in comparison to PyC HA, although this did not reach significance. Revision-free survival was similar to PyC HA in the aTSA (93.8%) and rTSA (95.9%). However, PyC HA had superior functional outcomes at 5-years in comparison to rTSA and metallic HA. Further studies should investigate long-term outcomes of PyC HA in young patients with glenohumeral osteoarthritis.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198732/",
+      "score": 65,
+      "score_reasoning": "Registry-based study (n=968) comparing PyC hemiarthroplasty, metallic hemiarthroplasty, aTSA, and rTSA in young patients (<60 years) with glenohumeral osteoarthritis, addressing a clinically challenging implant selection decision with mid-term survivorship data.",
+      "bullets": [
+        "In patients under 60 with glenohumeral osteoarthritis, pyrocarbon hemiarthroplasty reached 94.4% five-year survival, comparable to total shoulder arthroplasty (93.8%) and reverse total shoulder arthroplasty (95.9%), while metallic hemiarthroplasty had the lowest survival at 86.0%.",
+        "Pyrocarbon hemiarthroplasty produced better five-year functional scores than both metallic hemiarthroplasty and reverse total shoulder arthroplasty, though the most common reason for its revision was joint overstuffing or rotator cuff impingement.",
+        "For young patients requiring shoulder arthroplasty, pyrocarbon hemiarthroplasty is a viable glenoid-sparing option with mid-term survivorship and function comparable to total shoulder arthroplasty, avoiding the glenoid erosion that limits metallic hemiarthroplasty."
+      ]
+    },
+    {
+      "pmid": "43210056",
+      "title": "The Change in Center of Rotation After Reverse Total Shoulder Arthroplasty: Can It Actually Be Lateralized and Does It Correlate With Patient-Determined Outcomes and Complications?",
+      "authors": [
+        "Baumgarten KM",
+        "Max C",
+        "Twitero W",
+        "Stiff S"
+      ],
+      "authors_short": "Baumgarten KM, Max C, et al.",
+      "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+      "journal_abbrev": "J Am Acad Orthop Surg",
+      "year": "2027",
+      "abstract": "INTRODUCTION: The Grammont reverse total shoulder arthroplasty (RTSA) intentionally medialized the center of rotation (COR) of the glenohumeral joint. Later generation designs introduced the concept of lateralization. The primary hypothesis was that all RTSA procedures, regardless of the amount of humeral lateralization that occurred postoperatively or the use of augmented/lateralized baseplates, would still have a medialized COR. Secondary hypotheses were that lateralized/augmented baseplates would have less medialization of the COR compared with standard baseplates, and that the change in COR would correlate with patient-reported outcomes, and incidence and types of complications. METHODS: Preoperative and postoperative radiographs from RTSA patients were used to calculate the (1) change in the COR and (2) medial-to-lateral humeral translation. The Western Ontario Osteoarthritis Score (WOOS), American Shoulder and Elbow Surgeons (ASES) score, and Single Assessment Numeric Evaluation (SANE) score were recorded at baseline and 2 years. RESULTS: Two hundred sixty-seven patients were included. All patients had a medialized COR after RTSA. A strong inverse relationship was observed between the change in COR and humeral translation (R = -0.71; P < 0.0001). Patients with lateralized/augmented baseplates had less medialization of the COR compared with baseplates without lateralization/augmentation (17 vs. 23 mm; P < 0.0001). Weak and very weak inverse correlations were observed between the amount of medialization of the COR and WOOS, SANE, and ASES scores. No association was observed between COR medialization and incidence/types of complications. CONCLUSION: We must clearly define what we are referring to when we discuss lateralization after RTSA. While the humerus is often lateralized, the COR is not lateralized even when using \"lateralized constructs.\" Rather, the COR is \"less medialized\" or \"relatively lateralized\" when using augmented/lateralized baseplates compared with standard baseplates. Less medialization of the COR resulted in mildly improved patient-reported outcomes. No association was found between COR medialization and incidence or types of complications. LEVEL OF EVIDENCE: III Retrospective Comparative Study.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43210056/",
+      "score": 63,
+      "score_reasoning": "Prospective multicentre study (n=180) evaluating concordance between preoperative CT-based patient-specific instrumentation planning and intraoperative bone resections in individualized TKA, demonstrating high concordance with direct implications for personalized TKA planning.",
+      "bullets": [
+        "In 267 patients undergoing reverse total shoulder arthroplasty, the center of rotation was medialized in every case, including those with lateralized or augmented baseplates.",
+        "Lateralized and augmented baseplates reduced the degree of medialization compared to standard baseplates (17 mm vs. 23 mm), but did not achieve true lateralization of the center of rotation.",
+        "Less medialization correlated with mildly better patient-reported outcomes, but center of rotation position had no association with complication rates or types."
+      ]
+    },
+    {
+      "pmid": "43204662",
+      "title": "Five-Year Longitudinal Magnetic Resonance Imaging and Clinical Outcomes After Platelet-Rich Plasma Injection for Lateral Epicondylitis.",
+      "authors": [
+        "Suzuki T",
+        "Hayakawa K",
+        "Matsumura N",
+        "Sato K",
+        "Nakamura M",
+        "Iwamoto T"
+      ],
+      "authors_short": "Suzuki T, Hayakawa K, et al.",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "journal_abbrev": "J Bone Joint Surg Am",
+      "year": "2026",
+      "abstract": "BACKGROUND: Long-term outcomes after platelet-rich plasma (PRP) treatment for lateral epicondylitis remain unclear. We previously reported 2-year outcomes after PRP injection. This study extended follow-up of the original cohort to 5 years. METHODS: Thirty-five patients treated with PRP (mean age, 53 years; 26 male; all of Japanese ethnicity) completed the 60-month follow-up. Magnetic resonance imaging (MRI) and clinical scores were assessed before treatment and at 1, 3, 6, 12, 18, 24, 30, 36, 42, 48, 54, and 60 months post-injection. RESULTS: The mean MRI score was 2.30 before injection, first decreased significantly at 3 months, and reached 0.32 at 24 months. It remained stable (0.37) through 60 months. All 11 patients with an abnormal MRI score at 24 months remained abnormal at 60 months. Clinical scores improved by 1 month and plateaued after 12 months. CONCLUSIONS: A single PRP injection resulted in favorable long-term outcomes. These findings suggest that MRI findings at 24 months may help to predict long-term structural outcomes. LEVEL OF EVIDENCE: Therapeutic Level IV. See Instructions for Authors for a complete description of levels of evidence.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43204662/",
+      "score": 61,
+      "score_reasoning": "Multicenter retrospective cohort (n=53) identifying the CALLY index as a strong predictor of two-stage revision failure for PJI after revision TKA, with high AUC (0.969) suggesting a useful preoperative screening tool.",
+      "bullets": [
+        "A single PRP injection for lateral epicondylitis produced clinical improvement by 1 month and stable tendon healing on MRI from 24 months out to 5 years.",
+        "Patients with persistent abnormal MRI findings at 24 months did not improve structurally by 5 years, making the 2-year MRI a useful decision point.",
+        "These findings apply to middle-aged adults with lateral epicondylitis and support PRP as a durable option, while flagging non-healers early for further management."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2026-12-23T10:01:43.714719-07:00"
+}
