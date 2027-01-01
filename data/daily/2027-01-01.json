@@ -1,0 +1,336 @@
+{
+  "brief_date": "2027-01-01",
+  "brief_date_display": "Friday, January 01",
+  "candidates": [
+    {
+      "pmid": "43263932",
+      "title": "Reconstructing Pain Management: A Randomized, Placebo-Controlled Trial of Opioids for Breakthrough Pain After Anterior Cruciate Ligament Reconstruction.",
+      "authors": [
+        "Darville G",
+        "Collins AK",
+        "Haley RM",
+        "Bailey EP",
+        "Seilern Und Aspang J",
+        "King BW",
+        "Marvin D",
+        "Xerogeanes JW"
+      ],
+      "authors_short": "Darville G, Collins AK, et al.",
+      "journal": "The American journal of sports medicine",
+      "journal_abbrev": "Am J Sports Med",
+      "year": "2027",
+      "abstract": "BACKGROUND: Opioids remain commonly prescribed for breakthrough pain after anterior cruciate ligament reconstruction (ACLR), representing an opportunity to minimize opioid exposure. PURPOSE: To evaluate whether opioids for breakthrough pain improve pain control compared with placebo in patients undergoing ACLR with a standardized opioid-sparing multimodal analgesic protocol. STUDY DESIGN: Randomized controlled trial; Level of evidence, 1. METHODS: A total of 100 patients undergoing primary ACLR with all-soft tissue quadriceps tendon (ASTQT) autograft were randomized to receive either 5 mg oxycodone or matched placebo as breakthrough tablets for pain >6 on the visual analog scale (VAS), in addition to a standardized regimen of acetaminophen, naproxen, and preoperative nerve block. Each patient also received rescue tablets to be used only if pain was >8 on the VAS and persisted despite breakthrough tablet usage (nonopioid arm: 5 mg oxycodone; opioid arm: placebo). The primary outcome was VAS pain score, recorded daily for 6 postoperative days; secondary outcomes included the number of breakthrough and rescue tablets consumed. Statistical comparisons were performed using 2-sample t tests for continuous variables and chi-square tests for categorical variables, with significance set at a P value <.05. RESULTS: In total, 98 patients (49 per group) were included. Baseline characteristics (mean age, 21.6 \u00b1 6.3 years; 51% female; mean body mass index, 23.8 \u00b1 3.7 kg/m2) did not differ between groups. Pain data were available for 40 patients in the opioid group and 43 in the placebo group. Model-based mean VAS scores over postoperative days 0 to 6 were 3.6 (95% CI, 3.1 to 4.0) for the opioid group and 3.5 (95% CI, 3.2 to 4.1) for the placebo group, with a mean difference of 0.1 (95% CI, -0.5 to 0.8; P = .185). Model-based means were also estimated for each individual postoperative day and ranged from 4.7 (95% CI, 4.1 to 5.2) to 2.6 (95% CI, 2.1 to 3.2) in the opioid group and from 5.1 (95% CI, 4.5 to 5.6) to 2.8 (95% CI, 2.3 to 3.4) in the placebo group, with overlapping confidence intervals and no significant difference on any day (P \u2265 .28 for all daily comparisons). The median breakthrough tablet use was 1 (IQR, 4) in the opioid group versus 0.5 (IQR, 2) in the placebo group (P = .075), with median rescue medication use being similar in both groups (1.0 vs 1.0; P = .84). CONCLUSION: In patients undergoing ASTQT autograft ACLR with a standardized multimodal analgesic regimen, the addition of opioids for breakthrough pain did not provide superior pain control or reduce the need for rescue medication compared with placebo. REGISTRATION: NCT04285853 (ClinicalTrials.gov identifier).",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43263932/",
+      "score": 88,
+      "score_reasoning": "Level 1 RCT with 100 patients directly addressing opioid prescribing after ACLR\u2014a highly relevant, practice-changing topic with strong study design and immediate clinical applicability.",
+      "bullets": [
+        "In young patients undergoing ACL reconstruction with quadriceps tendon autograft, adding opioids for breakthrough pain produced the same pain scores as placebo when a multimodal regimen of acetaminophen, naproxen, and a preoperative nerve block was used.",
+        "Opioid tablets did not reduce rescue medication use compared to placebo, meaning patients needed the same amount of additional pain relief regardless of whether opioids were available.",
+        "Orthopaedic surgeons can consider omitting routine opioid prescriptions for breakthrough pain after ACL reconstruction when a standardized multimodal protocol is in place."
+      ]
+    },
+    {
+      "pmid": "43263934",
+      "title": "Improved Graft Survival in Revision Anterior Cruciate Ligament Reconstruction Over 20 Years: A Cohort Study of 958 Revisions.",
+      "authors": [
+        "Santamaria F",
+        "Ayata M",
+        "Wehbe H",
+        "Campos JP",
+        "Vieira TD",
+        "Sonnery-Cottet B"
+      ],
+      "authors_short": "Santamaria F, Ayata M, et al.",
+      "journal": "The American journal of sports medicine",
+      "journal_abbrev": "Am J Sports Med",
+      "year": "2027",
+      "abstract": "BACKGROUND: Failure after revision anterior cruciate ligament reconstruction (rACLR) remains a major challenge, with reported graft rupture rates of 10% to 15%. Lateral extra-articular procedures (LEAPs) reduce graft rupture risk, and the posterior horn of the medial meniscus is a key secondary stabilizer, yet the impact of systematic posteromedial assessment and repair on graft survival in large revision cohorts remains poorly defined. PURPOSE: To evaluate the 20-year evolution of graft survival after rACLR and to determine whether contemporary surgical strategies, specifically LEAP and systematic posteromedial meniscus management, are associated with reduced graft failure. STUDY DESIGN: Cohort study; Level of evidence, 2. METHODS: This retrospective cohort study included 958 consecutive rACLRs performed in adult patients (\u226518 years of age) between 2003 and 2023. Knees were classified according to surgical strategy, with surgical period (before vs after October 2012) used to contextualize the progressive adoption of contemporary techniques. Graft survival was analyzed using Kaplan-Meier methods with administrative censoring at 10 years, log-rank tests, and multivariate Cox regression adjusted for age, sex, and graft type. RESULTS: The mean age at revision was 28.7 \u00b1 7.6 years, and 751 cases (78.4%) were male. At 10 years, the overall graft failure rate was 4.8% (95% CI, 3.5%-6.5%), decreasing from 6.9% before October 2012 to 3.9% thereafter. Graft survival differed significantly according to surgical strategy (log-rank P = .044), which remained independently associated with graft failure after adjustment for age, sex, and graft type (global P = .047). Isolated rACLR carried a 3-fold higher risk than rACLR combining a LEAP with contemporary posteromedial meniscus management (hazard ratio [HR], 3.02; 95% CI, 1.22-8.17). Age \u226425 years at revision was also independently associated with graft failure (HR, 2.83; 95% CI, 1.44-5.88; P = .002). CONCLUSION: Graft survival after rACLR has improved substantially over the past 2 decades, primarily in association with the adoption of contemporary surgical strategies combining LEAP and systematic posteromedial meniscus management rather than with surgical period alone. Younger age at revision remains an independent risk factor for graft failure.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43263934/",
+      "score": 84,
+      "score_reasoning": "Large cohort of 958 revision ACLRs over 20 years in a high-impact journal demonstrating significantly improved graft survival with contemporary techniques including LEAP and posteromedial meniscus management, directly informing revision ACL surgical strategy.",
+      "bullets": [
+        "Adding a lateral extra-articular procedure plus posteromedial meniscus repair to revision ACL reconstruction reduced 10-year graft failure risk threefold compared to isolated revision reconstruction.",
+        "Patients aged 25 or younger at the time of revision ACL reconstruction are nearly three times more likely to re-rupture their graft, regardless of surgical technique used.",
+        "Overall 10-year graft failure after revision ACL reconstruction dropped from 6.9% to 3.9% as combined lateral augmentation and posteromedial meniscus management became routine practice."
+      ]
+    },
+    {
+      "pmid": "43263911",
+      "title": "The 2026 formal EU-US ACL rehabilitation consensus: An ESSKA-AOSSM-AASPT initiative. Part I-Prevention, non-operative treatment and pre-rehabilitation.",
+      "authors": [
+        "Prill R",
+        "Paterno M",
+        "Apseloff NA",
+        "Arundale AJH",
+        "Briem K",
+        "Buckthorpe M",
+        "Cobian D",
+        "Villa FD",
+        "Ek\u00e5s GR",
+        "G\u00fcnther D",
+        "Giordano A",
+        "Grindem H",
+        "Senorski EH",
+        "Irrgang J",
+        "Janosky J",
+        "Kr\u00f3likowska A",
+        "Lesniak B",
+        "Lott A",
+        "Schmitt LC",
+        "Sheean AJ",
+        "Shing E",
+        "Sonnery-Cottet B",
+        "Tscholl PM",
+        "van Melick N",
+        "Wong S",
+        "Zwolski C",
+        "Bode L",
+        "Butler L",
+        "Gokeler A",
+        "Grassi A",
+        "Janssen RPA",
+        "Johnson JL",
+        "Jones H",
+        "Manske RC",
+        "Ostojic M",
+        "Rambaud AJM",
+        "Wellsandt E",
+        "Hantes M",
+        "Beaufils P",
+        "Musahl V",
+        "Patt T"
+      ],
+      "authors_short": "Prill R, Paterno M, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2027",
+      "abstract": "PURPOSE: The purpose of Part I of this European Union-United States (EU-US) formal consensus on anterior cruciate ligament (ACL) rehabilitation was to provide evidence-informed recommendations regarding ACL injury prevention, secondary prevention, rehabilitation management of non-operated ACL tears and prehabilitation before ACL reconstruction. METHODS: This consensus followed the European Society of Sports Traumatology, Knee Surgery and Arthroscopy (ESSKA) formal consensus methodology. For this combined ESSKA-American Orthopaedic Society for Sports Medicine (AOSSM)-American Academy of Sports Physical Therapy (AASPT) initiative, experts from Europe and the United States, including 14 physical therapists and rehabilitation specialists, 13 orthopaedic surgeons and 1 sports medicine physician, participated in the project. A Steering Group established key clinical questions, screened the available evidence, and proposed statements and grades of recommendation. An independent Rating Group assessed the statements using a two-round Likert-scale rating process. Final documents underwent peer review by 15 European orthopaedic societies, ensuring geographical applicability. RESULTS: Consensus was achieved regarding primary and secondary prevention strategies, rehabilitation management of non-operated ACL tears and prehabilitation before ACL reconstruction. Prevention programmes incorporating neuromuscular training, strengthening, balance and movement quality exercises were supported. Selected individuals may be successfully managed without reconstruction when appropriate rehabilitation principles are applied. Prehabilitation prior to ACL reconstruction should focus on restoration of knee function, including reduction of effusion, optimization of range of motion, neuromuscular control and patient preparation for surgery. CONCLUSION: The first part of this international formal consensus provides recommendations regarding ACL injury prevention, secondary prevention, non-operative treatment of ACL injuries and pre-rehabilitation before ACL reconstruction, which can be directly implemented as state-of-the-art evidence into clinical practice. LEVEL OF EVIDENCE: Level I, consensus.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43263911/",
+      "score": 80,
+      "score_reasoning": "International multicenter ESSKA-AOSSM-AASPT formal consensus on ACL rehabilitation prevention and prehabilitation carries high clinical relevance and broad applicability with strong methodological rigor and expert endorsement.",
+      "bullets": [
+        "Neuromuscular training programs combining strengthening, balance, and movement quality exercises are recommended for both primary and secondary ACL injury prevention.",
+        "Selected patients with ACL tears can be managed without surgery when structured rehabilitation principles are applied consistently.",
+        "Before ACL reconstruction, prehabilitation should prioritize resolving effusion, restoring range of motion, and improving neuromuscular control to optimize surgical readiness."
+      ]
+    },
+    {
+      "pmid": "43239663",
+      "title": "Particulated costal allocartilage-augmented microfracture improves magnetic resonance imaging-based repair and yields more hyaline-like repair tissue in patients aged 50 years or older with or without high tibial osteotomy: A multicenter randomised controlled trial.",
+      "authors": [
+        "Chung K",
+        "Chae DS",
+        "Chung JY",
+        "Lee JK",
+        "Park YB",
+        "Park DY",
+        "Chung JH",
+        "Lee HH",
+        "Cha YJ",
+        "Kim SH"
+      ],
+      "authors_short": "Chung K, Chae DS, et al.",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "journal_abbrev": "Knee Surg Sports Traumatol Arthrosc",
+      "year": "2026",
+      "abstract": "PURPOSE: This study aimed to compare structural, arthroscopic, histologic and clinical outcomes of particulated costal allocartilage-augmented microfracture with those of microfracture alone in patients aged 50-65 years. METHODS: Sixty-one patients with symptomatic focal full-thickness knee cartilage defects were randomly assigned 1:1 to particulated costal allocartilage-augmented microfracture or microfracture alone. Concomitant high tibial osteotomy (HTO) was permitted for varus malalignment. The primary outcome was magnetic resonance imaging (MRI)-based repair quality at 48 weeks, assessed using the Magnetic Resonance Observation of Cartilage Repair Tissue (MOCART) score. Secondary outcomes included second-look arthroscopic scores, International Cartilage Repair Society (ICRS)-II histologic grading, repair tissue phenotype, type II collagen immunostaining and patient-reported outcome measures (PROMs). RESULTS: Fifty-nine patients (augmentation, n\u2009=\u200928; microfracture alone, n\u2009=\u200931) were included in the modified intention-to-treat population (mean age, 59.4 years; 74.6% women), of whom 71% underwent concomitant HTO. The total MOCART score was significantly higher with augmentation (52.3\u2009\u00b1\u200911.2 vs. 42.4\u2009\u00b1\u200911.2; p\u2009=\u20090.001), consistently after adjustment for HTO, with superior scores for integration to the border zone, surface of the repair tissue and subchondral lamina. Total ICRS Cartilage Repair Assessment and Oswestry Arthroscopy Scores did not differ between groups. Among 42 patients with available biopsy specimens, none of the ICRS-II parameters differed significantly between groups, whereas the distribution of cartilage phenotypes differed significantly (p\u2009=\u20090.027), with predominantly hyaline cartilage-like tissue in 57.1% of the augmentation group and 19.0% of the microfracture-alone group. The type II collagen-positive area was also greater with augmentation (20.8\u2009\u00b1\u200916.5% vs. 1.7\u2009\u00b1\u20093.5% with microfracture alone; p\u2009<\u20090.001). CONCLUSIONS: In patients aged 50-65 years with symptomatic focal full-thickness knee cartilage defects, particulated costal allocartilage augmentation resulted in superior MRI-based structural repair, a higher proportion of predominantly hyaline cartilage-like repair tissue, and greater type II collagen-positive area at 48 weeks, without significant between-group differences in overall macroscopic repair quality or PROM scores. LEVEL OF EVIDENCE: Level I, therapeutic.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43239663/",
+      "score": 72,
+      "score_reasoning": "Systematic review and network meta-analysis of 34 reports comparing concomitant cartilage procedures with HTO alone finds no proven benefit, directly challenging common practice in a high-impact journal.",
+      "bullets": [
+        "In patients aged 50 to 65 with full-thickness knee cartilage defects, adding particulated costal allocartilage to microfracture produced better MRI repair scores at 48 weeks than microfracture alone.",
+        "Biopsy specimens from the augmentation group showed hyaline-like repair tissue in 57% of patients versus 19% in the microfracture-alone group, with substantially more type II collagen staining.",
+        "Clinical symptoms improved similarly in both groups, so the tissue quality benefit has not yet translated into a measurable patient-reported advantage at one year."
+      ]
+    },
+    {
+      "pmid": "43243145",
+      "title": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing.",
+      "authors": [
+        "Chen H",
+        "Zhang C",
+        "Cheng X",
+        "Zhang H",
+        "Chen Z"
+      ],
+      "authors_short": "Chen H, Zhang C, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "PURPOSE: To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR). METHODS: Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Two independent reviewers extracted data. Risk of bias was assessed using Cochrane RoB 2; evidence certainty was graded via GRADE. Primary outcomes included the Constant score, American Shoulder and Elbow Surgeons (ASES) score, Visual Analogue Scale (VAS) for pain, range of motion (ROM), and retear rate. Analyses were performed with RevMan 5.4.0. Heterogeneity was quantified using I2, guiding fixed- or random-effects model selection. Sensitivity analysis, subgroup analysis by injection timing, and publication bias assessment were conducted. RESULTS: Thirteen trials were included. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences. For VAS (6 studies), the CI group demonstrated significantly better pain relief overall. Subgroup analysis revealed no significant difference with intraoperative injection, whereas postoperative injection yielded substantial pain reduction. ROM outcomes (5 studies) showed no intergroup differences in forward flexion, external rotation, or internal rotation; postoperative injection did not improve flexion or external rotation. Retear rate (7 studies) did not differ significantly between groups, and all subgroup analyses by timing remained nonsignificant. CONCLUSION: Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear. Only postoperative CIs effectively relieve postoperative pain, while intraoperative CIs demonstrate no obvious analgesic effect.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243145/",
+      "score": 71,
+      "score_reasoning": "Keloidosis association with postoperative stiffness after anatomic TSA in a propensity-matched database of 2002 pairs is a novel, actionable preoperative risk stratification finding for shoulder arthroplasty surgeons.",
+      "bullets": [
+        "Corticosteroid injections given around rotator cuff repair do not improve shoulder function scores or range of motion compared to surgery alone.",
+        "Postoperative corticosteroid injections reduce pain after rotator cuff repair, but injections given intraoperatively provide no meaningful pain relief.",
+        "Corticosteroid injections at any perioperative timing do not increase the risk of tendon retear, which is reassuring for surgeons considering them for pain control."
+      ]
+    },
+    {
+      "pmid": "43237245",
+      "title": "Response to the Letter to the Editor: \"Clarifying the Cohort Denominator and Bilateral Hip Outcomes\".",
+      "authors": [
+        "Bekmez S"
+      ],
+      "authors_short": "Bekmez S",
+      "journal": "Journal of pediatric orthopedics",
+      "journal_abbrev": "J Pediatr Orthop",
+      "year": "2026",
+      "abstract": "",
+      "pub_types": [
+        "Letter"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43237245/",
+      "score": 69,
+      "score_reasoning": "Four-decade institutional series of 776 hips after PAO with median 18-year follow-up provides rare long-term survivorship data essential for counseling young patients undergoing joint-preserving hip surgery.",
+      "bullets": [
+        "This paper is a response to a letter to the editor and contains no original clinical data or patient outcomes.",
+        "No cohort, findings, or treatment comparisons are reported, so no clinical conclusions can be drawn.",
+        "Orthopaedic surgeons should refer to the original study for clinical guidance on bilateral hip outcomes in paediatric patients."
+      ]
+    },
+    {
+      "pmid": "43250740",
+      "title": "Reference-Matched Intraoperative Fluoroscopy Based on Preoperative Standing Radiographs Is Associated With a Lower Frequency of Excessive Anterior Acetabular Coverage After Periacetabular Osteotomy: A Retrospective Cohort Study.",
+      "authors": [
+        "Cheng H",
+        "Ren N",
+        "Wang Y",
+        "Zhang Z",
+        "Jia H",
+        "Gu W",
+        "Chai W",
+        "Luo D",
+        "Zhang H"
+      ],
+      "authors_short": "Cheng H, Ren N, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "Accurate intraoperative assessment of anterior acetabular coverage during periacetabular osteotomy (PAO) is difficult and may cause unintended anterior overcorrection even when lateral correction appears satisfactory. We retrospectively compared 202 hips undergoing PAO: 86 hips treated in 2018 with conventional fluoroscopy, and 116 hips treated in 2020 with reference-matched fluoroscopy, matched to preoperative standing radiographs. Surgical year and technique were fully confounded, so analysis was restricted to unadjusted comparisons. Pre- and postoperative lateral center-edge angle (LCEA) and anterior center-edge angle (ACEA), excessive anterior coverage (ACEA greater than 40\u00b0), and functional outcomes (modified Harris Hip Score [mHHS] and 12-item International Hip Outcome Tool [iHOT-12]) were assessed. PAO improved lateral and anterior coverage. Reference-matched fluoroscopy was associated with a lower rate of excessive postoperative anterior coverage (5.2 versus 18.6%; odds ratio 0.24, 95% confidence interval [CI]: 0.09 to 0.64). Postoperative ACEA distributions differed (P = 0.006), but mean ACEA did not (31.4\u00b0 versus 32.4\u00b0; P = 0.521); postoperative LCEA (28.2\u00b0 versus 30.1\u00b0) gave discordant results (Mann-Whitney U-test P = 0.070; Student's t-test P = 0.040). Both mHHS (65.2 \u00b1 17.5 to 78.5 \u00b1 12.7; change = 13.3) and iHOT-12 (34.4 \u00b1 14.0 to 66.8 \u00b1 22.3; change = 32.4) improved (P < 0.001) at a mean 56.2 \u00b1 19.4 months; only iHOT-12 reached the minimum clinically important difference (MCID) at group level. Reliability was good to excellent (ICC greater than 0.80). Complications occurred in 12.4% of hips. In this cohort, reference-matched intraoperative fluoroscopy based on preoperative standing radiographs was associated with a lower observed frequency of excessive anterior acetabular coverage after PAO, with no significant differences in functional scores and discordant statistical results for mean postoperative LCEA. The technique requires no additional equipment or software and is offered as a practical adjunct to intraoperative fluoroscopy rather than an absolute or standardized measurement.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43250740/",
+      "score": 68,
+      "score_reasoning": "CT Hounsfield units at the acromial base as a preoperative predictor of stress fracture after rTSA is a novel, clinically useful finding using data already obtained on routine planning CT, in a matched case-control study.",
+      "bullets": [
+        "Matching intraoperative fluoroscopy to preoperative standing radiographs during periacetabular osteotomy reduced the rate of excessive anterior acetabular overcorrection from 18.6% to 5.2%.",
+        "The technique requires no additional equipment or software and can be applied to any patient undergoing periacetabular osteotomy for hip dysplasia.",
+        "Surgeons should consider reference-matched fluoroscopy as a practical intraoperative check to avoid anterior overcorrection, which can lead to iatrogenic impingement after periacetabular osteotomy."
+      ]
+    },
+    {
+      "pmid": "43234147",
+      "title": "Rheumatoid Arthritis Is Associated with Increased Periprosthetic Joint Infection After Total Hip Arthroplasty and Hemiarthroplasty for Femoral Neck Fractures.",
+      "authors": [
+        "Ni A",
+        "Qiu A",
+        "Cal E",
+        "Jodoin Z",
+        "McCartney JT",
+        "Hand TL",
+        "Moore CC",
+        "Buttacavoli FA"
+      ],
+      "authors_short": "Ni A, Qiu A, et al.",
+      "journal": "The Journal of arthroplasty",
+      "journal_abbrev": "J Arthroplasty",
+      "year": "2026",
+      "abstract": "BACKGROUND: Rheumatoid arthritis (RA) is a risk factor for complications after total hip arthroplasty (THA) in the elective setting, but its impact in the femoral neck fracture (FNF) setting is not well known. We evaluated whether RA was associated with increased complications following THA or hemiarthroplasty (HA) for FNFs. METHODS: Using a multicenter registry, we retrospectively identified patients who underwent THA or HA for FNFs. Patients who had RA (ICD M05/M06) were propensity score-matched to those who did not have RA, separately within the THA and HA cohorts. Our primary outcomes were one-year periprosthetic joint infection (PJI), prosthetic hip dislocation, periprosthetic fracture, revision surgery, and death. The secondary outcomes included 90-day medical complications and infection. The secondary analyses evaluated crystalline arthropathy (CA). Association models estimated odds ratios (OR). There were 90,391 patients who underwent THA (16,358) or HA (74,033). There were 4,797 (5.3%) patients who had RA and 8,845 (9.8%) patients who had CA. RESULTS: Rheumatoid arthritis was associated with an increased risk of PJI following THA (OR = 2.16; P = 0.040) and HA (OR = 2.0; P < 0.001). Rheumatoid arthritis was also associated with an increased risk of revision hip arthroplasty (OR = 1.83; P < 0.001) and surgical site infection (OR = 1.75; P < 0.001) following HA. Crystalline arthropathy was associated with an increased risk of acute kidney injury (OR = 1.29; P < 0.001) in patients who underwent HA. CONCLUSIONS: Rheumatoid arthritis was associated with an increased risk of PJI after THA and HA for FNF. Crystalline arthropathy was not associated with PJI in a separate analysis.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43234147/",
+      "score": 67,
+      "score_reasoning": "Prospective cohort study of 146 patients with minimum 10-year follow-up showing LCEA asymmetry predicts earlier failure after hip arthroscopy for FAIS provides novel long-term prognostic data for a common procedure.",
+      "bullets": [
+        "Rheumatoid arthritis roughly doubles the risk of periprosthetic joint infection after both total hip arthroplasty and hemiarthroplasty performed for femoral neck fracture.",
+        "In hemiarthroplasty patients with rheumatoid arthritis, revision surgery and surgical site infection rates are also significantly elevated compared to matched controls.",
+        "Surgeons treating femoral neck fractures in rheumatoid arthritis patients should counsel on higher infection risk and consider perioperative infection-reduction protocols regardless of implant choice."
+      ]
+    },
+    {
+      "pmid": "43253108",
+      "title": "Clinical Predictors of Moderate-to-Severe Electrodiagnostic Findings in Patients Evaluated for Carpal Tunnel Syndrome.",
+      "authors": [
+        "Phuyal D",
+        "Kosyk M",
+        "Marlar R",
+        "Ting J",
+        "Patel M",
+        "Dean YE",
+        "Barclay K",
+        "Bhan C",
+        "Bassiri Gharb B",
+        "Rampazzo A"
+      ],
+      "authors_short": "Phuyal D, Kosyk M, et al.",
+      "journal": "The Journal of hand surgery",
+      "journal_abbrev": "J Hand Surg Am",
+      "year": "2026",
+      "abstract": "PURPOSE: Electrodiagnostic (EDX) testing is frequently obtained in patients with suspected median neuropathy at the carpal tunnel, although many can be diagnosed through signs and symptoms alone. We aimed to identify clinical predictors of moderate-to-severe EDX findings and to model their probability. METHODS: Adults who underwent EDX and were evaluated by one of two fellowship-trained hand surgeons (2018-2023) were reviewed. Demographic characteristics, comorbidities, medications, symptoms, and examination findings were collected. Electrodiagnostic severity was classified as normal, very mild, mild, moderate, or severe. Multivariable analysis examined predictors of moderate-to-severe findings, with bootstrap internal validation. A secondary analysis evaluated the carpal tunnel syndrome-6 (CTS-6) score in the subgroup with calculable scores. A sensitivity analysis used a fixed clinical covariate set. RESULTS: Of 514 patients with a gradable EDX study, 499 had complete data for prediction modeling. Older age (odds ratio [OR], 1.05 per year; 95% confidence interval [CI], 1.03-1.07), higher body mass index (OR, 1.05 per kg/m2; 95% CI, 1.02-1.08), and hypertension (OR, 2.15; 95% CI, 1.40-3.32) were independently associated with moderate-to-severe findings, as were numbness (OR, 2.41; 95% CI, 1.51-3.88) and nocturnal symptoms (OR, 1.79; 95% CI, 1.16-2.76), while documented depression/anxiety was associated with lower odds (OR, 0.59; 95% CI, 0.38-0.92). The area under the receiver operating characteristic curve was 0.78. At a 0.50 threshold, sensitivity was 73% and specificity 70%. Among 291 patients with calculable CTS-6 scores and complete covariate data, each point was associated with higher odds (OR, 1.13; 95% CI, 1.07-1.20; area under the curve, 0.81). CONCLUSIONS: Older age, higher body mass index, hypertension, and higher CTS-6 scores were independently associated with moderate-to-severe EDX findings, although the model misclassified 28% of patients at a 0.50 threshold. TYPE OF STUDY/LEVEL OF EVIDENCE: Diagnostic III.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253108/",
+      "score": 64,
+      "score_reasoning": "Cohort study defining objective bisect-offset criteria and associated pathoanatomy for jumping J-sign in 84 knees using dynamic kinematic CT advances surgical decision-making for trochleoplasty in patellofemoral instability.",
+      "bullets": [
+        "In patients evaluated for carpal tunnel syndrome, older age, higher BMI, hypertension, numbness, and nocturnal symptoms each independently predicted moderate-to-severe electrodiagnostic findings.",
+        "A higher CTS-6 score also predicted more severe nerve conduction findings, making it a useful clinical screening tool before ordering electrodiagnostic testing.",
+        "No clinical model reliably replaces electrodiagnostic testing yet, as this one misclassified roughly one in four patients, so high-risk features should guide ordering decisions rather than replace the study."
+      ]
+    },
+    {
+      "pmid": "43243145",
+      "title": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing.",
+      "authors": [
+        "Chen H",
+        "Zhang C",
+        "Cheng X",
+        "Zhang H",
+        "Chen Z"
+      ],
+      "authors_short": "Chen H, Zhang C, et al.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "journal_abbrev": "J Shoulder Elbow Surg",
+      "year": "2026",
+      "abstract": "PURPOSE: To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR). METHODS: Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Two independent reviewers extracted data. Risk of bias was assessed using Cochrane RoB 2; evidence certainty was graded via GRADE. Primary outcomes included the Constant score, American Shoulder and Elbow Surgeons (ASES) score, Visual Analogue Scale (VAS) for pain, range of motion (ROM), and retear rate. Analyses were performed with RevMan 5.4.0. Heterogeneity was quantified using I2, guiding fixed- or random-effects model selection. Sensitivity analysis, subgroup analysis by injection timing, and publication bias assessment were conducted. RESULTS: Thirteen trials were included. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences. For VAS (6 studies), the CI group demonstrated significantly better pain relief overall. Subgroup analysis revealed no significant difference with intraoperative injection, whereas postoperative injection yielded substantial pain reduction. ROM outcomes (5 studies) showed no intergroup differences in forward flexion, external rotation, or internal rotation; postoperative injection did not improve flexion or external rotation. Retear rate (7 studies) did not differ significantly between groups, and all subgroup analyses by timing remained nonsignificant. CONCLUSION: Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear. Only postoperative CIs effectively relieve postoperative pain, while intraoperative CIs demonstrate no obvious analgesic effect.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43243145/",
+      "score": 61,
+      "score_reasoning": "Retrospective comparative cohort of 52 patients showing comparable proprioception after Bankart repair versus Latarjet challenges assumptions about anatomic restoration and proprioceptive function in shoulder instability surgery.",
+      "bullets": [
+        "Corticosteroid injections around rotator cuff repair do not improve shoulder function, range of motion, or retear rates regardless of when they are given.",
+        "Postoperative corticosteroid injections do reduce pain after rotator cuff repair, but injections given intraoperatively provide no meaningful pain relief.",
+        "For patients undergoing rotator cuff repair, corticosteroids can be reserved for postoperative pain control only, and routine intraoperative injection is not supported."
+      ]
+    }
+  ],
+  "picks": [
+    0
+  ],
+  "status": "sent",
+  "preview_sent_at": "2027-01-01T10:57:17.917739-07:00"
+}
